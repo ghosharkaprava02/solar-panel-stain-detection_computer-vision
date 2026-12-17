@@ -7,3 +7,5 @@ The update includes code, web assets, experiment protocols, metadata/manifests, 
 Checkpoint parts contain the student's retained trained model bytes and the attributed MobileNetV4 encoder. The encoder source and model terms remain recorded in segmentation-study/.cache/mobilenetv4/source.json and the existing third-party notice. Attribution and licensing for libraries, public encoders and datasets remain separate. Original datasets are restored from their owners' sources rather than republished.
 
 Figures in scholarly reports retain source attribution. No state-of-the-art, independent-site, commercial cleaning-policy or completed 3D-system claim is made. See the report's limitations and the current README rather than the original prototype's historical promotional wording.
+
+The Apache 2.0 text for the attributed MobileNetV4/timm material is retained in LICENSES/Apache-2.0.txt. The Segmentation Models PyTorch MIT notice is retained in LICENSES/segmentation-models-pytorch-MIT.txt. These upstream notices do not assign a new licence to the project or datasets.

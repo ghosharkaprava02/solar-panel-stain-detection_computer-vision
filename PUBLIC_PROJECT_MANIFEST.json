@@ -2,9 +2,24 @@
   "prepared": "2026-12-18",
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 208,
+      "sha256": "8f26d29e755b45d4e496b3f517805e1750db1e2e07d09d7fdd1d78f371565e95"
+    },
+    {
       "path": ".gitignore",
-      "bytes": 448,
-      "sha256": "c6552b6bed4fbecf95882b80ecd0bed171fe56162212b85905be5fa6301f03a3"
+      "bytes": 628,
+      "sha256": "9fefc79aa2d8cc1b6dfaa58d927a554e51152201c5b1085940e3a2a1b0ce0bfc"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "bytes": 11343,
+      "sha256": "71b111620fa32c17a80ccd6db2da759d31a591e497d8b5f382174f59d1b59d49"
+    },
+    {
+      "path": "LICENSES/segmentation-models-pytorch-MIT.txt",
+      "bytes": 1079,
+      "sha256": "a9acb108113b9d7582a69a7cbeadef1ff6042bb93cd4890eae2c970727be538c"
     },
     {
       "path": "MODEL_ARTIFACTS.json",
@@ -18,8 +33,8 @@
     },
     {
       "path": "PROJECT_TRACKER.md",
-      "bytes": 26399,
-      "sha256": "a2e680e7df9cb553c3592e8353fbc089a094ae3bb5c87389bf4db77944a56398"
+      "bytes": 26646,
+      "sha256": "b961e2c7fc80d6a939f2cb2612f5044979b8fe8751ada4ad88577081f6f2f108"
     },
     {
       "path": "README.md",
@@ -33,8 +48,8 @@
     },
     {
       "path": "docs/PUBLIC_SNAPSHOT_NOTICE.md",
-      "bytes": 1539,
-      "sha256": "c3b22aa221fdb58eea6641f25fcca5f986bbf375686d0154881b8af4e75a8200"
+      "bytes": 1830,
+      "sha256": "0bd08f05d6191d6bda6e5474b6cb028154d09dac14d1c18e6754185b73bbf657"
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
@@ -1718,8 +1733,8 @@
     },
     {
       "path": "segmentation-study/report-2026-12-17/HONOUR_GITHUB_VERIFICATION.json",
-      "bytes": 501,
-      "sha256": "41879e3d90d332a1bd147c7074c0445fdf7f09d12353fac1a6362e64fac495ae"
+      "bytes": 684,
+      "sha256": "d9f532be2e74e7db292e6af810ddd5be01f20e0fea482f9d8b0a7204e886adc8"
     },
     {
       "path": "segmentation-study/report-2026-12-17/PEER_COVER_VERIFICATION.json",
@@ -1728,8 +1743,8 @@
     },
     {
       "path": "segmentation-study/report-2026-12-17/README.md",
-      "bytes": 3605,
-      "sha256": "3328608f5db71fa0577840818796749a185aa0f7ef374591752021e9553757c8"
+      "bytes": 3705,
+      "sha256": "b4ec3201316d5959e8a0d5c48245138fa59838c20b8d825c7eb638aae06398d9"
     },
     {
       "path": "segmentation-study/report-2026-12-17/REPORT_SOURCE_MANIFEST.json",
@@ -2517,6 +2532,11 @@
       "sha256": "540f0f0f8827b5070eea2cfd27a395e5a511ee32edc7c9e1357cc7235d5d5f38"
     },
     {
+      "path": "segmentation-study/submission/PUBLIC_GITHUB_PUBLICATION_VERIFICATION.json",
+      "bytes": 1028,
+      "sha256": "d6304f6b7d4cf23b1500b03e1cb0d4730a2f56cd32dbfe4e1d0611b872ad11b9"
+    },
+    {
       "path": "segmentation-study/submission/PUBLIC_GITHUB_SNAPSHOT_VERIFICATION.json",
       "bytes": 794,
       "sha256": "a747be9e7de383e62c221d47f615e40487f5b0bcd751234e538b82564d76ac80"
@@ -3165,13 +3185,13 @@
       "path": "start-project.ps1",
       "bytes": 104,
       "sha256": "dbd543165d0a0611b34e95086a607b40610f46e678489c99c6659ad9ab5fcd5c"
-    },
-    {
-      "path": ".gitattributes",
-      "bytes": 208,
-      "sha256": "8f26d29e755b45d4e496b3f517805e1750db1e2e07d09d7fdd1d78f371565e95"
     }
   ],
   "models": 17,
-  "excluded": "Original datasets, downloaded archives, personal resume/interview files, uploads, caches other than the attributed screening encoder, environments, node_modules, temporary files and duplicate delivery directories. Original repository files are preserved."
+  "excluded": "Original datasets, downloaded archives, personal resume/interview files, uploads, caches other than the attributed screening encoder, environments, node_modules, temporary files and duplicate delivery directories. Original repository files are preserved.",
+  "publication": {
+    "status": "published",
+    "snapshotCommit": "efd8dec4e2d9c046b0268e8d4afaf00583b46a4c",
+    "repository": "https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision"
+  }
 }

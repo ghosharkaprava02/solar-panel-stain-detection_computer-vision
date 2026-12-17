@@ -35,3 +35,9 @@ tmp/
 *.part
 .env
 .env.*
+
+# Reconstructed checkpoint outputs (versioned binary parts are retained)
+segmentation-study/runs/**/*.pt
+segmentation-study/.cache/
+stain-coverage-js/models/
+*.restore-part

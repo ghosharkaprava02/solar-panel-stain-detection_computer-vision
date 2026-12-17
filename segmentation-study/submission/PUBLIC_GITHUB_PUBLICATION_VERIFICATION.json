@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "date": "2026-12-18",
+  "repository": "https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision",
+  "snapshotCommit": "efd8dec4e2d9c046b0268e8d4afaf00583b46a4c",
+  "branch": "main",
+  "reviewedPublicationPaths": 635,
+  "trainedArtifacts": 17,
+  "uniqueCheckpointParts": 179,
+  "originalPrototypeAndHistoryPreserved": true,
+  "sourceCorporaNotRepublished": true,
+  "stagedApplicationChecks": "PUBLIC_GITHUB_SNAPSHOT_VERIFICATION.json",
+  "geometryAndProtocolTestsPassed": 9,
+  "liveApplicationAndArtifactChecksPassed": 6,
+  "pdfPages": 40,
+  "pdfSha256": "12d2ffc059a73e23d8ba65314312e1e5f0bcacd9ad4a6f6348a0e56a4da6da30",
+  "activePdfRepositoryLink": "https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision",
+  "reportChanges": "Honour Code, reproducibility appendix and associated contents/list entries only; other 34 pages pixel-identical and all scientific chapter text hashes unchanged.",
+  "newTrainingOrAccuracyStudy": false
+}

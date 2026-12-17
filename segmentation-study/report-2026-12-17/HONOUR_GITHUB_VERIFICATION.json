@@ -14,5 +14,10 @@
   "primarySupervisorAcceptsGitHub": "Reported by user",
   "GitLabIncluded": false,
   "honourCode": "Concise ownership and truthful GPT contribution statement; no claim that all outputs were personally reviewed",
-  "repositoryPublication": "Pending authenticated GitHub push"
+  "repositoryPublication": {
+    "status": "published",
+    "url": "https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision",
+    "snapshotCommit": "efd8dec4e2d9c046b0268e8d4afaf00583b46a4c",
+    "branch": "main"
+  }
 }
