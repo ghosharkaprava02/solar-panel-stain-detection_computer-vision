@@ -32,6 +32,7 @@ assert '\\section*{Honour Code}' in ack_source and 'GPT' in ack_source
 appendix_source=(SOURCE/'Appendices/Appendices.tex').read_text(encoding='utf-8')
 assert 'https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision' in appendix_source
 assert 'GitLab' not in source and 'gitlab' not in source
+assert all(address not in source for address in ['127.0.0.1','localhost','4180'])
 assert all(term.lower() not in source.lower() for term in ['Matthew Leeke','Apple Banana Carrot','The Project Title','Declaration of Assistance','OpenAI','Codex'])
 assert sum((SOURCE/f'Chapter{i}/Chapter{i}.tex').read_text().count('\\chapter{') for i in range(1,11))==10
 assert '\\bibliographystyle{abbrv}' in (SOURCE/'Dissertation.tex').read_text()

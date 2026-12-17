@@ -2,7 +2,7 @@
   "status": "passed",
   "date": "2026-12-17",
   "pdf": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\output\\pdf\\SolarSight_Masters_Project_Report_Final.pdf",
-  "pdfSha256": "12d2ffc059a73e23d8ba65314312e1e5f0bcacd9ad4a6f6348a0e56a4da6da30",
+  "pdfSha256": "a792f30986833828756560535853432d9bff5cd5df13ff507031bf0a12dc5118",
   "physicalPages": 40,
   "pageLimitInclusive": 40,
   "frontMatterPagesIncludingCover": 8,
@@ -275,13 +275,13 @@
     },
     {
       "physicalPage": 39,
-      "renderSha256": "55863483d82a3f16e4da4431ff765661ec363bc431a35ec19b76ab9764b9538d",
+      "renderSha256": "23e7b452380e0c76ad5beb76848fe864412c360165538f86509df9f915ddc84f",
       "visuallyReviewed": true,
       "unchangedFromInitialReviewedRender": false
     },
     {
       "physicalPage": 40,
-      "renderSha256": "340c6a0c0261852fe4fedc5307483cd985b3e545125f37f4a0292d9d3a809729",
+      "renderSha256": "c32ca159388ce0024e60f49f607d399f4e41ff9245fe73901d260cae33245cae",
       "visuallyReviewed": true,
       "unchangedFromInitialReviewedRender": false
     }
@@ -300,14 +300,14 @@
   },
   "programme": "Joint MSc in Data Science",
   "sourceZip": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\output\\reports\\SolarSight_Masters_Report_LaTeX_Source_Final.zip",
-  "sourceZipSha256": "ef8a249dd09e4df2b53cba4f465f96fd78ea8fed2f4ffd9c51cfb483bb489023",
+  "sourceZipSha256": "9321a87094afe172fc53ba177c057f7a46d3a76f119c489b622dfde539bc04c4",
   "sourceZipIntegrity": "passed",
   "sourceFiles": {
     "bibliography.bib": "66ad9f49855ce198812ee1bfbd7493f5ea05ebaf9cf93bb6fbde84c1397e4848",
     "Dissertation.tex": "3e95c32da8a7ca457e7e2e484bf96306a8e900df0c2fc9a116cd9d6cf6998e8a",
     "numbers.tex": "dc65b4f85f1a022018471dad2142c708f389ad8be8459cd7c3b9f9dfff30c6ce",
     "README.md": "372901e0b6c94818e65e90f0f6a4c321457a3afd9fa86e33fed7c560211345e0",
-    "Appendices\\Appendices.tex": "fe99222f7271f58e95ea7997ac8ca68fee26ef5ba07e15e057799e31914be51b",
+    "Appendices\\Appendices.tex": "9a4a52fae4114ab7b7031e8f5dbd3b288e59f8e444d271fe8678c7289f660a6d",
     "Chapter1\\Chapter1.tex": "586bcb772ffc23ea22161b07ce8ce002fb0931cc5a017f016c7c92a7ef421b07",
     "Chapter10\\Chapter10.tex": "4ab8d9094c4d41a1be21d5afd2c48e52d31441dfa78a63fffa622567384da670",
     "Chapter2\\Chapter2.tex": "ef518ec7a2ba80d324c2ef4d24f7b39c98f11940b4309cea5f9c3162f41b3bea",

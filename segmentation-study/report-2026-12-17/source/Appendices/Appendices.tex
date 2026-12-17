@@ -31,7 +31,7 @@ Install Python 3.12 on Windows and clone the complete repository. From its root,
 powershell -ExecutionPolicy Bypass -File setup-project.ps1
 powershell -ExecutionPolicy Bypass -File start-project.ps1
 \end{verbatim}
-Setup restores the included checkpoint files from their versioned binary parts, verifies their SHA-256 values and installs application dependencies. Open \url{http://127.0.0.1:4180}. Upload a photograph, select the required profile and assess the full image or an optional four-corner planar region. Retraining is not required for inference.
+Setup restores the included checkpoint files from their versioned binary parts, verifies their SHA-256 values and installs application dependencies. Upload a photograph, select the required profile and assess the full image or an optional four-corner planar region. Retraining is not required for inference.
 
 Original image/mask corpora are retrieved from their attributed author sources rather than republished. Built-in real-data examples and data-dependent tests require this restoration. The root \path{docs/REPRODUCIBILITY.md} and study \path{RUNBOOK.md} give acquisition, preparation, training, evaluation and test commands. The repository's \path{MODEL_ARTIFACTS.json} records the exact checkpoint hashes.
 

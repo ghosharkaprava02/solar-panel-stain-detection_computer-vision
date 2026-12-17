@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "date": "2026-12-18",
+  "physicalPages": 40,
+  "localWebsiteAddressRemoved": true,
+  "githubLinkRetained": true,
+  "changedPhysicalPages": [
+    39,
+    40
+  ],
+  "otherPagesPixelIdentical": 38,
+  "onlySourceEdit": "Removed the Open-local-address sentence from Appendix B",
+  "pdfSha256": "a792f30986833828756560535853432d9bff5cd5df13ff507031bf0a12dc5118"
+}
