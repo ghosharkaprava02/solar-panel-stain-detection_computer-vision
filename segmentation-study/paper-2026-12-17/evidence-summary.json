@@ -1,0 +1,382 @@
+{
+  "selected": {
+    "key": "segformer_b0_bce_dice_area",
+    "model": "segformer_b0",
+    "objective": "bce_dice_area",
+    "seed": 42,
+    "inputSize": 192,
+    "checkpoint": "runs/desolar_v1/segformer_b0_bce_dice_area/best.pt",
+    "checkpointSha256": "91138d4c674513c1f40e48874b775be7a7340dcd941ccb86c2c9f2cae716a06d",
+    "trainingSeconds": 264.82553339004517,
+    "threshold": 0.6,
+    "categoryMacroCoverageMAE_PP": 0.5038520218050436,
+    "categoryMacroDice": 0.8158477793904997,
+    "coverageMAE_PP": 0.5706346585221598,
+    "meanDice": 0.7712976022126153,
+    "eligible": true,
+    "epoch": 6
+  },
+  "candidates": [
+    {
+      "key": "unet_resnet34_bce_dice",
+      "model": "unet_resnet34",
+      "objective": "bce_dice",
+      "seed": 42,
+      "inputSize": 192,
+      "checkpoint": "runs/desolar_v1/unet_resnet34_bce_dice/best.pt",
+      "checkpointSha256": "729a9684d6ba045d6adb1df90001dbee1ddd611b7af1838a32bbe88b9dd718de",
+      "trainingSeconds": 29233.427175998688,
+      "threshold": 0.5,
+      "categoryMacroCoverageMAE_PP": 0.6328255820551267,
+      "categoryMacroDice": 0.8469413061613583,
+      "coverageMAE_PP": 0.7517315577075928,
+      "meanDice": 0.8113922469717822,
+      "eligible": true,
+      "epoch": 6
+    },
+    {
+      "key": "unet_resnet34_bce_dice_area",
+      "model": "unet_resnet34",
+      "objective": "bce_dice_area",
+      "seed": 42,
+      "inputSize": 192,
+      "checkpoint": "runs/desolar_v1/unet_resnet34_bce_dice_area/best.pt",
+      "checkpointSha256": "814c81c87d888d782052c16846ade9b9b2e64cb62e0acb4da765f13b937e5616",
+      "trainingSeconds": 987.048006772995,
+      "threshold": 0.3,
+      "categoryMacroCoverageMAE_PP": 0.5651805746308536,
+      "categoryMacroDice": 0.8289811350593981,
+      "coverageMAE_PP": 0.7426885278242158,
+      "meanDice": 0.7929445246360418,
+      "eligible": true,
+      "epoch": 4
+    },
+    {
+      "key": "segformer_b0_bce_dice",
+      "model": "segformer_b0",
+      "objective": "bce_dice",
+      "seed": 42,
+      "inputSize": 192,
+      "checkpoint": "runs/desolar_v1/segformer_b0_bce_dice/best.pt",
+      "checkpointSha256": "f2218618a5e99da30255dfb027217d5daa187ac8dc1a339445b74e69586fc8e0",
+      "trainingSeconds": 30563.04788160324,
+      "threshold": 0.6,
+      "categoryMacroCoverageMAE_PP": 0.5499973827320632,
+      "categoryMacroDice": 0.8230024450940097,
+      "coverageMAE_PP": 0.6731923692131992,
+      "meanDice": 0.7817388699883147,
+      "eligible": true,
+      "epoch": 6
+    },
+    {
+      "key": "segformer_b0_bce_dice_area",
+      "model": "segformer_b0",
+      "objective": "bce_dice_area",
+      "seed": 42,
+      "inputSize": 192,
+      "checkpoint": "runs/desolar_v1/segformer_b0_bce_dice_area/best.pt",
+      "checkpointSha256": "91138d4c674513c1f40e48874b775be7a7340dcd941ccb86c2c9f2cae716a06d",
+      "trainingSeconds": 264.82553339004517,
+      "threshold": 0.6,
+      "categoryMacroCoverageMAE_PP": 0.5038520218050436,
+      "categoryMacroDice": 0.8158477793904997,
+      "coverageMAE_PP": 0.5706346585221598,
+      "meanDice": 0.7712976022126153,
+      "eligible": true,
+      "epoch": 6
+    }
+  ],
+  "guards": {
+    "targetCoverageGain15Percent": true,
+    "targetDiceGuard": true,
+    "sourceDiceGuard": false,
+    "sourceAreaGuard": true,
+    "publisherClassGuard": false
+  },
+  "targetScores": {
+    "unet_resnet34_bce_dice": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 0.7342107997174214,
+      "categoryMacroDice": 0.8457934956898127,
+      "coverageMAE_PP": 0.8602191486003761,
+      "meanDice": 0.8544916866109253,
+      "meanIoU": 0.7535632530014175,
+      "signedBiasPP": -0.7732333975485803,
+      "p90AbsoluteErrorPP": 3.2193732193732205,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 0.8944000419222453,
+        "meanDice": 0.8487098993239421
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 0.0
+      }
+    },
+    "unet_resnet34_bce_dice_area": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 1.5620256568348447,
+      "categoryMacroDice": 0.8012261667061459,
+      "coverageMAE_PP": 1.8163744385380702,
+      "meanDice": 0.7852798073753662,
+      "meanIoU": 0.6666510257230529,
+      "signedBiasPP": -1.7867831073564109,
+      "p90AbsoluteErrorPP": 8.043322382599989,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 1.8885482572879282,
+        "meanDice": 0.776747879191606
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 0.0
+      }
+    },
+    "segformer_b0_bce_dice": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 0.7275138847405327,
+      "categoryMacroDice": 0.8408207937715012,
+      "coverageMAE_PP": 0.9084342736613188,
+      "meanDice": 0.8432867385104857,
+      "meanIoU": 0.7374719576357065,
+      "signedBiasPP": -0.8486043614194396,
+      "p90AbsoluteErrorPP": 3.1205484330484423,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 0.9445309997670663,
+        "meanDice": 0.8370597214976573
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 0.0
+      }
+    },
+    "segformer_b0_bce_dice_area": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 0.753339213744699,
+      "categoryMacroDice": 0.8344165187307253,
+      "coverageMAE_PP": 0.9658090898561071,
+      "meanDice": 0.8321314317235982,
+      "meanIoU": 0.7237584794991639,
+      "signedBiasPP": -0.9078682045276577,
+      "p90AbsoluteErrorPP": 3.928501564945234,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 1.00418560998284,
+        "meanDice": 0.8254611574874496
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 0.0
+      }
+    },
+    "previous_deployed_balanced": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 7.301258177502062,
+      "categoryMacroDice": 0.16685746421836864,
+      "coverageMAE_PP": 7.454101854956767,
+      "meanDice": 0.06992854903166293,
+      "meanIoU": 0.058488531974569255,
+      "signedBiasPP": -3.6475112432206322,
+      "p90AbsoluteErrorPP": 18.838464260438787,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 7.75029133263717,
+        "meanDice": 0.03297206753623233
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 0.0
+      }
+    },
+    "previous_raw_unet_resnet34": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 22.638603843317323,
+      "categoryMacroDice": 0.26168826083110475,
+      "coverageMAE_PP": 21.5991035458802,
+      "meanDice": 0.3062241496763923,
+      "meanIoU": 0.1874342006459534,
+      "signedBiasPP": 21.5991035458802,
+      "p90AbsoluteErrorPP": 50.0784302319945,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 21.9297053889587,
+        "meanDice": 0.31839199668340123
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 13.27895716173805
+      }
+    },
+    "previous_raw_segformer_b0": {
+      "n": 628,
+      "categoryMacroCoverageMAE_PP": 29.202639653447175,
+      "categoryMacroDice": 0.26085275571618716,
+      "coverageMAE_PP": 29.663146884467878,
+      "meanDice": 0.27690011043084223,
+      "meanIoU": 0.16808575800792752,
+      "signedBiasPP": 29.663146884467878,
+      "p90AbsoluteErrorPP": 67.52387825298969,
+      "positiveReferenceOnly": {
+        "n": 604,
+        "coverageMAE_PP": 30.1034720578464,
+        "meanDice": 0.2879027638254452
+      },
+      "cleanReferenceOnly": {
+        "n": 24,
+        "meanFalseCoveragePct": 18.581630021108705
+      }
+    }
+  },
+  "categories": {
+    "Branch": {
+      "n": 196,
+      "meanDice": 0.8203378095011823,
+      "meanIoU": 0.6994291478731361,
+      "coverageMAE_PP": 0.317504057272831,
+      "signedBiasPP": -0.24387553298154763,
+      "medianAbsoluteErrorPP": 0.2580421746823739,
+      "p90AbsoluteErrorPP": 0.7248520710059176,
+      "pixelPrecision": 0.8759654650726303,
+      "pixelRecall": 0.8145958067996699,
+      "macroDayCoverageMAE_PP": null,
+      "similarityGroups": 82,
+      "groupMacroCoverageMAE_PP": 0.30906484276722307,
+      "groupMacroDice": 0.8040840110983751
+    },
+    "Dirt": {
+      "n": 100,
+      "meanDice": 0.7487919499906462,
+      "meanIoU": 0.6009646693368422,
+      "coverageMAE_PP": 4.036551171982898,
+      "signedBiasPP": -4.036551171982898,
+      "medianAbsoluteErrorPP": 4.384112952982379,
+      "p90AbsoluteErrorPP": 5.945047816066921,
+      "pixelPrecision": 0.8789616331764466,
+      "pixelRecall": 0.6607315964444347,
+      "macroDayCoverageMAE_PP": null,
+      "similarityGroups": 20,
+      "groupMacroCoverageMAE_PP": 2.496835556226747,
+      "groupMacroDice": 0.730892047352558
+    },
+    "Droppings": {
+      "n": 99,
+      "meanDice": 0.8133012323308558,
+      "meanIoU": 0.6867765967930103,
+      "coverageMAE_PP": 0.2556547650929819,
+      "signedBiasPP": -0.21078506645964296,
+      "medianAbsoluteErrorPP": 0.24590793821563084,
+      "p90AbsoluteErrorPP": 0.5574038398972092,
+      "pixelPrecision": 0.8378445415930301,
+      "pixelRecall": 0.7725345200545078,
+      "macroDayCoverageMAE_PP": null,
+      "similarityGroups": 5,
+      "groupMacroCoverageMAE_PP": 0.2757684150702833,
+      "groupMacroDice": 0.8038763295905319
+    },
+    "Leaves": {
+      "n": 101,
+      "meanDice": 0.8974239903912156,
+      "meanIoU": 0.8147980693774225,
+      "coverageMAE_PP": 0.5097599913572156,
+      "signedBiasPP": -0.49275373922180665,
+      "medianAbsoluteErrorPP": 0.42735042735042583,
+      "p90AbsoluteErrorPP": 0.9843043362596422,
+      "pixelPrecision": 0.9271769138766738,
+      "pixelRecall": 0.872644942869234,
+      "macroDayCoverageMAE_PP": null,
+      "similarityGroups": 17,
+      "groupMacroCoverageMAE_PP": 0.37742405371559995,
+      "groupMacroDice": 0.9060168767727133
+    },
+    "Paper": {
+      "n": 132,
+      "meanDice": 0.8769430941731498,
+      "meanIoU": 0.8109867963562756,
+      "coverageMAE_PP": 0.483686478292322,
+      "signedBiasPP": -0.36402016318021696,
+      "medianAbsoluteErrorPP": 0.31207021346714603,
+      "p90AbsoluteErrorPP": 0.8059039939725723,
+      "pixelPrecision": 0.9495945358884008,
+      "pixelRecall": 0.8736552275427163,
+      "macroDayCoverageMAE_PP": null,
+      "similarityGroups": 35,
+      "groupMacroCoverageMAE_PP": 0.3076032009436419,
+      "groupMacroDice": 0.9272133288394482
+    }
+  },
+  "bootstrap": {
+    "status": "descriptive_cluster_bootstrap",
+    "statistic": "category-macro group-balanced coverage MAE",
+    "groups": 159,
+    "groupsByCategory": {
+      "Dirt": 20,
+      "Branch": 82,
+      "Leaves": 17,
+      "Paper": 35,
+      "Droppings": 5
+    },
+    "percentile95": [
+      0.6144500036433987,
+      0.8965525972214932
+    ],
+    "resamples": 2000,
+    "interpretation": "Resamples approximate similarity components within category, not verified independent flights/sites. Residual configuration correlation can make this optimistic."
+  },
+  "oldValidationGuards": {
+    "sourceValidation": {
+      "n": 14,
+      "meanDice": 0.694979603545577,
+      "meanIoU": 0.5582886001051531,
+      "coverageMAE_PP": 0.7938416094934703,
+      "signedBiasPP": -0.6092272817042905,
+      "medianAbsoluteErrorPP": 0.23742261224980488,
+      "p90AbsoluteErrorPP": 2.207128689066539,
+      "pixelPrecision": 0.8731491850192858,
+      "pixelRecall": 0.8023209283713485,
+      "macroDayCoverageMAE_PP": 0.8658745901037189,
+      "perDay": {
+        "Thu_Jun_29": {
+          "n": 1,
+          "coverageMAE_PP": 0.9256476528220254,
+          "meanDice": 0.9305968669442792
+        },
+        "Tue_Jun_13": {
+          "n": 6,
+          "coverageMAE_PP": 1.5156979423373602,
+          "meanDice": 0.6051688835408167
+        },
+        "Tue_Jun_27": {
+          "n": 7,
+          "coverageMAE_PP": 0.15627817515177062,
+          "meanDice": 0.7383006116355572
+        }
+      }
+    },
+    "publisherValidation": {
+      "n": 254,
+      "balancedAccuracy": 0.48245448245448247,
+      "tp": 104,
+      "tn": 4,
+      "fp": 139,
+      "fn": 7
+    }
+  },
+  "training": {
+    "targetTrain": 1180,
+    "targetGroups": 482,
+    "auxiliary": [
+      {
+        "folder": "data/soilingnet_v1",
+        "n": 121
+      },
+      {
+        "folder": "data/prepared_v2",
+        "n": 49
+      }
+    ],
+    "totalAvailablePairs": 1350,
+    "groupBalancedSamplesPerEpoch": 652,
+    "validationDiceFloor": 0.6
+  }
+}

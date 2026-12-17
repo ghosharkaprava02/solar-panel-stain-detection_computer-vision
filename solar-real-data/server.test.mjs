@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp,mkdir,writeFile,readFile,rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+import { sharp } from './runtime.mjs';
+import { createReviewServer } from './server.mjs';
+test('annotation API preserves labels and revisions, rejects stale saves and other origins', async()=>{
+  const dir=await mkdtemp(join(tmpdir(),'solar-review-test-'));let server;
+  try {
+    await mkdir(join(dir,'data/processed/images'),{recursive:true});await mkdir(join(dir,'data/audit'),{recursive:true});
+    const bytes=await sharp({create:{width:4,height:4,channels:3,background:'#234565'}}).jpeg().toBuffer();
+    const record={id:'ROI_1',width:4,height:4,image:'data/processed/images/ROI_1.jpg',sha256:createHash('sha256').update(bytes).digest('hex')};
+    await writeFile(join(dir,record.image),bytes);await writeFile(join(dir,'data/processed/manifest.json'),JSON.stringify([record]));
+    await writeFile(join(dir,'data/audit/preparation_report.json'),JSON.stringify({pilot:{ids:['ROI_1']}}));
+    server=await createReviewServer(dir,0);const base=`http://127.0.0.1:${server.address().port}`;
+    const mask=Buffer.from([255,255,255,255,255,0,0,0,255,0,1,0,255,0,255,0]);
+    const payload={status:'draft',expectedRevision:null,corners:[[1,1],[3,1],[3,3],[1,3]],targetScope:'visible_region',maskBase64:mask.toString('base64')};
+    const post=body=>fetch(`${base}/api/annotation/ROI_1`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    let response=await post(payload);assert.equal(response.status,200);const first=await response.json();
+    const fetched=await(await fetch(`${base}/api/annotation/ROI_1`)).json();assert.deepEqual(Buffer.from(fetched.maskBase64,'base64'),mask);
+    assert.equal((await post(payload)).status,409);
+    response=await post({...payload,expectedRevision:first.revision,notes:'Second draft'});assert.equal(response.status,200);
+    const second=await response.json();assert.equal(second.previousRevision,first.revision);
+    assert.equal(JSON.parse(await readFile(join(dir,'data/annotations/ROI_1',first.revision,'annotation.json'))).revision,first.revision);
+    assert.equal((await fetch(`${base}/api/manifest`,{headers:{Origin:'http://another-site.example'}})).status,403);
+    assert.equal((await fetch(`${base}/api/image/ROI_2`)).status,404);
+    assert.equal((await post({...payload,expectedRevision:second.revision,status:'reviewed'})).status,400);
+    assert.equal(await(await fetch(`${base}/api/proposal/ROI_1`)).json(),null);
+    const proposalDir=join(dir,'data/proposals/ROI_1');await mkdir(proposalDir,{recursive:true});
+    const png=await sharp(mask,{raw:{width:4,height:4,channels:1}}).png().toBuffer();
+    const proposal={id:'ROI_1',proposalId:'test-proposal',sourceSha256:record.sha256,maskSha256:createHash('sha256').update(png).digest('hex'),method:'box_colour_v1',corners:payload.corners};
+    await writeFile(join(proposalDir,'mask.png'),png);await writeFile(join(proposalDir,'proposal.json'),JSON.stringify(proposal));
+    const suggested=await(await fetch(`${base}/api/proposal/ROI_1`)).json();assert.equal(suggested.proposalId,proposal.proposalId);
+    const reviewed={...payload,expectedRevision:second.revision,status:'reviewed',reviewer:'Test reviewer',physicalPanelGroup:'panel-A',boundaryReviewed:true,maskReviewed:true,proposalId:proposal.proposalId};
+    assert.equal((await post(reviewed)).status,400);
+    response=await post({...reviewed,proposalAcknowledged:true});assert.equal(response.status,200);
+    assert.equal((await response.json()).annotationProvenance.kind,'machine_assisted');
+  } finally {if(server)await new Promise(resolve=>server.close(resolve));await rm(dir,{recursive:true,force:true});}
+});

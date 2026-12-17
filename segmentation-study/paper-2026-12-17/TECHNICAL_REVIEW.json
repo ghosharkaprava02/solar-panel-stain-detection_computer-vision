@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-17",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "Frozen evidence hash: runs/pilot_v2/comparison.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: runs/desolar_v1/results.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: runs/desolar_v1/selection.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: runs/desolar_v1/lock.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: data/desolar_v1/manifest.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: data/desolar_v1/preprocessing-impact.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: runs/soilingnet_v1/results.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: desolar-protocol.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: soilingnet-protocol.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Frozen evidence hash: submission/REAL_DATA_VERIFICATION.json",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Source capture dates disjoint",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Auxiliary dates exclude earlier validation and test dates",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Original source cohorts",
+      "status": "passed",
+      "detail": {
+        "train": 49,
+        "test": 21,
+        "val": 14
+      }
+    },
+    {
+      "check": "Original fitting count",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Source-family sampling composition",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "All 368 SoilingNet originals match pinned source Git blobs",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "desolar_v1 native binary references and dimensions",
+      "status": "passed",
+      "detail": {
+        "images": 2131
+      }
+    },
+    {
+      "check": "soilingnet_v1 native binary references and dimensions",
+      "status": "passed",
+      "detail": {
+        "images": 184
+      }
+    },
+    {
+      "check": "SoilingNet original eight-class remapping",
+      "status": "passed",
+      "detail": {
+        "images": 184
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: unet_resnet34_bce_dice",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: unet_resnet34_bce_dice_area",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: segformer_b0_bce_dice",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: segformer_b0_bce_dice_area",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: previous_deployed_balanced",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: previous_raw_unet_resnet34",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "desolar_v1 metrics: previous_raw_segformer_b0",
+      "status": "passed",
+      "detail": {
+        "testImages": 628
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: unet_resnet34_seed42",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: unet_resnet34_seed2026",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: segformer_b0_seed42",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: segformer_b0_seed2026",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: previous_deployed_balanced",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: previous_raw_unet_resnet34",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "soilingnet_v1 metrics: previous_raw_segformer_b0",
+      "status": "passed",
+      "detail": {
+        "testImages": 27
+      }
+    },
+    {
+      "check": "Source model selected by validation",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "All four source test tables and six-epoch histories",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "All target checkpoint/threshold choices reconstructed from validation histories",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Target system selected by validation",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Global promotion correctly refused",
+      "status": "passed",
+      "detail": {
+        "targetCoverageGain15Percent": true,
+        "targetDiceGuard": true,
+        "sourceDiceGuard": false,
+        "sourceAreaGuard": true,
+        "publisherClassGuard": false
+      }
+    },
+    {
+      "check": "SoilingNet system chosen on validation",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Retained native deployment parity evidence",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Clean-crop statement for all four systems",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Bootstrap interpretation and stored interval",
+      "status": "passed",
+      "detail": {
+        "status": "descriptive_cluster_bootstrap",
+        "statistic": "category-macro group-balanced coverage MAE",
+        "groups": 159,
+        "groupsByCategory": {
+          "Dirt": 20,
+          "Branch": 82,
+          "Leaves": 17,
+          "Paper": 35,
+          "Droppings": 5
+        },
+        "percentile95": [
+          0.6144500036433987,
+          0.8965525972214932
+        ],
+        "resamples": 2000,
+        "interpretation": "Resamples approximate similarity components within category, not verified independent flights/sites. Residual configuration correlation can make this optimistic."
+      }
+    },
+    {
+      "check": "Expanded coverage-range statements",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Expanded per-frame tail-error counts",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Clean-reference category composition",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Configured parameter-count table",
+      "status": "passed",
+      "detail": null
+    },
+    {
+      "check": "Scatter image matches frozen evidence figure",
+      "status": "passed",
+      "detail": null
+    }
+  ],
+  "limits": "Reference counts and saved metric arithmetic verified. This audit does not independently re-annotate mask boundaries, establish site independence, rerun training, or prove generalisation. Retained deployment checks were inspected rather than rerun."
+}

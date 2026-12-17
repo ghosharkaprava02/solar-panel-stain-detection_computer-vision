@@ -1,0 +1,14 @@
+{
+  "status": "training_complete",
+  "best_checkpoint": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\solar-real-data\\runs\\yolo11n_real_v1\\weights\\best.pt",
+  "last_checkpoint": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\solar-real-data\\runs\\yolo11n_real_v1\\weights\\last.pt",
+  "validation_results": {
+    "metrics/precision(B)": 0.44771143706464434,
+    "metrics/recall(B)": 0.3354166666666667,
+    "metrics/mAP50(B)": 0.29204315211335397,
+    "metrics/mAP50-95(B)": 0.09331639377166974,
+    "fitness": 0.09331639377166974
+  },
+  "split_fingerprint": "b3364ec8f5177af7218f3f6a7f8d877a4924024336ba26e3f92ad4fe6fcea043",
+  "coverage_claim": "Detector boxes locate stains. No verified real-pixel percentage accuracy implied."
+}

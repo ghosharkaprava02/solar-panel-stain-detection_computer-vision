@@ -1,0 +1,344 @@
+{
+  "accepted": false,
+  "selected": {
+    "photometricWeight": 0.0,
+    "threshold": 0.4,
+    "reason": "No candidate passed the declared validation guards."
+  },
+  "validation": [
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.25,
+      "validationDice": 0.3339231757533754,
+      "validationCoverageMAE_PP": 17.152817729844838,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.35,
+      "validationDice": 0.403018018914413,
+      "validationCoverageMAE_PP": 10.32337560858328,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.4,
+      "validationDice": 0.43279114324116114,
+      "validationCoverageMAE_PP": 8.173692028954395,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.5,
+      "validationDice": 0.4879145386432156,
+      "validationCoverageMAE_PP": 5.0335311139542664,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.6,
+      "validationDice": 0.5330432558232112,
+      "validationCoverageMAE_PP": 3.217441331283972,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.7,
+      "validationDice": 0.5746462419233651,
+      "validationCoverageMAE_PP": 2.113190049717068,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.8,
+      "validationDice": 0.6093422233816269,
+      "validationCoverageMAE_PP": 1.349831271091114,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.25,
+      "validationDice": 0.7078560568842259,
+      "validationCoverageMAE_PP": 1.105539288504968,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.35,
+      "validationDice": 0.7268380094579175,
+      "validationCoverageMAE_PP": 0.787830910449171,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.4,
+      "validationDice": 0.7294133643773878,
+      "validationCoverageMAE_PP": 0.7672227994401463,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.5,
+      "validationDice": 0.7356703367645746,
+      "validationCoverageMAE_PP": 0.7964176233695978,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.6,
+      "validationDice": 0.7346206119642108,
+      "validationCoverageMAE_PP": 1.1467555105230165,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.7,
+      "validationDice": 0.7257946197598653,
+      "validationCoverageMAE_PP": 1.5134081522252463,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.8,
+      "validationDice": 0.6977499426762083,
+      "validationCoverageMAE_PP": 1.941885126954551,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.25,
+      "validationDice": 0.49109049167545793,
+      "validationCoverageMAE_PP": 5.7462282863497025,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.35,
+      "validationDice": 0.5813436453367323,
+      "validationCoverageMAE_PP": 2.5532590868889478,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.4,
+      "validationDice": 0.6256492579050658,
+      "validationCoverageMAE_PP": 1.7173425840853864,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.5,
+      "validationDice": 0.7260308268595393,
+      "validationCoverageMAE_PP": 0.783537553988958,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.6,
+      "validationDice": 0.7339656915964643,
+      "validationCoverageMAE_PP": 0.9016048566448277,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.7,
+      "validationDice": 0.7272753407507223,
+      "validationCoverageMAE_PP": 1.3472552572149856,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.8,
+      "validationDice": 0.7072366701310121,
+      "validationCoverageMAE_PP": 1.8465726135378113,
+      "validationBalancedAccuracy": 0.56,
+      "validationSpecificity": 0.12,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.25,
+      "validationDice": 0.3937247172492153,
+      "validationCoverageMAE_PP": 11.45939772795576,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.35,
+      "validationDice": 0.4725794627542558,
+      "validationCoverageMAE_PP": 6.248121656548657,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.4,
+      "validationDice": 0.5073730645766229,
+      "validationCoverageMAE_PP": 4.583587356923895,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.5,
+      "validationDice": 0.567310040353562,
+      "validationCoverageMAE_PP": 2.619806112022257,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.6,
+      "validationDice": 0.6249504763158239,
+      "validationCoverageMAE_PP": 1.5116908096411616,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.7,
+      "validationDice": 0.7176828434339307,
+      "validationCoverageMAE_PP": 0.8608179702727998,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.8,
+      "validationDice": 0.7150851228437481,
+      "validationCoverageMAE_PP": 1.5662164366858724,
+      "validationBalancedAccuracy": 0.56,
+      "validationSpecificity": 0.12,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    }
+  ],
+  "baseline": {
+    "pixel": {
+      "meanDice": 0.7352881316857571,
+      "meanIoU": 0.6038944803546261,
+      "cropCoverageMAE_PP": 0.7740921697764879,
+      "pixelPrecision": 0.8953880764904387,
+      "pixelRecall": 0.8190704853369919,
+      "cleanSpecificity": null,
+      "cleanSpecificityReason": "No verified clean source photos in this pilot."
+    },
+    "classification": {
+      "n": 50,
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0,
+      "balancedAccuracy": 0.5,
+      "accuracy": 0.5,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "precision": 0.5,
+      "f1": 0.6666666666666666,
+      "ROC_AUC": 0.4096
+    }
+  },
+  "selectionData": "Validation only; locked before photometric/hybrid fresh-test evaluation."
+}

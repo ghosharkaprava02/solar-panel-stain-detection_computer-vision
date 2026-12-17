@@ -1,0 +1,57 @@
+\fancyhead[R]{\small\thechapter.\ \leftmark}
+\appendix
+\chapter{Worked Metric Example}
+This is an illustrative arithmetic example, not an experimental case. Suppose an assessed region contains 10,000 pixels. The reference marks 1,000 as positive, the model marks 1,200, and 800 pixels are shared.
+
+\begin{table}[htbp]\centering
+\caption{Illustrative confusion counts for the worked example.}
+\begin{tabular}{lr}\toprule Quantity & Pixels\\\midrule
+True positive & 800\\
+False positive & 400\\
+False negative & 200\\
+True negative & 8,600\\\bottomrule
+\end{tabular}
+\end{table}
+
+The reference fraction is 10\% and the predicted fraction is 12\%, giving a signed error of $+2$ pp and absolute error of 2 pp. Dice is $1,600/2,200=0.727$ and IoU is $800/1,400=0.571$. Pixel accuracy is 94\%, despite missed and extra deposit regions. This shows why high overall accuracy is not enough for sparse foreground measurement.
+
+If the image contains background outside the intended panel, those extra pixels change the whole-image fraction. A comparison remains meaningful only when reference and prediction share the same assessed region. A ground-truth-assisted crop and an automatic panel detector should therefore not be reported as the same experimental condition.
+
+\chapter{Reproducibility Information}
+\section{Project repository}
+The project code and supporting research materials are available on GitHub:
+\begin{flushleft}\small
+\url{https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision}
+\end{flushleft}
+The repository preserves the original prototype and adds the completed study in \path{segmentation-study/}, the JavaScript/ONNX prototype in \path{stain-coverage-js/}, and earlier detection experiments in \path{solar-real-data/}. It includes training and evaluation scripts, tests, frozen protocols, histories, per-image results, reports and presentations. The root README identifies the current application and distinguishes the historical prototype claims from the audited findings.
+
+\section{Running the application}
+Install Python 3.12 on Windows and clone the complete repository. From its root, run:
+\begin{verbatim}
+powershell -ExecutionPolicy Bypass -File setup-project.ps1
+powershell -ExecutionPolicy Bypass -File start-project.ps1
+\end{verbatim}
+Setup restores the included checkpoint files from their versioned binary parts, verifies their SHA-256 values and installs application dependencies. Open \url{http://127.0.0.1:4180}. Upload a photograph, select the required profile and assess the full image or an optional four-corner planar region. Retraining is not required for inference.
+
+Original image/mask corpora are retrieved from their attributed author sources rather than republished. Built-in real-data examples and data-dependent tests require this restoration. The root \path{docs/REPRODUCIBILITY.md} and study \path{RUNBOOK.md} give acquisition, preparation, training, evaluation and test commands. The repository's \path{MODEL_ARTIFACTS.json} records the exact checkpoint hashes.
+
+\section{Recorded protocol summary}
+\begin{table}[htbp]\centering\small
+\caption{Concise reproduction settings. Full protocols retain additional selection and safeguard details.}
+\begin{tabular}{p{31mm}p{36mm}p{36mm}}\toprule Setting & Source pilot & UAV adaptation\\\midrule
+Architectures & Four configured systems & U-Net and SegFormer\\
+Input grid & $128\times128$ & $192\times192$\\
+Epochs / seed & 6 / 42 & 6 / 42\\
+Batch size & 8; drop final incomplete batch & 8; group-balanced sampling\\
+AdamW learning rate & $3\times10^{-4}$ & $10^{-4}$\\
+Weight decay & $10^{-4}$ & $10^{-4}$\\
+Encoder training & All six epochs & Two frozen, four trainable\\
+Objective & Equal BCE and soft Dice & Standard; standard plus area L1\\
+Selection & Validation Dice & Validation area MAE with overlap guard\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Retained experimental evidence}
+Within \path{segmentation-study/}, the source comparison is in \path{runs/pilot_v2/comparison.json}; UAV selection and matched results are in \path{runs/desolar_v1/selection.json} and \path{runs/desolar_v1/results.json}. The separate controlled-camera study is in \path{runs/soilingnet_v1/results.json}. Manifests under \path{data/} record source identities, assessed geometry and frozen partitions. Verification records include \path{submission/REAL_DATA_VERIFICATION.json} and \path{paper-2026-12-17/TECHNICAL_REVIEW.json}.
+
+The scripts and retained checkpoints support reproduction of the recorded study. They do not establish independent-site accuracy, a validated cleaning-cost threshold or a completed general-3D system. Source-data and pretraining terms remain separate from public code access.

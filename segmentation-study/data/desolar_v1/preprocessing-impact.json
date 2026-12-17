@@ -1,0 +1,152 @@
+{
+  "method": "Largest centred aspect-preserving rectangle without ignored author labels. Geometry assistance only; no model output selects a crop.",
+  "allTypeSpecificPairs": {
+    "n": 3145,
+    "retainedPhotoFractionQuantiles": [
+      0.7596153846153846,
+      0.8055141990625861,
+      0.8785925487876995,
+      0.9937296361661689,
+      1.0
+    ],
+    "sourcePositiveCases": 3041,
+    "retainedSourceStainFractionQuantiles": [
+      0.0,
+      0.7815384615384615,
+      0.9803328290468987,
+      1.0,
+      1.0
+    ],
+    "sourcePositiveButZeroInsideAssessedCrop": 1,
+    "referenceCleanAssessedCrops": 105,
+    "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+  },
+  "includedTest": {
+    "n": 628,
+    "retainedPhotoFractionQuantiles": [
+      0.7614327551250282,
+      0.7998885172798216,
+      0.898876404494382,
+      1.0,
+      1.0
+    ],
+    "sourcePositiveCases": 605,
+    "retainedSourceStainFractionQuantiles": [
+      0.0,
+      0.8481675392670157,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sourcePositiveButZeroInsideAssessedCrop": 1,
+    "referenceCleanAssessedCrops": 24,
+    "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+  },
+  "perTestCategory": {
+    "Dirt": {
+      "n": 100,
+      "retainedPhotoFractionQuantiles": [
+        0.979789886039886,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveCases": 100,
+      "retainedSourceStainFractionQuantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveButZeroInsideAssessedCrop": 0,
+      "referenceCleanAssessedCrops": 0,
+      "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+    },
+    "Droppings": {
+      "n": 99,
+      "retainedPhotoFractionQuantiles": [
+        0.9531113763533704,
+        0.9531113763533704,
+        0.991769617159924,
+        0.993748099084181,
+        1.0
+      ],
+      "sourcePositiveCases": 99,
+      "retainedSourceStainFractionQuantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveButZeroInsideAssessedCrop": 0,
+      "referenceCleanAssessedCrops": 0,
+      "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+    },
+    "Branch": {
+      "n": 196,
+      "retainedPhotoFractionQuantiles": [
+        0.7614327551250282,
+        0.7653985507246377,
+        0.8055141990625861,
+        0.842809364548495,
+        0.9350226244343891
+      ],
+      "sourcePositiveCases": 196,
+      "retainedSourceStainFractionQuantiles": [
+        0.43356643356643354,
+        0.7600783874580067,
+        0.9553778108465608,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveButZeroInsideAssessedCrop": 0,
+      "referenceCleanAssessedCrops": 0,
+      "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+    },
+    "Leaves": {
+      "n": 101,
+      "retainedPhotoFractionQuantiles": [
+        0.8790123456790123,
+        0.8792982456140351,
+        0.9570183702308055,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveCases": 101,
+      "retainedSourceStainFractionQuantiles": [
+        0.0,
+        0.9761583445793972,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveButZeroInsideAssessedCrop": 1,
+      "referenceCleanAssessedCrops": 1,
+      "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+    },
+    "Paper": {
+      "n": 132,
+      "retainedPhotoFractionQuantiles": [
+        0.803559360216265,
+        0.8404952786088257,
+        0.8785925487876995,
+        0.9198698994677705,
+        0.9832755579882017
+      ],
+      "sourcePositiveCases": 109,
+      "retainedSourceStainFractionQuantiles": [
+        0.5945121951219512,
+        0.6234159779614326,
+        0.8832528180354268,
+        1.0,
+        1.0
+      ],
+      "sourcePositiveButZeroInsideAssessedCrop": 0,
+      "referenceCleanAssessedCrops": 23,
+      "scope": "A zero inside an assessed subregion does not imply the entire original module is clean; edge deposits can be excluded by the validity-only crop."
+    }
+  }
+}

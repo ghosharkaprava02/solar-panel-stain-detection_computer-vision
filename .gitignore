@@ -25,3 +25,13 @@ Thumbs.db
 # Output scratch files
 scratch/
 tmp/
+
+# Current research workspace
+**/.venv*/
+**/node_modules/
+**/.pnpm-store/
+**/__pycache__/
+**/runs/app/
+*.part
+.env
+.env.*

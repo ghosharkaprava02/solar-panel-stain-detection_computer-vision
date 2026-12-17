@@ -1,0 +1,75 @@
+\documentclass[10pt,a4paper,oneside]{report}
+% Original template typography and chapter style retained. Graphics driver is automatic.
+\usepackage{amsmath}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{setspace}
+\usepackage{verbatim}
+\usepackage{booktabs}
+\usepackage{eso-pic}
+\usepackage[Sonny]{fncychap}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+% Compact front-matter headings: retain Sonny rules without its extra 50/80 pt gaps.
+\newif\ifreportfrontmatter
+\reportfrontmattertrue
+\makeatletter
+\let\reportoriginalstarredheading\@makeschapterhead
+\renewcommand{\@makeschapterhead}[1]{%
+  \ifreportfrontmatter
+    \vspace*{0pt}%
+    {\parindent\z@\normalfont\interlinepenalty\@M
+     \CTV\raggedleft\mghrulefill{\RW}\par\nobreak
+     \vskip 5\p@\CTV\FmTi{#1}\par\nobreak
+     \mghrulefill{\RW}\par\nobreak\vskip 24\p@}%
+  \else\reportoriginalstarredheading{#1}\fi}
+\makeatother
+\input{numbers}
+\setlength{\emergencystretch}{3em}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\headheight}{14pt}
+\fancyhf{}
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{0.2pt}
+\cfoot{\thepage}
+\newsavebox{\reporttable}
+\newcommand{\fitTable}[1]{\sbox{\reporttable}{\input{#1}}\ifdim\wd\reporttable>\linewidth\resizebox{\linewidth}{!}{\usebox{\reporttable}}\else\usebox{\reporttable}\fi}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\hypersetup{pdftitle={Soiling and Obstruction Coverage on Solar Panels: An Evaluation of Segmentation Models},pdfauthor={Arkaprava Ghosh}}
+\begin{document}
+\hypersetup{pageanchor=false}
+\include{Preamble/Frontpage}
+\pagenumbering{roman}
+\hypersetup{pageanchor=true}
+\include{Preamble/Abstract}
+\include{Preamble/Acknowledge}
+\include{Preamble/Abbreviations}
+\include{Preamble/Contents}
+\include{Preamble/Lists}
+\include{Preamble/ChapterMods}
+\include{Chapter1/Chapter1}
+\include{Chapter2/Chapter2}
+\include{Chapter3/Chapter3}
+\include{Chapter4/Chapter4}
+\include{Chapter5/Chapter5}
+\include{Chapter6/Chapter6}
+\include{Chapter7/Chapter7}
+\include{Chapter8/Chapter8}
+\include{Chapter9/Chapter9}
+\include{Chapter10/Chapter10}
+\clearpage
+\phantomsection\addcontentsline{toc}{chapter}{Bibliography}
+\fancyhead[R]{\small Bibliography}
+\bibliographystyle{abbrv}
+\bibliography{bibliography}
+\include{Appendices/Appendices}
+\end{document}

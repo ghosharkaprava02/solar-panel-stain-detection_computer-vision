@@ -1,0 +1,55 @@
+{
+  "checkedDate": "2026-12-17",
+  "roles": [
+    {
+      "name": "Professor Raghunathan Rengaswamy",
+      "rolesUsed": [
+        "Professor, Department of Data Science and AI, IIT Madras",
+        "Head, Walmart Center for Tech Excellence"
+      ],
+      "sources": [
+        "https://wsai.iitm.ac.in/faculty-and-management/raghunathan-rengaswamy/",
+        "https://wcte.iitm.ac.in/center/"
+      ],
+      "note": "The IITM faculty profile explicitly lists the Data Science and AI professorship; only project-relevant roles are used, rather than older or unrelated appointments."
+    },
+    {
+      "name": "Mr Ramesh Murugan Natarajan",
+      "rolesUsed": [
+        "Chief Technology Officer, Walmart Center for Tech Excellence"
+      ],
+      "sources": [
+        "https://wcte.iitm.ac.in/center/"
+      ]
+    },
+    {
+      "name": "Dr Kavitha Muniswamy",
+      "rolesUsed": [
+        "Project Manager, Walmart Center for Tech Excellence"
+      ],
+      "sources": [
+        "https://wcte.iitm.ac.in/center/"
+      ],
+      "note": "The official team page uses Project Manager rather than Project Lead."
+    },
+    {
+      "name": "Dr Jian Liu",
+      "rolesUsed": [
+        "Associate Professor, School of Computer Science, University of Birmingham"
+      ],
+      "sources": [
+        "https://www.birmingham.ac.uk/staff/profiles/computer-science/academic-staff/liu-jian",
+        "https://research.birmingham.ac.uk/en/persons/jian-liu/"
+      ],
+      "note": "The university profile uses Dr as the title and Associate Professor as the rank."
+    }
+  ],
+  "personalDetailsFromUser": [
+    "Raghunathan Rengaswamy is the primary guide",
+    "Jian Liu is the secondary guide and reviewed the final project from the UK while the student worked in India",
+    "The user's mother supported the user throughout the project",
+    "Professor Rengaswamy made time to guide the student despite his hectic schedule",
+    "IIT Madras friends Viraj, Abhishek, Kashif, Puneet, Shivam, Venkata Prakash and Devashish each taught the student a great deal"
+  ],
+  "researchContentChanged": false
+}

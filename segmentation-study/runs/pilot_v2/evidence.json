@@ -1,0 +1,243 @@
+{
+  "recordedUtc": "2026-12-08T21:37:42.311256+00:00",
+  "python": "3.12.16",
+  "splitFingerprint": "79fcbbef5e180ef88fd8bd6ba901003a66d8a1ef3df87109fa8e896674f608d1",
+  "rawArchiveSha256": "e727cb5132cba8c0df8e47942914f33e36f437de19d00c66d51f9e4674b4f6e3",
+  "selectedModel": "unet_resnet34",
+  "checkpoints": [
+    {
+      "model": "unet_resnet34",
+      "sha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b"
+    },
+    {
+      "model": "segformer_b0",
+      "sha256": "2f4b3dbfda255a8b1b24f5d15c9e18541588d7073ef431cf97586e816675f717"
+    },
+    {
+      "model": "upernet_convnextv2_atto",
+      "sha256": "885c6d273bf480ddb9b8e255742eec66593453fbcd9c1eb22c87cb279dce1884"
+    },
+    {
+      "model": "upernet_mobilenetv4",
+      "sha256": "c60e845368cb88c8d079a8701851613f16f9ea9bf6e90454187d40bc9f371a49"
+    }
+  ],
+  "pretrainedWeights": [
+    {
+      "file": ".cache\\torch\\hub\\checkpoints\\convnextv2_atto_1k_224_ema.pt",
+      "sha256": "6ddb7c8a4ccfe4c9e1210d931efa139627d75465cb3a46ebecb79f128bccfaec"
+    },
+    {
+      "file": ".cache\\torch\\hub\\checkpoints\\mit_b0.pth",
+      "sha256": "df468f7f13c4186f25bd3e2caf09e4f927b5b5ac0abccac84011dae747d4c49c"
+    },
+    {
+      "file": ".cache\\torch\\hub\\checkpoints\\resnet34-333f7ec4.pth",
+      "sha256": "333f7ec4c6338da2cbed37f1fc0445f9624f1355633fa1d7eab79a91084c6cef"
+    },
+    {
+      "file": ".cache\\mobilenetv4\\model.safetensors",
+      "sha256": "7a7102ec18f62bbfb555b6fe829bbb5af749516b84174926c29ffdfdfc03aec4"
+    }
+  ],
+  "deliveredCode": [
+    {
+      "file": "acquire.py",
+      "sha256": "5070355209b1d81acc9bf71455af9c0c0657f9b2407b57086653afd98968a1d1"
+    },
+    {
+      "file": "acquire_adaptation.py",
+      "sha256": "5c766c3026fece1f85a84266c95abd1bdd79c911a71e28ab45424e5e23c99ba4"
+    },
+    {
+      "file": "acquire_external.py",
+      "sha256": "63aa8a7842d7caabb57bebe310375c144d1f60c5999e246faf4754de7667cee6"
+    },
+    {
+      "file": "acquire_mobile.py",
+      "sha256": "c62e50b511032b89f72ad61e68d81bc432cd3d36ea3d2a830057237c5003c925"
+    },
+    {
+      "file": "adapt.py",
+      "sha256": "b68039cae12072d7bfd1d539d04ff770994c4b9ffdca969636e6e3857b141fb4"
+    },
+    {
+      "file": "adapt_report.py",
+      "sha256": "a6f71d9c6dc4beadbbdf404d0779a76786943e4cfb67c7fd0d6e92d945f9c257"
+    },
+    {
+      "file": "audit_split.py",
+      "sha256": "58955092faaf3573b9126032ba8ccb76bfefb464bc81dd47a2b460ec7a91fc2f"
+    },
+    {
+      "file": "benchmark.py",
+      "sha256": "f8c3dd2ff825a737786d86e23246f7ff87fc27538c6d7e4e4995b7ccf726f45c"
+    },
+    {
+      "file": "check_models.py",
+      "sha256": "b712938fc53f0d8da01399757ba636ab4b0459ffe05cc0827ae223bbd0b028a6"
+    },
+    {
+      "file": "evaluate_external.py",
+      "sha256": "f9f6d5a1e9080b0a8090e463acd15dbac062eedc3700cbec6c69333667ca077d"
+    },
+    {
+      "file": "figures.py",
+      "sha256": "f08a24dbd6bf17e073cb21840a324185385864a8affca956856c6c6f291b7c57"
+    },
+    {
+      "file": "finish.py",
+      "sha256": "9f9523683a1b02ea93cc32aedb09ce013768147fa2106d3c25752ab21b5d6876"
+    },
+    {
+      "file": "finish_adaptation.py",
+      "sha256": "8959198564a58556f2dc371189fc638098265318c5d6ad2dc120ead6a5d3ddcb"
+    },
+    {
+      "file": "freeze_evidence.py",
+      "sha256": "17654cadf611d4c3992f481d8e4a8bca159684e9225da66a8a816effa8cf5f12"
+    },
+    {
+      "file": "inspect_archive.py",
+      "sha256": "ec639670500d7a1b8080fa9693b895de2c6ec252e57c82bc4ff11c5372e0ce28"
+    },
+    {
+      "file": "make_example.py",
+      "sha256": "ca955caee7d0e00fef215fae9cd3d86176035814c20b2dc62c5395ddb10fab91"
+    },
+    {
+      "file": "measure_latency.py",
+      "sha256": "09c6c0f2d9fa95226278d30cb1825eeed26759d00b4b22caea28d41ec5a61fb4"
+    },
+    {
+      "file": "merge_runs.py",
+      "sha256": "17e49fa5032faa14eb100b5755f0fe581a56516b70bf31bb58a18474f850171a"
+    },
+    {
+      "file": "models.py",
+      "sha256": "753a8bfbfb8637c163bf745372a4755f7eb14b4c93ba687e5f0d5b12cbf10ffa"
+    },
+    {
+      "file": "model_card.py",
+      "sha256": "b826d63006677a9b206515822ae0879a30251fe2c2f3268ec3392577bb362dd3"
+    },
+    {
+      "file": "policies.py",
+      "sha256": "2c0646258511ea28b0b32c994cf207524d109b26955674b4b7ee93bf60dad6a8"
+    },
+    {
+      "file": "predict.py",
+      "sha256": "b37346ddca73c915d70b18f1f285a831d49247a02b53bf4f18085cf914149418"
+    },
+    {
+      "file": "prepare.py",
+      "sha256": "bd8c1a1c32898f07e6184343efeeec146887d17cfb42d384175f71088d2e0972"
+    },
+    {
+      "file": "progress.py",
+      "sha256": "6def233ea6aba8fb1d0c2fd9e507e240f865696508bfe5396fa8f2448e69da93"
+    },
+    {
+      "file": "serve.py",
+      "sha256": "d007df65930e6c32d73a0307af20bd038088ba30f6611135b42df381236f7a9e"
+    },
+    {
+      "file": "smoke_app.py",
+      "sha256": "27598781670388c60dd00a6e37051825bd6b5d0ee3300e59d698e5e597d78980"
+    },
+    {
+      "file": "summarise.py",
+      "sha256": "5b0db6c50d66d2330e41b1adb0dfeb1acbde9488f97f0a1d26dd53908bd92e3c"
+    },
+    {
+      "file": "test_idle_connection.py",
+      "sha256": "d0541f3e51bfddc531a4c3c3f5035701fac20373e47a4f184c52d3a2eead61f5"
+    },
+    {
+      "file": "test_protocol.py",
+      "sha256": "d37d2394367779a160e6b99ee90ad46ed9508bbcee45abf1079d133513eda65a"
+    },
+    {
+      "file": "run-adaptation.ps1",
+      "sha256": "2518e806422298a955bd4d623f0413c9ed7a8a7da7276be2e1c6bfac6351a8ea"
+    },
+    {
+      "file": "run-study.ps1",
+      "sha256": "fa791c4a1d1b551c342208d3c5d9e0259cca11e03c00cdc7ebb43d48b22710ab"
+    },
+    {
+      "file": "start-test-screen.ps1",
+      "sha256": "e141cbc38061c20605244035ba045cb96bad8e38e95eeeb63d451c1c99092c80"
+    },
+    {
+      "file": "adaptation-protocol.json",
+      "sha256": "1bf9449dc4b813b296257bdbb3c23c78383d9e87a2d1270c0c56d615209eaa26"
+    },
+    {
+      "file": "candidates.json",
+      "sha256": "ec5d50a88b6a16f703aeccbef3ec6a0ab56ba07a333177919a13f14388aea4a0"
+    },
+    {
+      "file": "model-checks.json",
+      "sha256": "1b6d5002c6ab93c5d73dfc7379549002948dcec34bc81f6250fee8ade606a04b"
+    },
+    {
+      "file": "ADAPTATION_REPORT.md",
+      "sha256": "541bf246b50cc75365eedfef2622dd56dd8d4730d4109668ba332a15a7cc4825"
+    },
+    {
+      "file": "DATA_REGISTER.md",
+      "sha256": "1fad95b5cef82b944f5126e2b2b923cd9fbb780a8c2a5be997f77be960953e66"
+    },
+    {
+      "file": "DISSERTATION_NOTES.md",
+      "sha256": "36fd93a965433fd6f7efd9a719220f31b0ac67b2bd0839b255b155b221151000"
+    },
+    {
+      "file": "EXPERIMENT_LOG.md",
+      "sha256": "f0b39e0768007008984ffb6578086dcd19023f410c9ab9da926df4006ba6bd52"
+    },
+    {
+      "file": "README.md",
+      "sha256": "fb1b234bf8c17528c9abfae31b7824a2f7b037e6e729e3f9c6664e9d91850bba"
+    },
+    {
+      "file": "RUNBOOK.md",
+      "sha256": "34e5638056e662637c19208e9e22f853812c9ce5091381abee026aa060472808"
+    },
+    {
+      "file": "STATUS.md",
+      "sha256": "222d98aa0fffd10b13a2d1f56b2dfc9658bb047115ed52b524b9f1020f261b68"
+    },
+    {
+      "file": "STUDY_REPORT.md",
+      "sha256": "6b706633dbb47e1fd9e0f19687c158aa5e34f5f1880c689f85eb3bae486d2fd2"
+    },
+    {
+      "file": "requirements.lock.txt",
+      "sha256": "554b2ffb30fb650babae09a7064fff3a2060e546d6ba9d79cbafb7fbf1a0ef8f"
+    },
+    {
+      "file": "web\\index.html",
+      "sha256": "03f1710cb8f5cb60bd53110b036831142d1ca3aa65260a1f30591aa73d52af9d"
+    },
+    {
+      "file": "web\\app.js",
+      "sha256": "e95fc00cdfdbd71d6258f987a2175a0b58adb40fc7248d611ef4aabcb3c4fcc2"
+    },
+    {
+      "file": "web\\request.mjs",
+      "sha256": "20ef9c060bafeb7ab6aa875c299634b3364f6f934098ffbf3473d3a1fdeaee35"
+    },
+    {
+      "file": "test-request.mjs",
+      "sha256": "d04d4ca2149da0666f527819278b5bf75d43d2db18ec08a31e80a59e2bb21c7d"
+    }
+  ],
+  "snapshotScope": "Final delivered source; EXPERIMENT_LOG.md records changes during execution. Model training protocol/history is separately saved per run. Frozen dependency versions are requirements.lock.txt.",
+  "adaptation": {
+    "checkpointSha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b",
+    "resultsSha256": "1e798523cf7623991302e00d6d8d374ce89179c6f9c071de605d6490f793571c",
+    "cohortManifestSha256": "95b343ffe6f572d0baecebc4d652f0bfb5bd9011ed52059cfdcb702f5788d014"
+  }
+}

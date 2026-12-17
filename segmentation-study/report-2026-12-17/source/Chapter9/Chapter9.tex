@@ -1,0 +1,20 @@
+\chapter{Discussion and Limitations}
+The main finding is a large matched release-level improvement in area error and spatial overlap. Its interpretation has several constraints. The old and adapted pipelines differ in input resolution, auxiliary training, thresholds and screening, so the before/after result measures their combined change. It does not isolate adding target data as the sole cause. The within-target objective comparison is narrower, but still uses one seed and validation-selected checkpoints.
+
+The assessment region comes from author validity geometry. That gives an exact denominator for the derived crop, without establishing automatic module extraction. It can exclude edge deposits, including an entire test deposit. Agreement with a crop mask therefore does not establish whole-module coverage or physical square metres. The class and boundary accuracy of the author masks also remain uncertain; this study checks consistency rather than independently re-annotating them.
+
+Similarity groups reduce detected overlap but do not replace missing provenance. The 628 crops are not 628 independent installations. Leaves and Paper retain only 32 and 36 training crops, and Droppings has five test components. Equal-group weighting avoids giving long sequences excessive influence, but cannot create site or configuration diversity. Natural provenance of each deposited material is not independently verified.
+
+Source, UAV and SoilingNet errors have different meanings. The source pilot's 0.708 pp and target 0.753 pp involve different masks, sources, framing and weighting, so they cannot rank generalisation by magnitude alone. The meaningful before/after comparison uses identical target crops. Shared DeepSolarEye origin and three source-camera test dates prevent the SoilingNet result from becoming an independent field-site confirmation.
+
+Six-epoch CPU budgets leave convergence unresolved, while one target seed leaves training variability unmeasured. Higher resolution may preserve small deposits where original photographs contain detail, but cannot add detail to already small crops. Independent natural-soiling masks, verified session/panel grouping and repeated seeds would strengthen the evidence more than continued tuning against this observed test. A target-data ablation and fixed-checkpoint objective comparison would help identify which changes drive the gain. These are proposed experiments, not completed work.
+
+\section{Sources of measurement error}
+The measurement has several stages. Reference uncertainty affects the target against which predictions are scored. Framing uncertainty affects the denominator and which edge deposits remain observable. Resizing can remove or alias small structures. Segmentation and thresholding affect the predicted support. Screening adds a separate image-level failure mode. These errors should not be attributed to the architecture alone.
+
+The matched UAV benchmark controls the assessed region for each comparison, but does not validate automatic framing or real-world material provenance. Its reference range also ends below 20\% coverage. Consequently, the ability to display percentages up to 100\% is an arithmetic property of the interface, rather than empirical support for heavily covered panels. Testing high-coverage and naturally soiled cases requires suitable new references.
+
+\section{Research interpretation}
+The result supports target-specific adaptation under a transparent protocol. It also supports retaining negative findings: the area penalty is not uniformly useful, the initial validation winner is not the same as every descriptive test winner, and a specialised target model can fail the safeguards for an earlier domain. These findings are more defensible than claiming one model works best on any panel image.
+
+The application is a research prototype for visible coverage assessment. Repeated seeds, stronger provenance and independent-site masks would make a more reliable basis for field claims. A decision study relating coverage to output loss, cleaning cost and material type would be needed before a maintenance policy could be validated.

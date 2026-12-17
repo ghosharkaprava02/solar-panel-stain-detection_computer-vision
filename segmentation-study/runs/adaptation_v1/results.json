@@ -1,0 +1,1780 @@
+{
+  "status": "complete",
+  "protocol": {
+    "stage": "Exploratory real-clean-negative adaptation after the original 50-image diagnostic failed",
+    "revision": "adb5be58b27d58f3631496df187817380b0b75de",
+    "seed": 43,
+    "trainCleanImages": 128,
+    "validationPerClass": 25,
+    "freshTestPerClass": 50,
+    "epochs": 3,
+    "stepsPerEpoch": 128,
+    "batchPositive": 4,
+    "batchClean": 4,
+    "learningRate": 3e-05,
+    "batchNorm": "Freeze running statistics during adaptation; affine parameters remain trainable.",
+    "pixelThreshold": "Keep the selected U-Net's original validation-selected threshold, no new pixel threshold search",
+    "dirtyFrameFraction": 0.005,
+    "selection": "Among baseline and adapted checkpoints whose source validation Dice is at least baseline minus 0.05, maximize new image-validation balanced accuracy at the fixed 0.5% rule; tie by source validation Dice, then earlier checkpoint.",
+    "maskStatus": "Only existing author stain masks are pixel references. Public clean image labels supply weak all-zero stain masks during training, assuming the clean label is correct; no dirty image label becomes a positive pixel mask.",
+    "holdout": "Freeze fresh publisher test images before training, excluding the first diagnostic 50 and exact/very-close perceptual matches across cohorts. Final test never selects a checkpoint or threshold. Site independence is not verified.",
+    "nearDuplicateRule": "Exclude equal decoded RGB hashes, or 63-bit DCT distance <= 2 AND RMS difference <= 0.03 on 32x32 normalized grayscale. Homogeneous images may also be conservatively excluded.",
+    "scope": "Selected-architecture adaptation experiment, not a repeated four-model comparison or independent real pixel validation. The original external test is now diagnostic. New image-level labels cannot validate mask areas.",
+    "sourceSplitFingerprint": "79fcbbef5e180ef88fd8bd6ba901003a66d8a1ef3df87109fa8e896674f608d1",
+    "newCohortFingerprint": "124347b55d433a12d666f7c39cf4c9a314dc77d5049f3f6b0043601a3cb5d33c",
+    "selectedArchitecture": "unet_resnet34",
+    "fixedPixelThreshold": 0.4,
+    "initialCheckpointSha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b",
+    "selectionData": "New image-label validation and original pixel validation only; fresh test is not inspected until selection is locked."
+  },
+  "selectedEpoch": 0,
+  "selection": {
+    "epoch": 0,
+    "loss": null,
+    "sourceValidationDice": 0.7347336402642276,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": true
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "loss": null,
+      "sourceValidationDice": 0.7347336402642276,
+      "imageValidationBalancedAccuracy": 0.5,
+      "validationConfusion": {
+        "tp": 25,
+        "tn": 0,
+        "fp": 25,
+        "fn": 0
+      },
+      "eligible": true
+    },
+    {
+      "epoch": 1,
+      "loss": 0.4295600885525346,
+      "sourceValidationDice": 0.7217867138046987,
+      "imageValidationBalancedAccuracy": 0.42000000000000004,
+      "validationConfusion": {
+        "tp": 5,
+        "tn": 16,
+        "fp": 9,
+        "fn": 20
+      },
+      "eligible": true
+    },
+    {
+      "epoch": 2,
+      "loss": 0.8622821278113406,
+      "sourceValidationDice": 0.562761374504812,
+      "imageValidationBalancedAccuracy": 0.56,
+      "validationConfusion": {
+        "tp": 25,
+        "tn": 3,
+        "fp": 22,
+        "fn": 0
+      },
+      "eligible": false
+    },
+    {
+      "epoch": 3,
+      "loss": 0.3066958249837626,
+      "sourceValidationDice": 0.7203657471939182,
+      "imageValidationBalancedAccuracy": 0.48000000000000004,
+      "validationConfusion": {
+        "tp": 1,
+        "tn": 23,
+        "fp": 2,
+        "fn": 24
+      },
+      "eligible": true
+    }
+  ],
+  "trainingSeconds": 655.7198691368103,
+  "results": {
+    "baseline": {
+      "sourceTest": {
+        "meanDice": 0.8392957398188814,
+        "meanIoU": 0.743287007748547,
+        "cropCoverageMAE_PP": 0.7078313684071934,
+        "pixelPrecision": 0.9504493810412074,
+        "pixelRecall": 0.9307361463989771,
+        "cleanSpecificity": null,
+        "cleanSpecificityReason": "No verified clean source photos in this pilot.",
+        "perImage": [
+          {
+            "id": "efee77326eb5c680f4",
+            "dice": 0.9229475100942126,
+            "iou": 0.8569197125898157,
+            "predictedCropCoveragePct": 17.990022239586466,
+            "referenceCropCoveragePct": 17.737572879725914,
+            "coverageErrorPP": 0.2524493598605515,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "9dba6cd91cf43a3922",
+            "dice": 0.9445196211096076,
+            "iou": 0.8948717948717949,
+            "predictedCropCoveragePct": 29.27210434573541,
+            "referenceCropCoveragePct": 28.47268137284366,
+            "coverageErrorPP": 0.7994229728917501,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7d06a8a5c7dad2eaae",
+            "dice": 0.8927291886195996,
+            "iou": 0.8062428625808907,
+            "predictedCropCoveragePct": 13.998918074172026,
+            "referenceCropCoveragePct": 14.521848891026027,
+            "coverageErrorPP": 0.5229308168540003,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "1da016b760a15a514f",
+            "dice": 0.9078479628110473,
+            "iou": 0.8312468703054582,
+            "predictedCropCoveragePct": 10.78920478451644,
+            "referenceCropCoveragePct": 11.191921620484463,
+            "coverageErrorPP": 0.40271683596802416,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b90f44a6137137380e",
+            "dice": 0.928395061728395,
+            "iou": 0.8663594470046083,
+            "predictedCropCoveragePct": 4.670313157420208,
+            "referenceCropCoveragePct": 5.0670192943439325,
+            "coverageErrorPP": 0.3967061369237246,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "02858b7af79adf6b4c",
+            "dice": 0.9217619986850756,
+            "iou": 0.8548780487804878,
+            "predictedCropCoveragePct": 4.423874496603955,
+            "referenceCropCoveragePct": 4.7183987497745985,
+            "coverageErrorPP": 0.2945242531706437,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b6cd52e2e075139871",
+            "dice": 0.9833615872417907,
+            "iou": 0.9672677865612648,
+            "predictedCropCoveragePct": 47.57468293562541,
+            "referenceCropCoveragePct": 48.1577207429224,
+            "coverageErrorPP": 0.5830378072969877,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "0784587177b94def72",
+            "dice": 0.9701412861667675,
+            "iou": 0.9420139608818854,
+            "predictedCropCoveragePct": 83.30828875398208,
+            "referenceCropCoveragePct": 85.58634369177135,
+            "coverageErrorPP": 2.2780549377892645,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3f31ba0e15827b01c5",
+            "dice": 0.9490973660846405,
+            "iou": 0.9031258800337933,
+            "predictedCropCoveragePct": 59.49389914047004,
+            "referenceCropCoveragePct": 62.36701328364489,
+            "coverageErrorPP": 2.8731141431748486,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "ae34ce8936df1e8d59",
+            "dice": 0.9509746012994684,
+            "iou": 0.9065315315315315,
+            "predictedCropCoveragePct": 40.50009016048566,
+            "referenceCropCoveragePct": 40.90881769549799,
+            "coverageErrorPP": 0.40872753501232095,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "cffa24928f05a9a567",
+            "dice": 0.5116279069767442,
+            "iou": 0.34375,
+            "predictedCropCoveragePct": 0.15026747610747132,
+            "referenceCropCoveragePct": 0.36665264170223,
+            "coverageErrorPP": 0.21638516559475868,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "442596104b017c9d18",
+            "dice": 0.784180790960452,
+            "iou": 0.6449814126394052,
+            "predictedCropCoveragePct": 5.012923002945242,
+            "referenceCropCoveragePct": 5.626014305463725,
+            "coverageErrorPP": 0.6130913025184828,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "939c795b7ce200e369",
+            "dice": 0.7868403015764222,
+            "iou": 0.6485875706214689,
+            "predictedCropCoveragePct": 4.688345254553104,
+            "referenceCropCoveragePct": 4.081264651078921,
+            "coverageErrorPP": 0.6070806034741839,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "f8f5d1d50096ce93ac",
+            "dice": 0.8511927300265051,
+            "iou": 0.7409360580092288,
+            "predictedCropCoveragePct": 7.284967241690208,
+            "referenceCropCoveragePct": 8.58928893430306,
+            "coverageErrorPP": 1.3043216926128505,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "e20d3daca40231ecfe",
+            "dice": 0.7824074074074074,
+            "iou": 0.6425855513307985,
+            "predictedCropCoveragePct": 1.1660756145939772,
+            "referenceCropCoveragePct": 1.4305463725431269,
+            "coverageErrorPP": 0.2644707579491496,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7acbd766097c47b5c0",
+            "dice": 0.8423772609819121,
+            "iou": 0.7276785714285714,
+            "predictedCropCoveragePct": 6.479533569754162,
+            "referenceCropCoveragePct": 5.151169080964116,
+            "coverageErrorPP": 1.3283644887900459,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3e00e3971d44dbef73",
+            "dice": 0.8548504741064916,
+            "iou": 0.7464968152866241,
+            "predictedCropCoveragePct": 4.399831700426759,
+            "referenceCropCoveragePct": 3.8408366893069665,
+            "coverageErrorPP": 0.5589950111197929,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "07b0ec3cc9fb32bf96",
+            "dice": 0.7244094488188977,
+            "iou": 0.5679012345679012,
+            "predictedCropCoveragePct": 1.3103323916571497,
+            "referenceCropCoveragePct": 1.7431027228466671,
+            "coverageErrorPP": 0.43277033118951735,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "5135965079d3ccc416",
+            "dice": 0.5578947368421052,
+            "iou": 0.38686131386861317,
+            "predictedCropCoveragePct": 0.34260984552503454,
+            "referenceCropCoveragePct": 0.7994229728917474,
+            "coverageErrorPP": 0.45681312736671287,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "89183e80e06513acec",
+            "dice": 0.6229508196721312,
+            "iou": 0.4523809523809524,
+            "predictedCropCoveragePct": 0.11420328184167819,
+            "referenceCropCoveragePct": 0.2524493598605518,
+            "coverageErrorPP": 0.13824607801887356,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "dcf0bc372315e033f0",
+            "dice": 0.9347024749868352,
+            "iou": 0.8774097874443895,
+            "predictedCropCoveragePct": 11.480435174610808,
+            "referenceCropCoveragePct": 11.348199795636232,
+            "coverageErrorPP": 0.13223537897457532,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          }
+        ]
+      },
+      "freshImageTest": {
+        "n": 100,
+        "tp": 50,
+        "tn": 0,
+        "fp": 50,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "balancedAccuracy": 0.5,
+        "f1": 0.6666666666666666,
+        "ROC_AUC": 0.5764,
+        "perImage": [
+          {
+            "source": "test/general_0862_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.172119140625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0804_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6470947265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0772_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.36163330078125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0393_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.380859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0452_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.586181640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0632_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2886962890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0532_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7197265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0217_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5888671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1465_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5506591796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0699_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.88079833984375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0022_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.82061767578125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0703_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.281005859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0787_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.48748779296875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0015_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.52001953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0846_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5308837890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0021_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.4287109375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1490_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.48016357421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0412_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.162841796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0711_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7535400390625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0001_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.33380126953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0467_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.974609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0529_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.30462646484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0245_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5855712890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0515_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5179443359375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0526_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.336181640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0517_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.71990966796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0302_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.82427978515625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0199_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5234375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0011_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.478271484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0664_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.58502197265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0346_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.59735107421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0279_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.68731689453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0838_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.60089111328125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0263_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.23492431640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0453_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6080322265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0286_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5445556640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0769_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.70831298828125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0705_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.65386962890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0563_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.05462646484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/plain_0032_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.46337890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0331_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.562255859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0036_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7391357421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0797_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.386474609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0056_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.34185791015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0566_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.26580810546875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0041_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.76165771484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0730_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2294921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0047_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.54522705078125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0799_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7650146484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0026_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.34930419921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1373_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.24383544921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1312_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.38946533203125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1291_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.737548828125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1037_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.89263916015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1185_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.48248291015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1008_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.35577392578125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1214_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.47845458984375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0115_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5538330078125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1125_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6297607421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0107_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.318115234375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1103_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.37713623046875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1162_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.31207275390625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1159_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.56719970703125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1427_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3828125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1472_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7098388671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0958_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5323486328125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1035_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.651611328125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1208_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.664794921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1204_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.33074951171875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0093_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.4320068359375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0033_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.97265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0078_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.75958251953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1143_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.82470703125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1364_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.52032470703125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1382_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.75390625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0131_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.798583984375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0108_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.68743896484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1212_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.71453857421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1336_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.59716796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0955_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3719482421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1215_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5609130859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1040_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6513671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1221_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.40435791015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1276_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.624755859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0977_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.934814453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1148_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.41717529296875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0925_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.472412109375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0149_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7208251953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1197_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.64886474609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0968_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.787109375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1191_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7406005859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1386_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.216064453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0118_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5726318359375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0119_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.57879638671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0101_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7554931640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1147_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.4627685546875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1351_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.41387939453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1329_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.30120849609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1001_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8463134765625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1203_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.575439453125,
+            "predictedDirty": true
+          }
+        ]
+      }
+    },
+    "selectedAdaptation": {
+      "sourceTest": {
+        "meanDice": 0.8392957398188814,
+        "meanIoU": 0.743287007748547,
+        "cropCoverageMAE_PP": 0.7078313684071934,
+        "pixelPrecision": 0.9504493810412074,
+        "pixelRecall": 0.9307361463989771,
+        "cleanSpecificity": null,
+        "cleanSpecificityReason": "No verified clean source photos in this pilot.",
+        "perImage": [
+          {
+            "id": "efee77326eb5c680f4",
+            "dice": 0.9229475100942126,
+            "iou": 0.8569197125898157,
+            "predictedCropCoveragePct": 17.990022239586466,
+            "referenceCropCoveragePct": 17.737572879725914,
+            "coverageErrorPP": 0.2524493598605515,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "9dba6cd91cf43a3922",
+            "dice": 0.9445196211096076,
+            "iou": 0.8948717948717949,
+            "predictedCropCoveragePct": 29.27210434573541,
+            "referenceCropCoveragePct": 28.47268137284366,
+            "coverageErrorPP": 0.7994229728917501,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7d06a8a5c7dad2eaae",
+            "dice": 0.8927291886195996,
+            "iou": 0.8062428625808907,
+            "predictedCropCoveragePct": 13.998918074172026,
+            "referenceCropCoveragePct": 14.521848891026027,
+            "coverageErrorPP": 0.5229308168540003,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "1da016b760a15a514f",
+            "dice": 0.9078479628110473,
+            "iou": 0.8312468703054582,
+            "predictedCropCoveragePct": 10.78920478451644,
+            "referenceCropCoveragePct": 11.191921620484463,
+            "coverageErrorPP": 0.40271683596802416,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b90f44a6137137380e",
+            "dice": 0.928395061728395,
+            "iou": 0.8663594470046083,
+            "predictedCropCoveragePct": 4.670313157420208,
+            "referenceCropCoveragePct": 5.0670192943439325,
+            "coverageErrorPP": 0.3967061369237246,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "02858b7af79adf6b4c",
+            "dice": 0.9217619986850756,
+            "iou": 0.8548780487804878,
+            "predictedCropCoveragePct": 4.423874496603955,
+            "referenceCropCoveragePct": 4.7183987497745985,
+            "coverageErrorPP": 0.2945242531706437,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b6cd52e2e075139871",
+            "dice": 0.9833615872417907,
+            "iou": 0.9672677865612648,
+            "predictedCropCoveragePct": 47.57468293562541,
+            "referenceCropCoveragePct": 48.1577207429224,
+            "coverageErrorPP": 0.5830378072969877,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "0784587177b94def72",
+            "dice": 0.9701412861667675,
+            "iou": 0.9420139608818854,
+            "predictedCropCoveragePct": 83.30828875398208,
+            "referenceCropCoveragePct": 85.58634369177135,
+            "coverageErrorPP": 2.2780549377892645,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3f31ba0e15827b01c5",
+            "dice": 0.9490973660846405,
+            "iou": 0.9031258800337933,
+            "predictedCropCoveragePct": 59.49389914047004,
+            "referenceCropCoveragePct": 62.36701328364489,
+            "coverageErrorPP": 2.8731141431748486,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "ae34ce8936df1e8d59",
+            "dice": 0.9509746012994684,
+            "iou": 0.9065315315315315,
+            "predictedCropCoveragePct": 40.50009016048566,
+            "referenceCropCoveragePct": 40.90881769549799,
+            "coverageErrorPP": 0.40872753501232095,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "cffa24928f05a9a567",
+            "dice": 0.5116279069767442,
+            "iou": 0.34375,
+            "predictedCropCoveragePct": 0.15026747610747132,
+            "referenceCropCoveragePct": 0.36665264170223,
+            "coverageErrorPP": 0.21638516559475868,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "442596104b017c9d18",
+            "dice": 0.784180790960452,
+            "iou": 0.6449814126394052,
+            "predictedCropCoveragePct": 5.012923002945242,
+            "referenceCropCoveragePct": 5.626014305463725,
+            "coverageErrorPP": 0.6130913025184828,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "939c795b7ce200e369",
+            "dice": 0.7868403015764222,
+            "iou": 0.6485875706214689,
+            "predictedCropCoveragePct": 4.688345254553104,
+            "referenceCropCoveragePct": 4.081264651078921,
+            "coverageErrorPP": 0.6070806034741839,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "f8f5d1d50096ce93ac",
+            "dice": 0.8511927300265051,
+            "iou": 0.7409360580092288,
+            "predictedCropCoveragePct": 7.284967241690208,
+            "referenceCropCoveragePct": 8.58928893430306,
+            "coverageErrorPP": 1.3043216926128505,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "e20d3daca40231ecfe",
+            "dice": 0.7824074074074074,
+            "iou": 0.6425855513307985,
+            "predictedCropCoveragePct": 1.1660756145939772,
+            "referenceCropCoveragePct": 1.4305463725431269,
+            "coverageErrorPP": 0.2644707579491496,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7acbd766097c47b5c0",
+            "dice": 0.8423772609819121,
+            "iou": 0.7276785714285714,
+            "predictedCropCoveragePct": 6.479533569754162,
+            "referenceCropCoveragePct": 5.151169080964116,
+            "coverageErrorPP": 1.3283644887900459,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3e00e3971d44dbef73",
+            "dice": 0.8548504741064916,
+            "iou": 0.7464968152866241,
+            "predictedCropCoveragePct": 4.399831700426759,
+            "referenceCropCoveragePct": 3.8408366893069665,
+            "coverageErrorPP": 0.5589950111197929,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "07b0ec3cc9fb32bf96",
+            "dice": 0.7244094488188977,
+            "iou": 0.5679012345679012,
+            "predictedCropCoveragePct": 1.3103323916571497,
+            "referenceCropCoveragePct": 1.7431027228466671,
+            "coverageErrorPP": 0.43277033118951735,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "5135965079d3ccc416",
+            "dice": 0.5578947368421052,
+            "iou": 0.38686131386861317,
+            "predictedCropCoveragePct": 0.34260984552503454,
+            "referenceCropCoveragePct": 0.7994229728917474,
+            "coverageErrorPP": 0.45681312736671287,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "89183e80e06513acec",
+            "dice": 0.6229508196721312,
+            "iou": 0.4523809523809524,
+            "predictedCropCoveragePct": 0.11420328184167819,
+            "referenceCropCoveragePct": 0.2524493598605518,
+            "coverageErrorPP": 0.13824607801887356,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "dcf0bc372315e033f0",
+            "dice": 0.9347024749868352,
+            "iou": 0.8774097874443895,
+            "predictedCropCoveragePct": 11.480435174610808,
+            "referenceCropCoveragePct": 11.348199795636232,
+            "coverageErrorPP": 0.13223537897457532,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          }
+        ]
+      },
+      "freshImageTest": {
+        "n": 100,
+        "tp": 50,
+        "tn": 0,
+        "fp": 50,
+        "fn": 0,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "balancedAccuracy": 0.5,
+        "f1": 0.6666666666666666,
+        "ROC_AUC": 0.5764,
+        "perImage": [
+          {
+            "source": "test/general_0862_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.172119140625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0804_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6470947265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0772_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.36163330078125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0393_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.380859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0452_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.586181640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0632_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2886962890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0532_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7197265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0217_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5888671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1465_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5506591796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0699_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.88079833984375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0022_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.82061767578125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0703_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.281005859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0787_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.48748779296875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0015_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.52001953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0846_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5308837890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0021_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.4287109375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1490_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.48016357421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0412_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.162841796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0711_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7535400390625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0001_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.33380126953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0467_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.974609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0529_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.30462646484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0245_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5855712890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0515_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5179443359375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0526_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.336181640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0517_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.71990966796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0302_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.82427978515625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0199_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5234375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0011_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.478271484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0664_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.58502197265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0346_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.59735107421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0279_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.68731689453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0838_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.60089111328125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0263_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.23492431640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0453_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6080322265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0286_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5445556640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0769_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.70831298828125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0705_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.65386962890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0563_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.05462646484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/plain_0032_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.46337890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0331_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.562255859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0036_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7391357421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0797_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.386474609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0056_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.34185791015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0566_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.26580810546875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0041_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.76165771484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0730_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2294921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/city_0047_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.54522705078125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0799_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7650146484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0026_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.34930419921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1373_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.24383544921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1312_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.38946533203125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1291_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.737548828125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1037_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.89263916015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1185_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.48248291015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1008_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.35577392578125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1214_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.47845458984375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0115_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5538330078125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1125_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6297607421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0107_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.318115234375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1103_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.37713623046875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1162_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.31207275390625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1159_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.56719970703125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1427_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3828125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1472_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7098388671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0958_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5323486328125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1035_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.651611328125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1208_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.664794921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1204_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.33074951171875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0093_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.4320068359375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0033_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.97265625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0078_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.75958251953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1143_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.82470703125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1364_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.52032470703125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1382_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.75390625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0131_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.798583984375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0108_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.68743896484375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1212_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.71453857421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1336_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.59716796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0955_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3719482421875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1215_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5609130859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1040_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6513671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1221_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.40435791015625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1276_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.624755859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0977_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.934814453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1148_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.41717529296875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0925_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.472412109375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0149_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7208251953125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1197_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.64886474609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0968_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.787109375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1191_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7406005859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1386_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.216064453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0118_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5726318359375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0119_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.57879638671875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0101_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7554931640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1147_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.4627685546875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1351_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.41387939453125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1329_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.30120849609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1001_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8463134765625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1203_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.575439453125,
+            "predictedDirty": true
+          }
+        ]
+      }
+    }
+  },
+  "limits": "The original external 50 are diagnostic. The fresh holdout has publisher image labels, not pixel masks; source/site independence is not established. Clean labels yield weak zero masks only during training. Original source test is a paired re-evaluation, not a new independent pixel benchmark."
+}

@@ -1,0 +1,348 @@
+{
+  "status": "passed",
+  "date": "2026-12-17",
+  "pdf": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\output\\pdf\\SolarSight_Masters_Project_Report_Final.pdf",
+  "pdfSha256": "12d2ffc059a73e23d8ba65314312e1e5f0bcacd9ad4a6f6348a0e56a4da6da30",
+  "physicalPages": 40,
+  "pageLimitInclusive": 40,
+  "frontMatterPagesIncludingCover": 8,
+  "mainTextReferencesAndAppendicesPages": 32,
+  "mainChapters": 10,
+  "appendices": 2,
+  "figures": 4,
+  "tables": 10,
+  "algorithms": 1,
+  "references": 12,
+  "pageSize": "A4",
+  "fontSize": "10 pt",
+  "chapterStyle": "Sonny, as supplied",
+  "bibliographyStyle": "abbrv, as supplied",
+  "allReferencedKeysResolved": true,
+  "noOverfullBoxes": true,
+  "allFontsEmbedded": {
+    "/IHAIZV+LMRoman10-Bold-Identity-H": true,
+    "/BZIVMZ+LMRoman10-Regular-Identity-H": true,
+    "/IXFAWU+LMSans12-Regular-Identity-H": true,
+    "/CAFSZL+CMR10": true,
+    "/DDIEWW+CMMI7": true,
+    "/FKPJSN+CMMI10": true,
+    "/TQTHRL+LMSans17-Regular-Identity-H": true,
+    "/PVTTLK+CMSY10": true,
+    "/YEUUOC+LMMono10-Regular-Identity-H": true,
+    "/JAGKKY+CMEX10": true,
+    "/NOMARO+CMSY7": true,
+    "/KPXLOM+CMR7": true,
+    "/UTACNV+CMMI5": true,
+    "/FZDNHS+CMMI9": true,
+    "/DZGKAF+CMMI8": true,
+    "/GJMHKB+CMMI6": true,
+    "/AAAAAA+ArialMT": true,
+    "/NITCSQ+CMR9": true,
+    "/AKHCZK+LMRoman10-Italic-Identity-H": true,
+    "/VDVGTR+LMMono9-Regular-Identity-H": true,
+    "/UBBQTN+CMSY9": true,
+    "/LPOGEQ+CMSY6": true,
+    "/GQYLQL+CMR6": true
+  },
+  "pageChecks": [
+    {
+      "physicalPage": 1,
+      "renderSha256": "147acb5a3a326d86dd09da2120ee42eef448a8a4fb6c6779c159ed1b3136a612",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 2,
+      "renderSha256": "10880aea4471f44bcdd8eeb7994ebacaf7b8aba22d77174363cdf00434260f5a",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 3,
+      "renderSha256": "42c2aa4a193397817b3e3ce5744f933a441c34488812c0baf062b3a5a3e9d079",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 4,
+      "renderSha256": "1194f33b78129605016b07a3fa8cd7cf9fcc12b2815634e0377191d0ba2871cf",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 5,
+      "renderSha256": "dff091b29fc51f39a0bb9f0eae723cfd076a75950ca03a659d581b639235d5e3",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 6,
+      "renderSha256": "646faa950f06201bafbc0ec590910a70771f883fedc3a32efd9f6a55fa65fc32",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 7,
+      "renderSha256": "c100b5528ac142248ae7283534ba5de5876ecd42faaca0f357cc741c82963403",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 8,
+      "renderSha256": "79431ef268e3491039660a3ef9e6897052135fe6b9f45111a9ea1238d280367d",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 9,
+      "renderSha256": "a3830752f0e40ac3eb9cfc0e532f9740142d562faa77b652abc2a4c4181b8998",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 10,
+      "renderSha256": "86e8bc6d33c040431a26ec665d0bcbd64b2408dd11c77fade10911a257928b7e",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 11,
+      "renderSha256": "d36840ff6ddd4f86a81db15cd3080bda27896317c0ec89c20f801b1f6b73b909",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 12,
+      "renderSha256": "04776ff98841c8eb73d96bf0e14a2f4168400ae2fed08cf4d470749978bbd16e",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 13,
+      "renderSha256": "708e0776a8d2f55aa93083fc129b357e9dd0646c500654a3106a12cefdc3f7e5",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 14,
+      "renderSha256": "a1446455224894eee7480f6d64742bf1d1133b300e1262381cf8ec1a065bfd0d",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 15,
+      "renderSha256": "2949a251903dc2ca8b589916617b9ca09914b184dc299eb8564883601143c5d9",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 16,
+      "renderSha256": "3bbc7eb1aba3b6cf7f56153d806f8a645e996d95d4af94275c8a310391c085ec",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 17,
+      "renderSha256": "47c5b9db3dbf1c2e7be4526b33a00153df6a8e39fc1c7f5c0e5c297f16504de7",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 18,
+      "renderSha256": "eb95b03df54ee103dedc9626281750870cbd939ebbe1dd92bf5e7bcf54761262",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 19,
+      "renderSha256": "dd334c7906793e6a6865f487e36e70b305c957fdb4b4b1b9a45f2b53fafb1ec0",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 20,
+      "renderSha256": "5151056958d5fcd6f5c2e66c87275392b117058a9ffd8a3b796c99957507025f",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 21,
+      "renderSha256": "7ef2743328bdf6afeafd6e1dd919b829f65bc572d057ad77664623422d994384",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 22,
+      "renderSha256": "0e5b7239c7b6cdb49e236b2fb0de22aa4322168e08d0af8b2cbb6235f8ed8a32",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 23,
+      "renderSha256": "b4594538a9df307018574f49d38d5867bb7f8d972d9a5c68e21029f28487c77c",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 24,
+      "renderSha256": "d6ff40f31a55ee2f7c544d9af6fb8847a2b8e59240e5316f9481ddeb13badec0",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 25,
+      "renderSha256": "89a5aabb99186418dd37e88692ee53764cf2b617d35d9f99266ba04936986fb7",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 26,
+      "renderSha256": "915e801797ac13a1dbd42506b0f0c08a69f61918749b13302540a9a167397dd8",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 27,
+      "renderSha256": "753705efd7d83cc5f3afef2c6270ee705cd726a562e6011242451af9fb6320bd",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 28,
+      "renderSha256": "7aecd47db267f8f496401276d3fa0aff743768adaaabc10315a7c67fcae29fc9",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 29,
+      "renderSha256": "42063c58dbc38d03fc95d1c46f9dd262cd4cc7d4777c51152c4a91dcef6cf522",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 30,
+      "renderSha256": "b716ebf079327ba6ac5e2212f8ddd2b4e64d48b8106b2f6c3dada527bf6c9940",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 31,
+      "renderSha256": "f6d3504a956b50346bba224ef60e6b96228acf7a21c9816b199ece8f29d84c31",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 32,
+      "renderSha256": "c7212f3914c6a0a3cd25dc42a799f9dddc6f057868ddb248c2b2fed627dfa60b",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 33,
+      "renderSha256": "534e2338fec055fa1cc6950869752cd2db1f08c2b1f102e74ec683f3de617854",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 34,
+      "renderSha256": "d0aaebb6f47e4d5c5e05707b374b214eb0031eecd5411064c8c89c5fc5f5b229",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 35,
+      "renderSha256": "824929fdb77e356b1c92126addb6df9420eddd8bc58c5d701417a5be0c9646aa",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 36,
+      "renderSha256": "ddb9887caca398d33a47f3bbc3f6c599e01d12624eecae621d407f07901d3bf0",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 37,
+      "renderSha256": "4f54f5dc00af9e52303bdee1cdee742b4a5c81dc978576364cc419c169dcf0cc",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": true
+    },
+    {
+      "physicalPage": 38,
+      "renderSha256": "f361d32047567b45f51452d43956cf16f6ae13e303bcea5596e81a06da628d33",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 39,
+      "renderSha256": "55863483d82a3f16e4da4431ff765661ec363bc431a35ec19b76ab9764b9538d",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    },
+    {
+      "physicalPage": 40,
+      "renderSha256": "340c6a0c0261852fe4fedc5307483cd985b3e545125f37f4a0292d9d3a809729",
+      "visuallyReviewed": true,
+      "unchangedFromInitialReviewedRender": false
+    }
+  ],
+  "templateProvenance": "TEMPLATE_PROVENANCE.json",
+  "peerReferenceProvenance": "FRIEND_REFERENCE_PROVENANCE.json",
+  "paperNumericalTablesAndMacrosUnchanged": true,
+  "frozenEvidenceHashesUnchanged": true,
+  "priorNinePagePaperHashUnchanged": true,
+  "newTrainingOrModelInferencePerformed": false,
+  "assistanceDeclarationIncluded": true,
+  "assistanceStatementTool": "GPT",
+  "studentIdentifiers": {
+    "UoB": "3103993",
+    "IITM": "DA25C003"
+  },
+  "programme": "Joint MSc in Data Science",
+  "sourceZip": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\output\\reports\\SolarSight_Masters_Report_LaTeX_Source_Final.zip",
+  "sourceZipSha256": "ef8a249dd09e4df2b53cba4f465f96fd78ea8fed2f4ffd9c51cfb483bb489023",
+  "sourceZipIntegrity": "passed",
+  "sourceFiles": {
+    "bibliography.bib": "66ad9f49855ce198812ee1bfbd7493f5ea05ebaf9cf93bb6fbde84c1397e4848",
+    "Dissertation.tex": "3e95c32da8a7ca457e7e2e484bf96306a8e900df0c2fc9a116cd9d6cf6998e8a",
+    "numbers.tex": "dc65b4f85f1a022018471dad2142c708f389ad8be8459cd7c3b9f9dfff30c6ce",
+    "README.md": "372901e0b6c94818e65e90f0f6a4c321457a3afd9fa86e33fed7c560211345e0",
+    "Appendices\\Appendices.tex": "fe99222f7271f58e95ea7997ac8ca68fee26ef5ba07e15e057799e31914be51b",
+    "Chapter1\\Chapter1.tex": "586bcb772ffc23ea22161b07ce8ce002fb0931cc5a017f016c7c92a7ef421b07",
+    "Chapter10\\Chapter10.tex": "4ab8d9094c4d41a1be21d5afd2c48e52d31441dfa78a63fffa622567384da670",
+    "Chapter2\\Chapter2.tex": "ef518ec7a2ba80d324c2ef4d24f7b39c98f11940b4309cea5f9c3162f41b3bea",
+    "Chapter3\\Chapter3.tex": "6c69cd0661cce88f8e82c5b37709358d9497ba58f75ec7eee3b9848ef8d0d305",
+    "Chapter4\\Chapter4.tex": "17fc89b2a1f759a655500c0fd83872a5b0c426e73fcf50f0f1b16d8de9959706",
+    "Chapter5\\Chapter5.tex": "ce883b8bc2b1bf600a6a65708997cbbb88a1cd0b05f484285f9ae988e4eea74b",
+    "Chapter6\\Chapter6.tex": "e24d3ff933d6e82942ebccffe938e4f3cafc3b96afc8f53cda13e960fb955d75",
+    "Chapter7\\Chapter7.tex": "89bdfaf71394a7dca091ba220817edc92e85cbbfa0f3071a5afd41ef135c4217",
+    "Chapter8\\Chapter8.tex": "5593def3c43678af833d8bf773daf8223d3da9a90f52b883c5e5009ebda20fce",
+    "Chapter9\\Chapter9.tex": "c44807ed2ffee26fd3591fa22ba3c0efde5113de3527b0582c985f1c28e2329c",
+    "images\\qualitative-a.png": "6263411714588d9f1826d86ea3937e41a654a97200cd484b386f078ef227400c",
+    "images\\qualitative-b.png": "509de3c5ad092c4e89e7ff1e05cc5a81eb936fc6cc580e77a2a4a7fd7a3ae18f",
+    "images\\qualitative.png": "303fe14e76b35c6afdb137c5c2a67ab6f88a847c45b8c2cf15967e343023ee34",
+    "images\\scatter.pdf": "958d9488e015b38f809c05e0746ab6b14687f7bda3f7dc981c07d9d7487f1a2e",
+    "images\\scatter.png": "0cadb80cfd255d21df7fa40f047a98102be6deacafd723cf28b9bfc07b1ef67e",
+    "images\\validation.pdf": "070b0880914fb7ae71cbf2c7afb63f3422c333bd94e93c6b485978a49457225a",
+    "images\\validation.png": "1d5c5ee2f2aaf10df8bb32082d0300e70af72e9d53d1907cb3c57c126ee05513",
+    "Preamble\\Abbreviations.tex": "75b56470c8ba596601af2aa0ff1ae9cf3ffeadaf2faa4a69e58419e40208122c",
+    "Preamble\\Abstract.tex": "e5a8cd58c3681769d853dda404228a0440d9e266b29ed67e1260fc54f3e806ca",
+    "Preamble\\Acknowledge.tex": "e752433cf8c9f6968a8492d8a829558db6586ce76ad17b04d288aa58d83360dc",
+    "Preamble\\BirmCrest.png": "cf74450feaf091bb2a307744bb36bc93d11cc57e7ee187cd0af37b3abc2f4a63",
+    "Preamble\\BirmLogo.png": "71d7d442473aeb5e661e0706f93ee8181da401193261fdfdd5b54a1f75ee0e05",
+    "Preamble\\ChapterMods.tex": "37f2e2da518fe955b57512ed6a96afa43ea6200abaed006233c0f6d7a73fa7a6",
+    "Preamble\\Contents.tex": "78c437a70e6e5b8508dcd9d2f775f1530f58432ee8ad8d04b2849a1e6e8e55c2",
+    "Preamble\\Frontpage.tex": "649f1fafd160f403a76816705731c9127b35a97994f3370be537410e3445d66e",
+    "Preamble\\IITM_Logo.png": "f330950940fbbffc560554511398a8c4984d5765784ce405d987d26f5ff16b0a",
+    "Preamble\\Lists.tex": "4d83c05c33fd67dbebc7bc7a1caba68f5062a5bba6dc88f4cead458b71924857",
+    "Preamble\\UoB_Crest_Reference.png": "b14afed9602b406ff27c49a9b8c4511fcaee9ae03ade0f6ad2a91875d0a2852f",
+    "tables\\category.tex": "e4a9c920ba0c669da85582a6cf575ec1fae171353f99c6fee6055b26fad9638b",
+    "tables\\configuration.tex": "2d93305eb0083bf3c7c7e21dbeccb5316d1c451403efef5091af1bc893309055",
+    "tables\\selection.tex": "c166882197042928828e69eab2e170bcd4d5826acea824f3aba34c8570fca80c",
+    "tables\\soil.tex": "1631d921504e775afcd6dc5714c779308c9e42151ecdb709782ade79ab88bffb",
+    "tables\\source.tex": "de2a07ba6df2d38b39b5f0b75ae1ca5e25598c305428ae685e1b0c0a4ae4d037",
+    "tables\\split.tex": "dffed5f98fc88f3b9f088686e3cfd794b9f3e6f6655169cb5ad8185e295335a4",
+    "tables\\uav.tex": "cdf3f0d331b667d870b16428afe51e26d83849e69bf5a810f5bfd44a0ca561dd"
+  },
+  "limits": "Formatting and numerical consistency checks do not establish independent-site accuracy, permission under assessment-specific rules, or supervisor approval. No university upload or external submission performed."
+}

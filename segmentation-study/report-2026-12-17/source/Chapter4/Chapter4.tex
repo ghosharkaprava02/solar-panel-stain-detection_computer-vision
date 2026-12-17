@@ -1,0 +1,50 @@
+\chapter{Segmentation Models and Training}
+\section{Model configurations}
+The four source systems cover a conventional convolutional baseline, a hierarchical transformer and two compact backbones with a common parsing head. Table~\ref{tab:configuration} records their full configured parameter counts and selected source thresholds. U-Net is the largest system here; compact transformer does not mean larger than every convolutional alternative. These counts include the segmentation heads and are not just encoder sizes.
+
+\begin{table}[t]
+\caption[Configured source models and selected thresholds]{Configured source models. Parameter counts include encoder and segmentation head. Thresholds are selected on source validation and are not the later UAV thresholds.}
+\label{tab:configuration}\centering\small\fitTable{tables/configuration}
+\end{table}
+
+Equal image size, data and epoch count give a controlled training schedule, but not equal computation or proof of convergence. Parameter count alone does not establish latency. The target experiment retains the source-validation winner, U-Net, and a compact transformer counterpart, SegFormer, for the two-objective comparison. It therefore tests adaptation in these two systems rather than all four source architectures. In particular, it does not rule out a stronger adapted UPerNet system.
+
+\section{Pixel prediction and coverage}
+Let $\Omega_i$ be the assessed region for image $i$, with $N_i$ pixels and reference $y_{ij}$. The network produces logits on a resized input grid. A sigmoid gives probabilities, which are bilinearly resized to the native crop before thresholding:
+\begin{equation}
+\hat y_{ij}=\mathbf{1}\{p_{ij}\geq t\},\qquad \hat C_i=\frac{100}{N_i}\sum_{j\in\Omega_i}\hat y_{ij}.
+\label{eq:coverage}
+\end{equation}
+Reference coverage $C_i$ uses $y_{ij}$ in the same expression. The denominator is identical for reference and prediction. Thresholds come from validation. Training labels use nearest-neighbour resizing to preserve class values. Enlarging a probability map does not recover absent optical detail. RGB inputs use the recorded ImageNet means and standard deviations.
+
+Earlier complete Balanced combines the dense U-Net with an image screen. Frozen MobileNetV4 features feed a trained logistic classifier that can suppress the dense mask. This reduces false positives but can create disputed zeros. The application withholds the percentage when screening suppresses a raw foreground fraction of at least 0.5\%. Historical forced-rule counts remain available for full-cohort comparisons, and must be distinguished from the reportable subset. The new target-specific profile uses dense segmentation without that inherited screen.
+
+\section{Objectives}
+The standard objective combines mean binary cross-entropy with a smoothed soft Dice loss:
+\begin{equation}
+L_{\rm std}=\tfrac12 L_{\rm BCE}+\tfrac12\left(1-\frac{2\sum_jp_jy_j+1}{\sum_jp_j+\sum_jy_j+1}\right).
+\end{equation}
+The area-aware variant adds a difference between soft predicted and reference fractions on the training grid:
+\begin{equation}
+L_{\rm area}=L_{\rm std}+\left|\frac1N\sum_jp_j-\frac1N\sum_jy_j\right|.
+\end{equation}
+Both objectives average over the batch. The area coefficient is fixed at 1.0 before target predictions. Equal total fractions can occur at different locations, so overlap remains a selection constraint. This is a simple loss ablation, not a claimed new segmentation architecture.
+
+\section{Source training and model selection}
+All four source systems use six epochs, $128\times128$ inputs, batch eight and seed 42. AdamW~\cite{adamw} uses learning rate $3\times10^{-4}$ and weight decay $10^{-4}$. Encoder and decoder are trainable throughout. Augmentation applies paired horizontal/vertical flips and brightness scaling from 0.85 to 1.15. Five shuffled training examples are dropped per epoch to keep complete batches, producing 128 updates per epoch.
+
+U-Net, SegFormer and MobileNetV4 use ImageNet-based encoder initialisation; ConvNeXt V2 uses its recorded masked-autoencoder/ImageNet provenance. SegFormer and UPerNet decoder widths are 128. The checkpoint with best validation Dice at threshold 0.5 is retained, then thresholds 0.1--0.9 are compared by validation Dice. Validation selects the system. The fourth, predeclared MobileNetV4 candidate runs separately under the same split and budget. Different deterministic shuffle histories, capacity and pretraining restrict causal architecture comparisons.
+
+\section{Target fine-tuning}
+The target experiment fine-tunes copies of the earlier U-Net and SegFormer checkpoints. Each receives standard and area-aware loss, giving four candidates. All use $192\times192$ input, batch eight, seed 42 and six epochs. AdamW uses learning rate $10^{-4}$, weight decay $10^{-4}$ and gradient-norm clipping at 1.0. The encoder is frozen, with encoder batch-normalisation in evaluation mode, for two epochs. The final four train all parameters. Joint flips, right-angle rotations and brightness scaling from 0.9 to 1.1 apply only to training.
+
+Each epoch samples one crop from every one of the 482 target training groups. Auxiliary fitting adds 121 SoilingNet training originals and 49 earlier source-training originals, producing 652 sampled examples per epoch from 1,350 eligible pairs. All 1,180 target training crops remain eligible, but six epochs need not visit every one. Earlier validation/test dates remain outside fitting. Generated source variants and weak all-zero targets inferred from image classes are not added to this fit.
+
+The separate SoilingNet study trains both architectures with seeds 42 and 2026 for twelve epochs at 192 pixels, batch eight and standard loss, starting from source checkpoints. Validation minimises full-photo area MAE under its recorded Dice non-degradation rule. Its overlap floor is weak because the raw source model transfers poorly. The selected Dice is therefore reported explicitly rather than treating low area error as sufficient quality evidence.
+
+\section{Training and inference have different roles}
+Training uses the supplied binary mask to adjust model parameters. BCE penalises incorrect probabilities, Dice encourages foreground overlap, and the additional area term penalises disagreement between soft fractions. The training label is available during fitting; it is not an input to the neural model at inference. At assessment time the model receives RGB pixels. A reference mask, where one exists, is used for scoring and display, not to fill in missed model pixels.
+
+The UAV benchmark does use reference validity geometry to define a fully assessed crop before inference. That assistance must be disclosed separately from foreground prediction. The experiment measures a segmenter on those derived crops; it does not assess an autonomous system for finding every panel in an unrestricted aerial scene.
+
+

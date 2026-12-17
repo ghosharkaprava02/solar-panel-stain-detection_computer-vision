@@ -1,0 +1,49 @@
+\chapter{Data Sources and Preparation}
+\section{Source-family segmentation pilot}
+The downloaded Translucent archive contains 42,840 image--mask pairs derived from 84 source families. Preparation assigns 49 families to training, 14 to validation and 21 to test on disjoint capture dates. Each training family contributes one source-photo candidate and two generated variants from each of ten panel-background prefixes: the first and middle entries after filename sorting. This gives $49\times21=1,029$ fitting pairs, rather than using every generated variant. Validation and test retain one source-photo candidate per family. Native masks are $127\times131$ pixels. Supplied JPEG masks are thresholded at 128 and saved as binary labels.
+
+Family separation prevents generated relatives from entering different partitions, but does not verify independent physical panels or sites. Source-photo status is inferred from filename and appearance within the release, without an original-camera crosswalk. The source paper's separate 100-image real test set was not verified in the archive and is not replaced by these 21 cases. The pilot also lacks independently verified clean source photographs, so clean-image specificity cannot be estimated from it.
+
+\section{De-Solar acquisition and label audit}
+The target experiment uses the author-linked \texttt{solarPV.zip} release~\cite{duran}. The archive is 766,573,515 bytes, has a recorded SHA-256 and passes a ZIP integrity check. Its type-specific folders contain 3,145 pairs: 501 Dirt, 493 Droppings, 992 Branch, 500 Leaves and 659 Paper. The combined folder repeats the collection and is not counted as extra originals. Exact image stems are paired with corresponding \texttt{\_Mask} files; geometry and allowed class values are checked.
+
+Label codes differ. Dirt, Droppings and Branch use 1 for panel and 2 for obstruction. Leaves and Paper use 0 for panel and 1 for obstruction. All use 255 for ignored pixels. A single high-intensity threshold would misread the labels. Preparation therefore applies folder-specific remapping into one positive class. Category names describe the source subsets; the network does not identify five material classes at each pixel. Dirt and droppings represent the narrower soiling task, while branches, leaves and paper extend it to visible maintenance obstructions.
+
+Ignored borders complicate the denominator. Using only the author's validity map, preparation finds the largest centred, approximately aspect-preserving rectangle containing no ignored pixel. Integral-image validity queries and a scale search determine this rectangle. This gives a complete binary reference for the crop. It is author-ROI-assisted framing, not an independently validated module detector or a global maximum-area rectangle search.
+
+Across all 3,145 pairs, the median retained source-photo area is 87.86\%, and the median retained fraction among source-positive masks is 98.03\%. These are preprocessing statistics, not model scores. Edge deposits can be omitted. One source-positive leaf test image loses its entire deposit in the crop and remains in test as a clean assessed subregion. In total, 24 of the 628 test crops have clean references. All crop coordinates and retained proportions are saved. A clean crop does not imply that the original module is clean.
+
+\section{Repeated frames and partitions}
+Exact decoded crops are connected, including across folders. Within each category, pairs also connect when their 63-bit perceptual-hash distance is at most eight and their normalised $32\times64$ binary-mask IoU is at least 0.85. Transitive connected components become approximate similarity groups. The existing masks support this split audit; no predicted pseudo-mask supplies test truth.
+
+Publisher test membership is preserved. Training frames connected to test components are excluded from fitting, rather than transferred into test. This removes 1,014 training frames. Remaining development groups are allocated whole to training or validation with seed 13026 and an approximately 20\% validation-image target per category. No included recorded component crosses partitions (Table~\ref{tab:split}).
+
+\begin{table}[t]
+\caption[Audited De-Solar cohorts and similarity groups]{De-Solar cohorts after repeated-frame screening. Counts describe paired crops and approximate similarity groups, not independent installations. All 628 type-specific publisher-test frames remain in test.}
+\label{tab:split}\centering\small\fitTable{tables/split}
+\end{table}
+
+This rule reduces detected overlap but cannot establish that every repeated configuration is found. Author metadata contains sub-second frames. Numeric crop identifiers lack a verified original-session crosswalk, and separate archive fold names are not assumed to identify independent flights. Recorded component separation is consequently an audit property of this rule, rather than proof of independent-site testing.
+
+\section{Other supervision}
+SoilingNet provides 184 original $192\times192$ photographs and RGB masks with identical label channels. Classes 2--7 become stain; classes 1--7 separately define an author-panel region for a diagnostic denominator. The primary metric uses the full photograph. Capture-day assignments retain 121 training, 36 validation and 27 test originals, with three dates in test. All 368 original files are checked against source Git blob hashes. Augmented copies are excluded. The data share the DeepSolarEye setup with earlier source data and use controlled appearances, limiting independent natural-soiling claims.
+
+PVSDL~\cite{pvsdl} provides image-level clean/dirty labels. From 1,700 publisher images, automatic duplicate exclusions retain 1,186 training, 254 validation and 255 test images for the earlier screen. These labels cannot validate mask area. Earlier diagnostic exposure to part of the publisher test is recorded; only 45 test cases were previously unused. This is a qualified image-class transfer check rather than a fresh independent coverage benchmark.
+
+\section{Data roles and provenance}
+The data serve distinct purposes. Translucent supplies the source-family pilot and earlier source checkpoints. De-Solar supplies the main UAV coverage benchmark. SoilingNet supplies original controlled-camera masks for a separate study and auxiliary fitting. PVSDL supplies image classes for screening and a validation safeguard. The experiments do not pool these different supervision types into one claim of pixel accuracy.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Data roles in the completed study. Counts refer to the processed cohorts described in this chapter, not independent sites.}
+\begin{tabular}{p{24mm}p{30mm}p{51mm}}
+\toprule Source & Supervision & Role\\\midrule
+Translucent & Supplied support masks & Source pilot; 1,029/14/21 pairs\\
+De-Solar & Panel/obstruction masks & UAV study; 1,180/323/628 crops\\
+SoilingNet & Eight-class original masks & Separate 121/36/27 study; training-only auxiliary pairs\\
+PVSDL & Clean/dirty image classes & Earlier screen; 1,186/254/255 images\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Every experimental row must be interpreted with its own geometry and split. In particular, 42,840 generated pairs do not imply 42,840 independent source appearances, and 628 UAV crops do not imply 628 installations. A publicly accessible release is also not automatically licensed for unrestricted redistribution. Source links, pinned acquisition records and restoration scripts are retained; this report does not grant rights to the underlying corpora.

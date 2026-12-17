@@ -1,0 +1,307 @@
+{
+  "selected": {
+    "model": "segformer_b0",
+    "seed": 42,
+    "checkpoint": "runs/soilingnet_v1/segformer_b0_seed42/best.pt",
+    "inputSize": 192,
+    "threshold": 0.7,
+    "coverageMAE_PP": 0.6814085407021605,
+    "meanDice": 0.6644313508212145,
+    "eligible": true,
+    "epoch": 11,
+    "trainingSeconds": 220.68667268753052,
+    "historyEpochs": 12,
+    "checkpointSha256": "e7b901dfb8ad2802dce1efd23489f61cbe6311edfce1a714d8077436c0216e66"
+  },
+  "candidates": [
+    {
+      "model": "unet_resnet34",
+      "seed": 42,
+      "checkpoint": "runs/soilingnet_v1/unet_resnet34_seed42/best.pt",
+      "inputSize": 192,
+      "threshold": 0.4,
+      "coverageMAE_PP": 0.7470401716820988,
+      "meanDice": 0.6016623212548446,
+      "eligible": true,
+      "epoch": 7,
+      "trainingSeconds": 887.4368665218353,
+      "historyEpochs": 12,
+      "checkpointSha256": "69feba66540dd0468ae80680c505734d5667784ce275819221b118bc5a9a08e3"
+    },
+    {
+      "model": "unet_resnet34",
+      "seed": 2026,
+      "checkpoint": "runs/soilingnet_v1/unet_resnet34_seed2026/best.pt",
+      "inputSize": 192,
+      "threshold": 0.7,
+      "coverageMAE_PP": 0.7749204282407408,
+      "meanDice": 0.6781923070721328,
+      "eligible": true,
+      "epoch": 10,
+      "trainingSeconds": 28752.605325698853,
+      "historyEpochs": 12,
+      "checkpointSha256": "060e836b7492b66615fd3d11cdb7c7401b4af1fb9a7184f09c1dcacd6ecc280f"
+    },
+    {
+      "model": "segformer_b0",
+      "seed": 42,
+      "checkpoint": "runs/soilingnet_v1/segformer_b0_seed42/best.pt",
+      "inputSize": 192,
+      "threshold": 0.7,
+      "coverageMAE_PP": 0.6814085407021605,
+      "meanDice": 0.6644313508212145,
+      "eligible": true,
+      "epoch": 11,
+      "trainingSeconds": 220.68667268753052,
+      "historyEpochs": 12,
+      "checkpointSha256": "e7b901dfb8ad2802dce1efd23489f61cbe6311edfce1a714d8077436c0216e66"
+    },
+    {
+      "model": "segformer_b0",
+      "seed": 2026,
+      "checkpoint": "runs/soilingnet_v1/segformer_b0_seed2026/best.pt",
+      "inputSize": 192,
+      "threshold": 0.5,
+      "coverageMAE_PP": 0.7093641493055556,
+      "meanDice": 0.6548110156574855,
+      "eligible": true,
+      "epoch": 12,
+      "trainingSeconds": 162.72921323776245,
+      "historyEpochs": 12,
+      "checkpointSha256": "241b10bed0d6027dd0049d74510ff72899213eefad800d03c4d02cc5d7378963"
+    }
+  ],
+  "guards": {
+    "sourceValidation": {
+      "n": 14,
+      "meanDice": 0.45685184323951866,
+      "meanIoU": 0.3247015459511321,
+      "coverageMAE_PP": 3.4617333138701167,
+      "signedBiasPP": -3.4617333138701167,
+      "medianAbsoluteErrorPP": 2.317124481577207,
+      "p90AbsoluteErrorPP": 7.266334074652883,
+      "pixelPrecision": 0.9151643690349947,
+      "pixelRecall": 0.4933401932201452,
+      "macroDayCoverageMAE_PP": 4.207966370615886,
+      "perDay": {
+        "Thu_Jun_29": {
+          "n": 1,
+          "coverageMAE_PP": 5.9505920538558605,
+          "meanDice": 0.8351599194811005
+        },
+        "Tue_Jun_13": {
+          "n": 6,
+          "coverageMAE_PP": 4.199475065616799,
+          "meanDice": 0.25000807531498487
+        },
+        "Tue_Jun_27": {
+          "n": 7,
+          "coverageMAE_PP": 2.4738319923749983,
+          "meanDice": 0.5801024905688932
+        }
+      },
+      "perImage": [
+        {
+          "id": "897a0d54f2cef58708",
+          "day": "Thu_Jun_29",
+          "dice": 0.8351599194811005,
+          "iou": 0.716973886328725,
+          "coveragePct": 23.898539400132236,
+          "referenceCoveragePct": 29.849131453988097,
+          "errorPP": -5.9505920538558605,
+          "absoluteErrorPP": 5.9505920538558605,
+          "referenceStainedPixels": 4966,
+          "predictedStainedPixels": 3976,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "cc0af16e5117f04a30",
+          "day": "Tue_Jun_13",
+          "dice": 0.20463320463320464,
+          "iou": 0.11397849462365592,
+          "coveragePct": 0.6010699044298853,
+          "referenceCoveragePct": 2.51247220051692,
+          "errorPP": -1.911402296087035,
+          "absoluteErrorPP": 1.911402296087035,
+          "referenceStainedPixels": 418,
+          "predictedStainedPixels": 100,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "b7976f4c6bbb5b3089",
+          "day": "Tue_Jun_13",
+          "dice": 0.0,
+          "iou": 0.0,
+          "coveragePct": 0.018032097132896555,
+          "referenceCoveragePct": 0.4087275350123219,
+          "errorPP": -0.39069543787942534,
+          "absoluteErrorPP": 0.39069543787942534,
+          "referenceStainedPixels": 68,
+          "predictedStainedPixels": 3,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "63ad071f8d58563a85",
+          "day": "Tue_Jun_13",
+          "dice": 0.511234315728042,
+          "iou": 0.34339474715797724,
+          "coveragePct": 5.313457955160185,
+          "referenceCoveragePct": 15.285207669651982,
+          "errorPP": -9.971749714491796,
+          "absoluteErrorPP": 9.971749714491796,
+          "referenceStainedPixels": 2543,
+          "predictedStainedPixels": 884,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "ea91bb39760fff868c",
+          "day": "Tue_Jun_13",
+          "dice": 0.20254777070063695,
+          "iou": 0.11268603827072998,
+          "coveragePct": 1.0158081384865059,
+          "referenceCoveragePct": 8.420989361062691,
+          "errorPP": -7.405181222576186,
+          "absoluteErrorPP": 7.405181222576186,
+          "referenceStainedPixels": 1401,
+          "predictedStainedPixels": 169,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "594ce3158c200cb07b",
+          "day": "Tue_Jun_13",
+          "dice": 0.31210191082802546,
+          "iou": 0.18490566037735848,
+          "coveragePct": 0.7813908757588507,
+          "referenceCoveragePct": 2.9933281240608283,
+          "errorPP": -2.2119372483019775,
+          "absoluteErrorPP": 2.2119372483019775,
+          "referenceStainedPixels": 498,
+          "predictedStainedPixels": 130,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "153a5c7cc990dd0fd8",
+          "day": "Tue_Jun_13",
+          "dice": 0.26953125,
+          "iou": 0.15575620767494355,
+          "coveragePct": 1.424535673498828,
+          "referenceCoveragePct": 4.730420147863197,
+          "errorPP": -3.305884474364369,
+          "absoluteErrorPP": 3.305884474364369,
+          "referenceStainedPixels": 787,
+          "predictedStainedPixels": 237,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "4d23a2d0a4775b1895",
+          "day": "Tue_Jun_27",
+          "dice": 0.6939203354297694,
+          "iou": 0.5313001605136437,
+          "coveragePct": 6.215062811805013,
+          "referenceCoveragePct": 10.9875578529783,
+          "errorPP": -4.772495041173287,
+          "absoluteErrorPP": 4.772495041173287,
+          "referenceStainedPixels": 1828,
+          "predictedStainedPixels": 1034,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "4f6123943db8cfb60b",
+          "day": "Tue_Jun_27",
+          "dice": 0.6881077038145101,
+          "iou": 0.5245153933865451,
+          "coveragePct": 8.58327823525876,
+          "referenceCoveragePct": 15.525635631423935,
+          "errorPP": -6.942357396165175,
+          "absoluteErrorPP": 6.942357396165175,
+          "referenceStainedPixels": 2583,
+          "predictedStainedPixels": 1428,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "13e5b2a852a0f0e33c",
+          "day": "Tue_Jun_27",
+          "dice": 0.5665529010238908,
+          "iou": 0.3952380952380952,
+          "coveragePct": 1.8512953056440467,
+          "referenceCoveragePct": 3.4321091542946442,
+          "errorPP": -1.5808138486505976,
+          "absoluteErrorPP": 1.5808138486505976,
+          "referenceStainedPixels": 571,
+          "predictedStainedPixels": 308,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "cdbf446db20b9df83a",
+          "day": "Tue_Jun_27",
+          "dice": 0.7143552311435523,
+          "iou": 0.5556396669190008,
+          "coveragePct": 4.964837410590852,
+          "referenceCoveragePct": 7.387149125443289,
+          "errorPP": -2.4223117148524365,
+          "absoluteErrorPP": 2.4223117148524365,
+          "referenceStainedPixels": 1229,
+          "predictedStainedPixels": 826,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "bb81af6eefabd4ff5d",
+          "day": "Tue_Jun_27",
+          "dice": 0.4577777777777778,
+          "iou": 0.2968299711815562,
+          "coveragePct": 0.9076155556891267,
+          "referenceCoveragePct": 1.7971990142453567,
+          "errorPP": -0.88958345855623,
+          "absoluteErrorPP": 0.88958345855623,
+          "referenceStainedPixels": 299,
+          "predictedStainedPixels": 151,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "30f3e51897d0c21ff0",
+          "day": "Tue_Jun_27",
+          "dice": 0.45592705167173253,
+          "iou": 0.2952755905511811,
+          "coveragePct": 0.7513373805373565,
+          "referenceCoveragePct": 1.2261826050369657,
+          "errorPP": -0.4748452244996092,
+          "absoluteErrorPP": 0.4748452244996092,
+          "referenceStainedPixels": 204,
+          "predictedStainedPixels": 125,
+          "assessedPixels": 16637
+        },
+        {
+          "id": "a88ac0262d401778fa",
+          "day": "Tue_Jun_27",
+          "dice": 0.4840764331210191,
+          "iou": 0.31932773109243695,
+          "coveragePct": 0.35463124361363224,
+          "referenceCoveragePct": 0.5890485063412875,
+          "errorPP": -0.23441726272765523,
+          "absoluteErrorPP": 0.23441726272765523,
+          "referenceStainedPixels": 98,
+          "predictedStainedPixels": 59,
+          "assessedPixels": 16637
+        }
+      ]
+    },
+    "publisherValidation": {
+      "n": 254,
+      "balancedAccuracy": 0.4948969948969949,
+      "tp": 99,
+      "tn": 14,
+      "fp": 129,
+      "fn": 12
+    }
+  },
+  "activationChecks": {
+    "newCoverageGain15Percent": true,
+    "newDiceGuard": true,
+    "sourceDiceGuard": false,
+    "sourceAreaGuard": false,
+    "publisherClassGuard": false
+  },
+  "acceptedForDefault": false,
+  "selectionData": "validation only, frozen before new test predictions",
+  "candidateScope": "Dense stain model without the older image-level screening head; publisher-validation guard checks whether removing that head is acceptable."
+}

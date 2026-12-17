@@ -1,0 +1,57 @@
+{
+  "selectedModel": "upernet_mobilenetv4",
+  "selectionData": "validation only",
+  "candidates": [
+    {
+      "model": "upernet_mobilenetv4",
+      "validationDice": 0.6442021683459276,
+      "threshold": 0.1,
+      "trainingSeconds": 1420.0590460300446,
+      "parameters": 4511201,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.4227057675598189,
+          "valDice": 0.45258442280972033,
+          "valIoU": 0.3457175420333459,
+          "valCropCoverageMAE_PP": 2.319700495453336
+        },
+        {
+          "epoch": 2,
+          "loss": 0.27099722903221846,
+          "valDice": 0.5582886256814971,
+          "valIoU": 0.43095698889272055,
+          "valCropCoverageMAE_PP": 1.4223889952687212
+        },
+        {
+          "epoch": 3,
+          "loss": 0.2089191620470956,
+          "valDice": 0.5539754685860421,
+          "valIoU": 0.4268095169264276,
+          "valCropCoverageMAE_PP": 1.9796666638044287
+        },
+        {
+          "epoch": 4,
+          "loss": 0.18475140118971467,
+          "valDice": 0.602567714186492,
+          "valIoU": 0.4677631227659917,
+          "valCropCoverageMAE_PP": 1.5722271357301716
+        },
+        {
+          "epoch": 5,
+          "loss": 0.17043285438558087,
+          "valDice": 0.6226019085060098,
+          "valIoU": 0.4840769053250721,
+          "valCropCoverageMAE_PP": 1.5503310177830827
+        },
+        {
+          "epoch": 6,
+          "loss": 0.1587262935936451,
+          "valDice": 0.6068013199842885,
+          "valIoU": 0.4717360594902874,
+          "valCropCoverageMAE_PP": 1.7800255884045029
+        }
+      ]
+    }
+  ]
+}

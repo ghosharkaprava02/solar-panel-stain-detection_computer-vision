@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-17",
+  "status": "passed",
+  "pdf": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\output\\pdf\\SolarSight_Research_Paper_Arkaprava_Ghosh_Reviewed.pdf",
+  "sha256": "cc1934e8ef2ebc22081faec08aa6993d5e4d4719d8c3119c4945dd2ca879dbcf",
+  "bytes": 1372606,
+  "pageCount": 9,
+  "pdfExtractedWhitespaceTokens": 2623,
+  "tokenCountNote": "PDF text extraction can merge words; this is a diagnostic token count, not a manuscript word-count claim.",
+  "format": "ACM acmart sigconf, nonacm; nine pages including references; no fabricated publication metadata",
+  "tables": 7,
+  "figures": 3,
+  "references": 12,
+  "everyCitedReferenceResolved": true,
+  "allFontsEmbedded": {
+    "/IHAIZV+LinBiolinumOB-Identity-H": true,
+    "/BZIVMZ+LinLibertineO-Identity-H": true,
+    "/IXFAWU+LinLibertineOB-Identity-H": true,
+    "/AKHCZK+txsys": true,
+    "/TQTHRL+LinLibertineOI-Identity-H": true,
+    "/VDVGTR+MinLibReg": true,
+    "/DDIEWW+txmiaX": true,
+    "/FKPJSN+LibertineMathMI": true,
+    "/YEUUOC+Inconsolatazi4-Regular-Identity-H": true,
+    "/PVTTLK+LibertineMathMI7": true,
+    "/CAFSZL+LibertineMathRM": true,
+    "/JAGKKY+MinLibBol": true,
+    "/NOMARO+txexs": true,
+    "/KPXLOM+LibertineMathMI5": true
+  },
+  "noHorizontalOverfullBoxes": true,
+  "remainingCompilerLayoutNote": "Final compiler diagnostics retained in main.log. Visual and page-boundary checks show no clipping or overlap. No horizontal overflow or unresolved references. All nine pages visually checked, with unchanged pages verified against prior renders.",
+  "pages": [
+    {
+      "page": 1,
+      "extractedWords": 313,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-1.png"
+    },
+    {
+      "page": 2,
+      "extractedWords": 377,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-2.png"
+    },
+    {
+      "page": 3,
+      "extractedWords": 404,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-3.png"
+    },
+    {
+      "page": 4,
+      "extractedWords": 503,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-4.png"
+    },
+    {
+      "page": 5,
+      "extractedWords": 208,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-5.png"
+    },
+    {
+      "page": 6,
+      "extractedWords": 177,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-6.png"
+    },
+    {
+      "page": 7,
+      "extractedWords": 341,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-7.png"
+    },
+    {
+      "page": 8,
+      "extractedWords": 191,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-8.png"
+    },
+    {
+      "page": 9,
+      "extractedWords": 109,
+      "visualReview": "passed",
+      "reviewImage": "tmp/pdfs/research-paper/render/page-9.png"
+    }
+  ],
+  "evidenceAudit": "evidence-audit.json",
+  "allSevenTargetSystemsIndependentlyRecalculated": true,
+  "technicalReview": "TECHNICAL_REVIEW.json",
+  "aiDisclosurePlacement": "Removed from the paper at the explicit user request; user will discuss disclosure separately with the guide. First-person supervisor acknowledgements retained unchanged.",
+  "assessmentBriefCompliance": {
+    "PDF": true,
+    "ACMStyle": true,
+    "pageLimit": "No fixed module limit supplied; nine pages, not shorter than previous eight-page paper.",
+    "venueApproval": "Unconfirmed; course brief asks for supervisor consultation.",
+    "supervisorFeedbackMeeting": "Not independently verified.",
+    "moduleSpecificAIPermission": "Not supplied; disclosure alone does not establish permission."
+  },
+  "frozenEvidenceHashesUnchanged": true,
+  "newTrainingOrApplicationChanges": false,
+  "supervisorNames": [
+    "Professor Raghunathan Rengaswamy (primary, IIT Madras)",
+    "Dr Jian Liu (secondary, University of Birmingham)"
+  ],
+  "rollNumber": "Omitted: not required by supplied research-paper instructions",
+  "aiAssistanceAcknowledged": false,
+  "externalSubmissionPerformed": false,
+  "remainingAcademicReview": "Author and supervisor review, confirmation of venue/style and any required additional experiments, as requested by the supplied assignment brief."
+}

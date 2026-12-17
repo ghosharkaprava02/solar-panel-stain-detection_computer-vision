@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-13",
+  "objective": "Improve and validate visible stain/cleaning-obstruction coverage using larger public datasets with existing masks; no new student annotation.",
+  "soilingnet": {
+    "source": "https://github.com/ThomasGust/SoilingNet",
+    "acquisition": "complete: 184 original pairs, all 368 Git blob checksums verified",
+    "preparation": "complete: 121 train / 36 validation / 27 test, capture-day separation retained",
+    "training": "complete; validation lock precedes final test",
+    "unitTests": "five passed",
+    "scope": "Additional real-camera controlled-deposition images from the same original DeepSolarEye setup as Translucent; not independent multi-site field data.",
+    "test": {
+      "selectedKey": "segformer_b0_seed42",
+      "n": 27,
+      "coverageMAE_PP": 0.8738827803497942,
+      "meanDice": 0.5925063668725867,
+      "globalPromotion": false
+    }
+  },
+  "desolar": {
+    "source": "https://github.com/UARK-AICV/SolarFormerPlusPlus",
+    "acquisition": "complete: official 766573515-byte solarPV.zip, SHA256 9713789620249a44ce915e2471b5089e9d91ec343a77173227332bbd1cd70be2",
+    "audit": "complete: ZIP CRC passed, 3145 type-specific paired crops; combined Multi_Model copies are not extra independent originals",
+    "preparation": "complete: 1180 eligible train /323 validation /628 publisher test crops, with1014 related training frames excluded",
+    "scope": "This is a real-camera, author-ROI-assisted panel-crop benchmark, not arbitrary full-scene or unseen-site accuracy. Numeric release crops lack a verified original capture-session crosswalk. Metadata confirms sub-second sequence frames. Similarity grouping removes detected overlap but can leave correlated configurations. Source ignore label255 is excluded by an automatically derived, fully labelled centred rectangle; this is supervised validity geometry and can remove edge deposits. Percentage is visible projected pixel fraction, not calibrated physical area, material mass, power loss or economically optimal cleaning need.",
+    "groups": {
+      "train": 482,
+      "val": 160,
+      "test": 159
+    },
+    "training": "complete: all four fixed candidates, validation selection then held-out native-mask scoring",
+    "unitTests": "five passed, including all3145 native masks and category-specific IDs",
+    "geometry": "Author-ROI-assisted, fully labelled centred panel crops; median retained source-photo area87.86%, median retained original positive pixels98.03%. Not automatic full-scene panel extraction.",
+    "test": {
+      "selectedKey": "segformer_b0_bce_dice_area",
+      "crops": 628,
+      "similarityGroups": 159,
+      "categoryGroupMacroMAE_PP": 0.753339213744699,
+      "categoryGroupMacroDice": 0.8344165187307253,
+      "previousMatchedMAE_PP": 7.301258177502062,
+      "globalPromotionGuardPassed": false
+    }
+  },
+  "otherSources": {
+    "roboflowProj212": "721 images with public polygon previews, CC BY 4.0; dataset export requires login. Not downloaded or counted as evaluated data.",
+    "solarSeg": "Paper verified, no verified public raw download located.",
+    "solarDropSegmentation": "Repository notebook uses a placeholder Google Drive ID instead of a public data link; no raw dataset acquired.",
+    "kaggleDustSegmentation": "Unverified public retrieval and reported label problems; not accepted as independent truth.",
+    "PSCDE": "700 electroluminescence cell-defect images; wrong imaging modality and target for visible soiling."
+  },
+  "preservation": "Original trained checkpoints, prior reports and dated submission ZIPs retained. New experiments use separate data and run folders.",
+  "completedDate": "2026-12-14",
+  "status": "complete",
+  "verification": "submission/REAL_DATA_VERIFICATION.json",
+  "guidePresentation": "../output/presentations/SolarSight_Guide_Review_2026-12-14.pptx",
+  "guideExplanation": "../output/pdf/SolarSight_Guide_Explanation_2026-12-14.pdf",
+  "technicalAddendum": "../output/pdf/SolarSight_Real_Image_Validation_Addendum.pdf"
+}

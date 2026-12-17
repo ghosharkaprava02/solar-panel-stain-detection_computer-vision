@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-17",
+  "status": "passed",
+  "checks": [
+    {
+      "system": "unet_resnet34_bce_dice",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    },
+    {
+      "system": "unet_resnet34_bce_dice_area",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    },
+    {
+      "system": "segformer_b0_bce_dice",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    },
+    {
+      "system": "segformer_b0_bce_dice_area",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    },
+    {
+      "system": "previous_deployed_balanced",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    },
+    {
+      "system": "previous_raw_unet_resnet34",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    },
+    {
+      "system": "previous_raw_segformer_b0",
+      "nativeCountsAndMetricRecalculation": "passed",
+      "testCrops": 628
+    }
+  ],
+  "splitNoRecordedComponentCrossing": true,
+  "targetProtocolHashUnchanged": true,
+  "metricDefinitions": "CG: equal categories, equal similarity components within category, then equal images within component. F: all images equally. Values remain projected crop fractions.",
+  "sourceHashes": {
+    "runs/pilot_v2/comparison.json": "e637ee1877fbea7057d8466f61365b9595247670e3ea390875bfa460e03667b5",
+    "runs/desolar_v1/results.json": "733ad0889a6cc553a2ee9f2a227407b1028debfc8c966bdf799e45c1f432910e",
+    "runs/desolar_v1/selection.json": "25dd4a790925349fbe14df16f97a35a7091f7ea1d36639fce52efb58dbaec3f3",
+    "runs/desolar_v1/lock.json": "097d656c732af53dc5d96b2d1f92a4acc51c86ae1ab86ed917c8cceed2f662b2",
+    "data/desolar_v1/manifest.json": "a9d7694c03bc769b387c4abf8d296722f16a686020300505ac33800029c9605f",
+    "data/desolar_v1/preprocessing-impact.json": "3e3c767a0bba8debf1b300e32a05acb3325d2f3b369448e20b6d16fad4bd9cf5",
+    "runs/soilingnet_v1/results.json": "47aafc4e80f6714f5e1e6ea9dce55ba6b8bb6bd2217487e2f12646f584d3912d",
+    "desolar-protocol.json": "18dedd1f5efbd9ca8849f968dface378c834d7a344ecc33a4e24ee60b31828a3",
+    "soilingnet-protocol.json": "9988bef1ef4a8db9a64fe4c50e60e5d734d1f919e9b42ac0353e386271f5176c",
+    "submission/REAL_DATA_VERIFICATION.json": "2c258965f5e256bd09548c61368cc3dc49d7038e24b1be6e9fcdc8efe8075d27"
+  },
+  "noNewTrainingOrModelChanges": true
+}

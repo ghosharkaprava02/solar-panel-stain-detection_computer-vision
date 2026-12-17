@@ -1,0 +1,2861 @@
+{
+  "status": "complete",
+  "profile": "screening_assisted",
+  "groups": {
+    "sourcePixelTest": {
+      "n": 21,
+      "flaggedForReview": 2,
+      "stableUnderTestedTransforms": 19,
+      "meanSpreadPP": 1.1938393197033588,
+      "identityCoverageMAE_PP": 0.7078313684071935,
+      "referenceInsideTransformRange": 3,
+      "flaggedCoverageMAE_PP": 0.7302999338823111,
+      "stableCoverageMAE_PP": 0.7054662562519181
+    },
+    "publisherClassDiagnostic": {
+      "n": 32,
+      "flaggedForReview": 25,
+      "stableUnderTestedTransforms": 7,
+      "meanSpreadPP": 15.957482457219855,
+      "imageClassAccuracy": 0.8125,
+      "stableButWrongImageClass": 1
+    }
+  },
+  "perImage": [
+    {
+      "id": "efee77326eb5c680f4",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_10__32__48_2017_L_0.748319420221_I_0.463192156863.jpg",
+      "image": "data\\prepared_v2\\images\\efee77326eb5c680f4.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 17.737572879725914,
+      "coveragePct": 17.990022239586466,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          17.827733365390394,
+          17.990022239586466
+        ],
+        "spreadPP": 0.16228887419607219,
+        "minimumSubstantialMaskIoU": 0.9162656400384985,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 17.990022239586466,
+            "rawCoveragePct": 17.990022239586466,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 17.827733365390394,
+            "rawCoveragePct": 17.827733365390394,
+            "iouWithOriginal": 0.9404102898078802,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 17.935925948187776,
+            "rawCoveragePct": 17.935925948187776,
+            "iouWithOriginal": 0.9399545602077247,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 17.91188315201058,
+            "rawCoveragePct": 17.91188315201058,
+            "iouWithOriginal": 0.9162656400384985,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.2524493598605524,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "9dba6cd91cf43a3922",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_10__8__34_2017_L_0.884572190637_I_0.223482352941.jpg",
+      "image": "data\\prepared_v2\\images\\9dba6cd91cf43a3922.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 28.47268137284366,
+      "coveragePct": 29.27210434573541,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          28.94151589829897,
+          29.44641461802008
+        ],
+        "spreadPP": 0.5048987197211083,
+        "minimumSubstantialMaskIoU": 0.9506789137380192,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 29.27210434573541,
+            "rawCoveragePct": 29.27210434573541,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 28.94151589829897,
+            "rawCoveragePct": 28.94151589829897,
+            "iouWithOriginal": 0.9565656565656566,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 29.44641461802008,
+            "rawCoveragePct": 29.44641461802008,
+            "iouWithOriginal": 0.9506789137380192,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 29.085772675362144,
+            "rawCoveragePct": 29.085772675362144,
+            "iouWithOriginal": 0.9539142684644798,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.799422972891751,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "7d06a8a5c7dad2eaae",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_11__45__24_2017_L_0.799547262771_I_0.235603921569.jpg",
+      "image": "data\\prepared_v2\\images\\7d06a8a5c7dad2eaae.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 14.521848891026027,
+      "coveragePct": 13.998918074172026,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          13.938811083729039,
+          14.215303239766786
+        ],
+        "spreadPP": 0.27649215603774735,
+        "minimumSubstantialMaskIoU": 0.9251447477253929,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 13.998918074172026,
+            "rawCoveragePct": 13.998918074172026,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 13.98088597703913,
+            "rawCoveragePct": 13.98088597703913,
+            "iouWithOriginal": 0.9251447477253929,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 13.938811083729039,
+            "rawCoveragePct": 13.938811083729039,
+            "iouWithOriginal": 0.9415204678362573,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 14.215303239766786,
+            "rawCoveragePct": 14.215303239766786,
+            "iouWithOriginal": 0.9308926367749897,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.5229308168540001,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "1da016b760a15a514f",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_12__26__58_2017_L_0.808505145768_I_0.227866666667.jpg",
+      "image": "data\\prepared_v2\\images\\1da016b760a15a514f.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 11.191921620484463,
+      "coveragePct": 10.78920478451644,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          10.602873114143174,
+          10.831279677826531
+        ],
+        "spreadPP": 0.22840656368335743,
+        "minimumSubstantialMaskIoU": 0.9092356687898089,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 10.78920478451644,
+            "rawCoveragePct": 10.78920478451644,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 10.602873114143174,
+            "rawCoveragePct": 10.602873114143174,
+            "iouWithOriginal": 0.9124126813541107,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 10.73510849311775,
+            "rawCoveragePct": 10.73510849311775,
+            "iouWithOriginal": 0.9149732620320855,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 10.831279677826531,
+            "rawCoveragePct": 10.831279677826531,
+            "iouWithOriginal": 0.9092356687898089,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.40271683596802355,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "b90f44a6137137380e",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_14__1__56_2017_L_0.558960653653_I_0.333090196078.jpg",
+      "image": "data\\prepared_v2\\images\\b90f44a6137137380e.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 5.0670192943439325,
+      "coveragePct": 4.670313157420208,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          4.538077778445633,
+          4.670313157420208
+        ],
+        "spreadPP": 0.13223537897457494,
+        "minimumSubstantialMaskIoU": 0.91625,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 4.670313157420208,
+            "rawCoveragePct": 4.670313157420208,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 4.538077778445633,
+            "rawCoveragePct": 4.538077778445633,
+            "iouWithOriginal": 0.9392405063291139,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 4.610206166977219,
+            "rawCoveragePct": 4.610206166977219,
+            "iouWithOriginal": 0.9519595448798989,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 4.5440884774899315,
+            "rawCoveragePct": 4.5440884774899315,
+            "iouWithOriginal": 0.91625,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.3967061369237248,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "02858b7af79adf6b4c",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_14__43__17_2017_L_0.557997340167_I_0.241796078431.jpg",
+      "image": "data\\prepared_v2\\images\\02858b7af79adf6b4c.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 4.7183987497745985,
+      "coveragePct": 4.423874496603955,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          4.2375428262306905,
+          4.447917292781151
+        ],
+        "spreadPP": 0.21037446655046033,
+        "minimumSubstantialMaskIoU": 0.9077733860342556,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 4.423874496603955,
+            "rawCoveragePct": 4.423874496603955,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 4.2375428262306905,
+            "rawCoveragePct": 4.2375428262306905,
+            "iouWithOriginal": 0.9162234042553191,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 4.447917292781151,
+            "rawCoveragePct": 4.447917292781151,
+            "iouWithOriginal": 0.9472295514511874,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 4.2796177195407825,
+            "rawCoveragePct": 4.2796177195407825,
+            "iouWithOriginal": 0.9077733860342556,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.29452425317064357,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "b6cd52e2e075139871",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_9__23__45_2017_L_0.0815851889378_I_0.340603921569.jpg",
+      "image": "data\\prepared_v2\\images\\b6cd52e2e075139871.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 48.1577207429224,
+      "coveragePct": 47.57468293562541,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          47.424415459517945,
+          48.38612730660576
+        ],
+        "spreadPP": 0.9617118470878125,
+        "minimumSubstantialMaskIoU": 0.9761875232543719,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 47.57468293562541,
+            "rawCoveragePct": 47.57468293562541,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 47.424415459517945,
+            "rawCoveragePct": 47.424415459517945,
+            "iouWithOriginal": 0.9830614805520702,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 48.38612730660576,
+            "rawCoveragePct": 48.38612730660576,
+            "iouWithOriginal": 0.9766002228550205,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 48.199795636232494,
+            "rawCoveragePct": 48.199795636232494,
+            "iouWithOriginal": 0.9761875232543719,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.5830378072969893,
+      "referenceInsideTransformRange": true
+    },
+    {
+      "id": "0784587177b94def72",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_9__24__15_2017_L_5.97826899222e-05_I_0.262388235294.jpg",
+      "image": "data\\prepared_v2\\images\\0784587177b94def72.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 85.58634369177135,
+      "coveragePct": 83.30828875398208,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          81.84768888621747,
+          83.67494139568433
+        ],
+        "spreadPP": 1.8272525094668595,
+        "minimumSubstantialMaskIoU": 0.9696774193548388,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 83.30828875398208,
+            "rawCoveragePct": 83.30828875398208,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 83.67494139568433,
+            "rawCoveragePct": 83.67494139568433,
+            "iouWithOriginal": 0.9781401310168043,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 81.84768888621747,
+            "rawCoveragePct": 81.84768888621747,
+            "iouWithOriginal": 0.9696774193548388,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 82.49083368395745,
+            "rawCoveragePct": 82.49083368395745,
+            "iouWithOriginal": 0.9714122355631789,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 2.278054937789264,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "3f31ba0e15827b01c5",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_9__35__18_2017_L_0.927728901922_I_0.300882352941.jpg",
+      "image": "data\\prepared_v2\\images\\3f31ba0e15827b01c5.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 62.36701328364489,
+      "coveragePct": 59.49389914047004,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          58.6584119733125,
+          59.680230810843305
+        ],
+        "spreadPP": 1.0218188375308088,
+        "minimumSubstantialMaskIoU": 0.9582222222222222,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 59.49389914047004,
+            "rawCoveragePct": 59.49389914047004,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 58.6584119733125,
+            "rawCoveragePct": 58.6584119733125,
+            "iouWithOriginal": 0.9641286970423661,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 59.680230810843305,
+            "rawCoveragePct": 59.680230810843305,
+            "iouWithOriginal": 0.9582222222222222,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 59.24746047965378,
+            "rawCoveragePct": 59.24746047965378,
+            "iouWithOriginal": 0.9643034702197475,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 2.8731141431748455,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "ae34ce8936df1e8d59",
+      "source": "Translucent_Dataset/Image/solar_Fri_Jun_30_9__53__15_2017_L_0.918103913485_I_0.181674509804.jpg",
+      "image": "data\\prepared_v2\\images\\ae34ce8936df1e8d59.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 40.90881769549799,
+      "coveragePct": 40.50009016048566,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          40.09737332451764,
+          40.50009016048566
+        ],
+        "spreadPP": 0.40271683596802177,
+        "minimumSubstantialMaskIoU": 0.9523878858474083,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 40.50009016048566,
+            "rawCoveragePct": 40.50009016048566,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 40.127426819739135,
+            "rawCoveragePct": 40.127426819739135,
+            "iouWithOriginal": 0.9599649327878433,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 40.46402596621987,
+            "rawCoveragePct": 40.46402596621987,
+            "iouWithOriginal": 0.9561428986349114,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 40.09737332451764,
+            "rawCoveragePct": 40.09737332451764,
+            "iouWithOriginal": 0.9523878858474083,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.40872753501232495,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "cffa24928f05a9a567",
+      "source": "Translucent_Dataset/Image/solar_Thu_Jun_15_10__17__20_2017_L_0.136749773801_I_0.312062745098.jpg",
+      "image": "data\\prepared_v2\\images\\cffa24928f05a9a567.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 0.36665264170223,
+      "coveragePct": 0.15026747610747132,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          0.09016048566448277,
+          0.16829957324036784
+        ],
+        "spreadPP": 0.07813908757588507,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.15026747610747132,
+            "rawCoveragePct": 0.15026747610747132,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.09016048566448277,
+            "rawCoveragePct": 0.09016048566448277,
+            "iouWithOriginal": 0.5384615384615384,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.16829957324036784,
+            "rawCoveragePct": 0.16829957324036784,
+            "iouWithOriginal": 0.7666666666666667,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.15026747610747132,
+            "rawCoveragePct": 0.15026747610747132,
+            "iouWithOriginal": 0.5625,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.21638516559475868,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "442596104b017c9d18",
+      "source": "Translucent_Dataset/Image/solar_Thu_Jun_15_14__49__0_2017_L_0.321710600182_I_0.314349019608.jpg",
+      "image": "data\\prepared_v2\\images\\442596104b017c9d18.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 5.626014305463725,
+      "coveragePct": 5.012923002945242,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          4.976858808679449,
+          5.349522149425978
+        ],
+        "spreadPP": 0.37266334074652896,
+        "minimumSubstantialMaskIoU": 0.8674157303370786,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 5.012923002945242,
+            "rawCoveragePct": 5.012923002945242,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 5.193243974274208,
+            "rawCoveragePct": 5.193243974274208,
+            "iouWithOriginal": 0.8950892857142857,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 4.976858808679449,
+            "rawCoveragePct": 4.976858808679449,
+            "iouWithOriginal": 0.8674157303370786,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 5.349522149425978,
+            "rawCoveragePct": 5.349522149425978,
+            "iouWithOriginal": 0.8841530054644808,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.613091302518483,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "939c795b7ce200e369",
+      "source": "Translucent_Dataset/Image/solar_Thu_Jun_15_6__5__27_2017_L_0.0107655502392_I_0.00327843137255.jpg",
+      "image": "data\\prepared_v2\\images\\939c795b7ce200e369.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 4.081264651078921,
+      "coveragePct": 4.688345254553104,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          4.676323856464506,
+          4.766484342128989
+        ],
+        "spreadPP": 0.09016048566448287,
+        "minimumSubstantialMaskIoU": 0.8455188679245284,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 4.688345254553104,
+            "rawCoveragePct": 4.688345254553104,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 4.676323856464506,
+            "rawCoveragePct": 4.676323856464506,
+            "iouWithOriginal": 0.86810551558753,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 4.766484342128989,
+            "rawCoveragePct": 4.766484342128989,
+            "iouWithOriginal": 0.8484136310223267,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 4.7183987497745985,
+            "rawCoveragePct": 4.7183987497745985,
+            "iouWithOriginal": 0.8455188679245284,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.6070806034741834,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "f8f5d1d50096ce93ac",
+      "source": "Translucent_Dataset/Image/solar_Thu_Jun_15_9__31__48_2017_L_0.0775986758719_I_0.262992156863.jpg",
+      "image": "data\\prepared_v2\\images\\f8f5d1d50096ce93ac.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 8.58928893430306,
+      "coveragePct": 7.284967241690208,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          7.110656969405542,
+          7.284967241690208
+        ],
+        "spreadPP": 0.1743102722846661,
+        "minimumSubstantialMaskIoU": 0.9023034154090548,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 7.284967241690208,
+            "rawCoveragePct": 7.284967241690208,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 7.110656969405542,
+            "rawCoveragePct": 7.110656969405542,
+            "iouWithOriginal": 0.9023034154090548,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 7.188796056981427,
+            "rawCoveragePct": 7.188796056981427,
+            "iouWithOriginal": 0.9065716547901821,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 7.23087095029152,
+            "rawCoveragePct": 7.23087095029152,
+            "iouWithOriginal": 0.9030732860520094,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 1.3043216926128514,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "e20d3daca40231ecfe",
+      "source": "Translucent_Dataset/Image/solar_Thu_Jun_15_9__54__28_2017_L_0.456416483039_I_0.261611764706.jpg",
+      "image": "data\\prepared_v2\\images\\e20d3daca40231ecfe.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 1.4305463725431269,
+      "coveragePct": 1.1660756145939772,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          1.0218188375308048,
+          1.1660756145939772
+        ],
+        "spreadPP": 0.14425677706317241,
+        "minimumSubstantialMaskIoU": 0.75,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 1.1660756145939772,
+            "rawCoveragePct": 1.1660756145939772,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 1.0278295365751038,
+            "rawCoveragePct": 1.0278295365751038,
+            "iouWithOriginal": 0.7892156862745098,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 1.1480435174610808,
+            "rawCoveragePct": 1.1480435174610808,
+            "iouWithOriginal": 0.8780487804878049,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 1.0218188375308048,
+            "rawCoveragePct": 1.0218188375308048,
+            "iouWithOriginal": 0.75,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.26447075794914965,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "7acbd766097c47b5c0",
+      "source": "Translucent_Dataset/Image/solar_Tue_Jun_20_10__15__29_2017_L_0.90532282173_I_0.592933333333.jpg",
+      "image": "data\\prepared_v2\\images\\7acbd766097c47b5c0.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 5.151169080964116,
+      "coveragePct": 6.479533569754162,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          6.5576726573300474
+        ],
+        "spreadPP": 6.5576726573300474,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 6.479533569754162,
+            "rawCoveragePct": 6.479533569754162,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 6.449480074532668,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 6.5576726573300474,
+            "rawCoveragePct": 6.5576726573300474,
+            "iouWithOriginal": 0.9143865842894969,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 6.2511270060708055,
+            "rawCoveragePct": 6.2511270060708055,
+            "iouWithOriginal": 0.8961504028648165,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 1.3283644887900463,
+      "referenceInsideTransformRange": true
+    },
+    {
+      "id": "3e00e3971d44dbef73",
+      "source": "Translucent_Dataset/Image/solar_Tue_Jun_20_10__19__12_2017_L_0.737027090044_I_0.45411372549.jpg",
+      "image": "data\\prepared_v2\\images\\3e00e3971d44dbef73.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 3.8408366893069665,
+      "coveragePct": 4.399831700426759,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          4.399831700426759,
+          4.670313157420208
+        ],
+        "spreadPP": 0.2704814569934486,
+        "minimumSubstantialMaskIoU": 0.9005037783375315,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 4.399831700426759,
+            "rawCoveragePct": 4.399831700426759,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 4.435895894692552,
+            "rawCoveragePct": 4.435895894692552,
+            "iouWithOriginal": 0.9342105263157895,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 4.4118530985153575,
+            "rawCoveragePct": 4.4118530985153575,
+            "iouWithOriginal": 0.9289473684210526,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 4.670313157420208,
+            "rawCoveragePct": 4.670313157420208,
+            "iouWithOriginal": 0.9005037783375315,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.5589950111197926,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "07b0ec3cc9fb32bf96",
+      "source": "Translucent_Dataset/Image/solar_Tue_Jun_20_10__21__8_2017_L_0.608594770751_I_0.522250980392.jpg",
+      "image": "data\\prepared_v2\\images\\07b0ec3cc9fb32bf96.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 1.7431027228466671,
+      "coveragePct": 1.3103323916571497,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          1.2862895954799543,
+          1.3283644887900463
+        ],
+        "spreadPP": 0.042074893310092065,
+        "minimumSubstantialMaskIoU": 0.8680851063829788,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 1.3103323916571497,
+            "rawCoveragePct": 1.3103323916571497,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 1.3283644887900463,
+            "rawCoveragePct": 1.3283644887900463,
+            "iouWithOriginal": 0.8680851063829788,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 1.2862895954799543,
+            "rawCoveragePct": 1.2862895954799543,
+            "iouWithOriginal": 0.8864628820960698,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 1.2862895954799543,
+            "rawCoveragePct": 1.2862895954799543,
+            "iouWithOriginal": 0.8947368421052632,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.43277033118951747,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "5135965079d3ccc416",
+      "source": "Translucent_Dataset/Image/solar_Tue_Jun_20_10__44__34_2017_L_0.335777407621_I_0.755729411765.jpg",
+      "image": "data\\prepared_v2\\images\\5135965079d3ccc416.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 0.7994229728917474,
+      "coveragePct": 0.34260984552503454,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          0.34260984552503454,
+          0.42675963214521845
+        ],
+        "spreadPP": 0.08414978662018391,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.34260984552503454,
+            "rawCoveragePct": 0.34260984552503454,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.4087275350123219,
+            "rawCoveragePct": 0.4087275350123219,
+            "iouWithOriginal": 0.8115942028985508,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.38468473883512655,
+            "rawCoveragePct": 0.38468473883512655,
+            "iouWithOriginal": 0.8333333333333334,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.42675963214521845,
+            "rawCoveragePct": 0.42675963214521845,
+            "iouWithOriginal": 0.7297297297297297,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.4568131273667128,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "89183e80e06513acec",
+      "source": "Translucent_Dataset/Image/solar_Tue_Jun_20_10__51__58_2017_L_0.10843208265_I_0.772074509804.jpg",
+      "image": "data\\prepared_v2\\images\\89183e80e06513acec.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 0.2524493598605518,
+      "coveragePct": 0.11420328184167819,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          0.07212838853158622,
+          0.12021398088597704
+        ],
+        "spreadPP": 0.04808559235439082,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.11420328184167819,
+            "rawCoveragePct": 0.11420328184167819,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.12021398088597704,
+            "rawCoveragePct": 0.12021398088597704,
+            "iouWithOriginal": 0.95,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.07212838853158622,
+            "rawCoveragePct": 0.07212838853158622,
+            "iouWithOriginal": 0.631578947368421,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.10218188375308047,
+            "rawCoveragePct": 0.10218188375308047,
+            "iouWithOriginal": 0.8,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.1382460780188736,
+      "referenceInsideTransformRange": false
+    },
+    {
+      "id": "dcf0bc372315e033f0",
+      "source": "Translucent_Dataset/Image/solar_Tue_Jun_20_10__5__58_2017_L_0.0295237312738_I_0.572752941176.jpg",
+      "image": "data\\prepared_v2\\images\\dcf0bc372315e033f0.png",
+      "scope": "paired_source",
+      "referenceCoveragePct": 11.348199795636232,
+      "coveragePct": 11.480435174610808,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          11.480435174610808
+        ],
+        "spreadPP": 11.480435174610808,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 11.480435174610808,
+            "rawCoveragePct": 11.480435174610808,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 11.46240307747791,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 11.348199795636232,
+            "rawCoveragePct": 11.348199795636232,
+            "iouWithOriginal": 0.9279187817258884,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 11.095750435775681,
+            "rawCoveragePct": 11.095750435775681,
+            "iouWithOriginal": 0.9192641798671436,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "absoluteCoverageErrorPP": 0.13223537897457582,
+      "referenceInsideTransformRange": true
+    },
+    {
+      "id": "82e872e5d4ac94be53",
+      "source": "test/general_0843_0.jpg",
+      "image": "data\\improvement_v2\\82e872e5d4ac94be53791531150ca970770b83aba4c1249aa5c91098d0748ced.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 59.11892361111111,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 58.660879629629626,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 58.67462384259259,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 58.04441550925926,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "3c764e823bad752ec3",
+      "source": "test/general_0750_0.jpg",
+      "image": "data\\external_pvsdl\\3c764e823bad752ec3d2430e408241a11c4a22dc19dc60f29363788de5b148b6.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 86.96113002594034,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          86.41212710765241,
+          86.96113002594034
+        ],
+        "spreadPP": 0.5490029182879255,
+        "minimumSubstantialMaskIoU": 0.9495600251414205,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 86.96113002594034,
+            "rawCoveragePct": 86.96113002594034,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 86.5989785992218,
+            "rawCoveragePct": 86.5989785992218,
+            "iouWithOriginal": 0.9522900937374622,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 86.41212710765241,
+            "rawCoveragePct": 86.41212710765241,
+            "iouWithOriginal": 0.9522978197070731,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 86.53169584954604,
+            "rawCoveragePct": 86.53169584954604,
+            "iouWithOriginal": 0.9495600251414205,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": false
+    },
+    {
+      "id": "189413b3ab8ef1eb60",
+      "source": "test/general_0477_0.jpg",
+      "image": "data\\screening_v1\\189413b3ab8ef1eb60912759e1b029bdc01c6d1c869b6d2fc9f7dd4c19991e8f.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 56.37060546875,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 55.6171875,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 52.69921875,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 51.511474609375,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "51d3caaf157c99030f",
+      "source": "test/general_0598_0.jpg",
+      "image": "data\\screening_v1\\51d3caaf157c99030fb8e57d85ccee8b6ce7948c822ab058f8c660b4abbddde9.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 23.677050363707036,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 17.58898328613471,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 22.148925537231385,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 16.037536787161972,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "b432210bf40220a199",
+      "source": "test/general_0705_0.jpg",
+      "image": "data\\adaptation_v1\\b432210bf40220a1994ccfdd7079d777b4fbf1cb13cc0049d4a19b75ff6568f6.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 66.0716692606608,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 63.17307154337565,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 66.30516052246094,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 63.824462890625,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "ff40063e00cb87a155",
+      "source": "test/general_0779_0.jpg",
+      "image": "data\\screening_v1\\ff40063e00cb87a15587a61bd5a9fa15d7c226efb96e5938d74ffdfc03d3c4e4.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 65.4301643371582,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 71.5871493021647,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 69.21510696411133,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 70.32178243001303,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "ebb5bed921264c21b5",
+      "source": "test/general_0315_0.jpg",
+      "image": "data\\screening_v1\\ebb5bed921264c21b5a5245158a444ef52209adf28745b1c03ec6618ee2790fe.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 62.914998576990214,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 63.969661033204616,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 63.58651073857355,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 61.51912575184054,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "be76842ee948d73319",
+      "source": "test/city_0046_0.jpg",
+      "image": "data\\screening_v1\\be76842ee948d733190d0decac294e15f631aa36ae4c0d0c30fbad0a260068dd.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 79.00599438500645,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 76.84852163795938,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 77.26838151604825,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 78.29627943445381,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "837f37d4cd0d10c8c0",
+      "source": "test/city_0015_0.jpg",
+      "image": "data\\adaptation_v1\\837f37d4cd0d10c8c0706dc3702b48cb94d1464a0ce2f9637d160345f54302b8.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 52.538786569041704,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 51.547914717930524,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 50.159016869335225,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 52.42524916943522,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "7efb0922eb8518660e",
+      "source": "test/city_0055_0.jpg",
+      "image": "data\\external_pvsdl\\7efb0922eb8518660e075e213a821266396b26ea90de516ceeb1ea0a503b32ab.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 47.17363481228669,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          47.25803160706336
+        ],
+        "spreadPP": 47.25803160706336,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 47.17363481228669,
+            "rawCoveragePct": 47.17363481228669,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 47.25803160706336,
+            "rawCoveragePct": 47.25803160706336,
+            "iouWithOriginal": 0.872293476761826,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 43.39479151209378,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 44.974680961566996,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": false
+    },
+    {
+      "id": "de2ec6764a366f6603",
+      "source": "test/general_0312_0.jpg",
+      "image": "data\\screening_v1\\de2ec6764a366f660387e34025ef00acf428c0944a64c6d89912262e28b6d358.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 49.58916136845292,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 45.60950650923403,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 47.83657281259461,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 47.65207387223736,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "aa2c9e7799e72fc405",
+      "source": "test/general_0389_0.jpg",
+      "image": "data\\screening_v1\\aa2c9e7799e72fc405314c041233cc9c5cb9c6ae0366e03b878655772a2afdc1.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": false,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations.",
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          41.17857142857143
+        ],
+        "spreadPP": 41.17857142857143,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 41.317460317460316,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 41.17857142857143,
+            "rawCoveragePct": 41.17857142857143,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 38.57738095238095,
+            "rawCoveragePct": 38.57738095238095,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 39.00992063492063,
+            "rawCoveragePct": 39.00992063492063,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "97a467cbd9b6806e57",
+      "source": "test/general_0894_0.jpg",
+      "image": "data\\external_pvsdl\\97a467cbd9b6806e5764678e23f4ed56c5880ca5a2cd469c6d32f7daf094e7a3.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 72.76605902777777,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 75.52329282407408,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 74.0105613425926,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 70.80685763888889,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "bb3aa2f793db300c81",
+      "source": "test/general_0518_0.jpg",
+      "image": "data\\improvement_v2\\bb3aa2f793db300c81bdf9bf7f8fd2c1b732bba7e02e42ed14869d8ad2a60078.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 22.43115234375,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 22.555419921875,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 21.83447265625,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 22.76611328125,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "3198cc6c93eeff9afb",
+      "source": "test/general_0746_0.jpg",
+      "image": "data\\external_pvsdl\\3198cc6c93eeff9afb69a726a5b2983c464c2e2cf6c8ee5ec2d3ed5d594201ac.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations.",
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          79.06533722438391
+        ],
+        "spreadPP": 79.06533722438391,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 76.76029507133593,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 74.26455090791181,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 73.62394617380026,
+            "rawCoveragePct": 73.62394617380026,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 79.06533722438391,
+            "rawCoveragePct": 79.06533722438391,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "48343ba002511298e9",
+      "source": "test/general_0515_0.jpg",
+      "image": "data\\adaptation_v1\\48343ba002511298e9cb67948ae7525fcd159e654264575a92f71fff81ebbb47.jpg",
+      "scope": "publisher_class_only",
+      "label": 0,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 52.35794655414908,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 48.89732770745429,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 51.41877637130802,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 51.01054852320676,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "b8ce2573ea25bfb066",
+      "source": "test/general_1211_1.jpg",
+      "image": "data\\improvement_v2\\b8ce2573ea25bfb0667d33a85772b42e61331e368a04822f0b6727d376ffcb23.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 53.74433729383681,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 60.06300184461806,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 50.71364508734809,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 60.97950405544705,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": false
+    },
+    {
+      "id": "185709c3364bca3a95",
+      "source": "test/general_1208_1.jpg",
+      "image": "data\\adaptation_v1\\185709c3364bca3a95e5b7e0d9c1b5875e9499e6653265387577b3b71f2f49f1.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 66.74999660915799,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations."
+        ],
+        "transformationRangePct": [
+          65.39361741807726,
+          78.02437676323784
+        ],
+        "spreadPP": 12.630759345160584,
+        "minimumSubstantialMaskIoU": 0.8118681892277407,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 66.74999660915799,
+            "rawCoveragePct": 66.74999660915799,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 78.02437676323784,
+            "rawCoveragePct": 78.02437676323784,
+            "iouWithOriginal": 0.8118681892277407,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 65.39361741807726,
+            "rawCoveragePct": 65.39361741807726,
+            "iouWithOriginal": 0.8899060823684241,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 71.7076195610894,
+            "rawCoveragePct": 71.7076195610894,
+            "iouWithOriginal": 0.844175530113136,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "739832da95e628bb80",
+      "source": "test/general_1291_1.jpg",
+      "image": "data\\adaptation_v1\\739832da95e628bb8070da0d2ae1f11de055823a8b9c5f24ad261021912e2ff1.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 74.67266863172284,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          75.25470972702807
+        ],
+        "spreadPP": 75.25470972702807,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 74.67266863172284,
+            "rawCoveragePct": 74.67266863172284,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 74.49485240719382,
+            "rawCoveragePct": 74.49485240719382,
+            "iouWithOriginal": 0.9009540530241167,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 75.25470972702807,
+            "rawCoveragePct": 75.25470972702807,
+            "iouWithOriginal": 0.880828772583249,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 73.48001836900337,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "67c81af07ef207c141",
+      "source": "test/general_1009_1.jpg",
+      "image": "data\\improvement_v2\\67c81af07ef207c141a71e4da1a1199f7511f76748941b5ad8b02fd856ded672.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 34.572652187213215,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          33.89048638727439,
+          34.99051697766901
+        ],
+        "spreadPP": 1.100030590394617,
+        "minimumSubstantialMaskIoU": 0.7255398904284218,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 34.572652187213215,
+            "rawCoveragePct": 34.572652187213215,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 34.99051697766901,
+            "rawCoveragePct": 34.99051697766901,
+            "iouWithOriginal": 0.7255398904284218,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 33.89048638727439,
+            "rawCoveragePct": 33.89048638727439,
+            "iouWithOriginal": 0.7330762440180272,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 34.960538390945246,
+            "rawCoveragePct": 34.960538390945246,
+            "iouWithOriginal": 0.7477663124548265,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "daa0dda3db5bcf6d28",
+      "source": "test/general_1225_1.jpg",
+      "image": "data\\external_pvsdl\\daa0dda3db5bcf6d28134addbb7afb401738f121b61f9aecd74912e3bab0f999.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 60.119891008174385,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          60.119891008174385
+        ],
+        "spreadPP": 60.119891008174385,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 60.119891008174385,
+            "rawCoveragePct": 60.119891008174385,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 56.47478050257342,
+            "rawCoveragePct": 56.47478050257342,
+            "iouWithOriginal": 0.8565099682412355,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 62.197456857402365,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 56.87502270663034,
+            "rawCoveragePct": 56.87502270663034,
+            "iouWithOriginal": 0.8450936502691956,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "1629d1ad5a8c6749ec",
+      "source": "test/general_1386_1.jpg",
+      "image": "data\\adaptation_v1\\1629d1ad5a8c6749ecc7fa063aa60543a1249d6aa631f595d67ef8d0a029c2e0.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 21.797307996832938,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          19.56294536817102,
+          21.797307996832938
+        ],
+        "spreadPP": 2.2343626286619163,
+        "minimumSubstantialMaskIoU": 0.7300657905319543,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 21.797307996832938,
+            "rawCoveragePct": 21.797307996832938,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 19.56294536817102,
+            "rawCoveragePct": 19.56294536817102,
+            "iouWithOriginal": 0.7890951435029796,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 19.96634996041172,
+            "rawCoveragePct": 19.96634996041172,
+            "iouWithOriginal": 0.7317825894249552,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 20.781076801266828,
+            "rawCoveragePct": 20.781076801266828,
+            "iouWithOriginal": 0.7300657905319543,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "1af0fb3afea00fb0cc",
+      "source": "test/general_1312_1.jpg",
+      "image": "data\\adaptation_v1\\1af0fb3afea00fb0ccc66169c97be1a81f7b82146798cbcfe7b596bd2be5969a.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 39.407285054524735,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          38.690439860026046,
+          42.750708262125656
+        ],
+        "spreadPP": 4.060268402099609,
+        "minimumSubstantialMaskIoU": 0.7730780946422103,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 39.407285054524735,
+            "rawCoveragePct": 39.407285054524735,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 38.690439860026046,
+            "rawCoveragePct": 38.690439860026046,
+            "iouWithOriginal": 0.803032671564796,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 39.41640853881836,
+            "rawCoveragePct": 39.41640853881836,
+            "iouWithOriginal": 0.783327088231423,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 42.750708262125656,
+            "rawCoveragePct": 42.750708262125656,
+            "iouWithOriginal": 0.7730780946422103,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "1ade56b7f987fa1ba4",
+      "source": "test/general_1011_1.jpg",
+      "image": "data\\external_pvsdl\\1ade56b7f987fa1ba443b9585cd73ddda902589c44a77389b07c29087b42ee23.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 40.51851851851852,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 39.443209876543214,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 39.96604938271605,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 37.544320987654324,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": false
+    },
+    {
+      "id": "714aa3cdd13c1bbcb3",
+      "source": "test/general_1267_1.jpg",
+      "image": "data\\improvement_v2\\714aa3cdd13c1bbcb3deb222627c1fa8a0d0220e6dca51255d654b4fff2c6807.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 59.89548365275065,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 59.68030293782552,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 62.3968760172526,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 63.67276509602865,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": false
+    },
+    {
+      "id": "1a0c5ea6570b5b4a6d",
+      "source": "test/general_1421_1.jpg",
+      "image": "data\\improvement_v2\\1a0c5ea6570b5b4a6de28478724b126fdec20e7c3f3bc94c1c21827ac5e7aa2f.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 72.47981270956095,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          72.19411542963712,
+          74.56699006011547
+        ],
+        "spreadPP": 2.37287463047835,
+        "minimumSubstantialMaskIoU": 0.9381761156739229,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 72.47981270956095,
+            "rawCoveragePct": 72.47981270956095,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 74.56699006011547,
+            "rawCoveragePct": 74.56699006011547,
+            "iouWithOriginal": 0.9390419381000968,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 72.53338094954665,
+            "rawCoveragePct": 72.53338094954665,
+            "iouWithOriginal": 0.9401943087704396,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 72.19411542963712,
+            "rawCoveragePct": 72.19411542963712,
+            "iouWithOriginal": 0.9381761156739229,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "31d9a52f9e697740b2",
+      "source": "test/general_0079_1.jpg",
+      "image": "data\\improvement_v2\\31d9a52f9e697740b238b54962f019c052cb63b6dcbd1ea88080cbba54d8e5c8.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 66.55179398148148,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          67.71310763888889
+        ],
+        "spreadPP": 67.71310763888889,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 66.55179398148148,
+            "rawCoveragePct": 66.55179398148148,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 67.46875,
+            "rawCoveragePct": 67.46875,
+            "iouWithOriginal": 0.9473612293591482,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 66.56626157407408,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 67.71310763888889,
+            "rawCoveragePct": 67.71310763888889,
+            "iouWithOriginal": 0.9338658186910279,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "11cb146441f5ad512b",
+      "source": "test/general_0118_1.jpg",
+      "image": "data\\adaptation_v1\\11cb146441f5ad512b7883ad6584114cbbf537e8fc9b29f6e41827c2cf289692.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 0.0,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Image screening suppresses a substantial raw dense prediction."
+        ],
+        "transformationRangePct": [
+          0.0,
+          0.0
+        ],
+        "spreadPP": 0.0,
+        "minimumSubstantialMaskIoU": 1.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 57.531473752078455,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 60.521395364620446,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 62.16278122773083,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 56.8661983779565,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": false
+    },
+    {
+      "id": "b3ff259baeed39eff2",
+      "source": "test/general_1426_1.jpg",
+      "image": "data\\external_pvsdl\\b3ff259baeed39eff2db2c966a7d824c5e70ca26a8d07acfbbc7fdb370716f8f.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 55.94419492030684,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          55.94419492030684
+        ],
+        "spreadPP": 55.94419492030684,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 55.94419492030684,
+            "rawCoveragePct": 55.94419492030684,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 52.718709010692,
+            "rawCoveragePct": 52.718709010692,
+            "iouWithOriginal": 0.8943630253265427,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 51.74688978099289,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 52.64120195556262,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "b55ae1436e6aa04a65",
+      "source": "test/general_1336_1.jpg",
+      "image": "data\\adaptation_v1\\b55ae1436e6aa04a65ba751b86b99bc00aaab291ab4a2032771ec84d788a13a9.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 59.84398148148148,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          56.875,
+          60.410493827160494
+        ],
+        "spreadPP": 3.5354938271604937,
+        "minimumSubstantialMaskIoU": 0.9201589275178085,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 59.84398148148148,
+            "rawCoveragePct": 59.84398148148148,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 56.875,
+            "rawCoveragePct": 56.875,
+            "iouWithOriginal": 0.9272533151226672,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 57.172222222222224,
+            "rawCoveragePct": 57.172222222222224,
+            "iouWithOriginal": 0.9201589275178085,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 60.410493827160494,
+            "rawCoveragePct": 60.410493827160494,
+            "iouWithOriginal": 0.9620876589123084,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "0d4c59b3ff57254a11",
+      "source": "test/general_0958_1.jpg",
+      "image": "data\\adaptation_v1\\0d4c59b3ff57254a11b2441ccc228a0087c58cf63e94812571a39b474f103f3f.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 53.49169921875,
+      "stability": {
+        "status": "review",
+        "reviewRecommended": true,
+        "reasons": [
+          "Coverage changes by more than 5 percentage points across orientations.",
+          "The clean/dirty screening decision changes across orientations.",
+          "Predicted stain locations change substantially across orientations."
+        ],
+        "transformationRangePct": [
+          0.0,
+          53.49169921875
+        ],
+        "spreadPP": 53.49169921875,
+        "minimumSubstantialMaskIoU": 0.0,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 53.49169921875,
+            "rawCoveragePct": 53.49169921875,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 50.2216796875,
+            "rawCoveragePct": 50.2216796875,
+            "iouWithOriginal": 0.8809969757752066,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 50.73413085937501,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 0.0,
+            "rawCoveragePct": 50.431884765625,
+            "iouWithOriginal": 0.0,
+            "maskSuppressed": true
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    },
+    {
+      "id": "4d2c7fecf4476dc87d",
+      "source": "test/general_0971_1.jpg",
+      "image": "data\\external_pvsdl\\4d2c7fecf4476dc87d0bf428e2639707307cccdfca46e18d920e3e6f47657d50.jpg",
+      "scope": "publisher_class_only",
+      "label": 1,
+      "previouslyEvaluated": true,
+      "coveragePct": 63.81494140625,
+      "stability": {
+        "status": "stable_under_tested_transforms",
+        "reviewRecommended": false,
+        "reasons": [],
+        "transformationRangePct": [
+          63.205078125,
+          67.336181640625
+        ],
+        "spreadPP": 4.131103515625,
+        "minimumSubstantialMaskIoU": 0.892841550730543,
+        "variants": [
+          {
+            "transform": "identity",
+            "coveragePct": 63.81494140625,
+            "rawCoveragePct": 63.81494140625,
+            "iouWithOriginal": 1.0,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "horizontal_flip",
+            "coveragePct": 67.336181640625,
+            "rawCoveragePct": 67.336181640625,
+            "iouWithOriginal": 0.9040622973016081,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "vertical_flip",
+            "coveragePct": 64.9931640625,
+            "rawCoveragePct": 64.9931640625,
+            "iouWithOriginal": 0.8982647146655537,
+            "maskSuppressed": false
+          },
+          {
+            "transform": "rotation_180",
+            "coveragePct": 63.205078125,
+            "rawCoveragePct": 63.205078125,
+            "iouWithOriginal": 0.892841550730543,
+            "maskSuppressed": false
+          }
+        ],
+        "interpretation": "Consistency check on four orientations of the same assessed region. Not a confidence interval, error bar, or validation of the true stain area. Stable predictions can all be wrong; the reported primary percentage remains the identity prediction."
+      },
+      "imageClassCorrect": true
+    }
+  ],
+  "elapsedSeconds": 36.393033027648926,
+  "scope": "Paired 21-source test plus seeded 16-clean/16-dirty diagnostic from previously evaluated publisher test. Not new independent natural-stain area truth. The diagnostic threshold was fixed before this audit.",
+  "interpretation": "Transformation range is not a confidence interval. Containment is descriptive and not nominal statistical coverage; stability can coexist with wrong predictions."
+}

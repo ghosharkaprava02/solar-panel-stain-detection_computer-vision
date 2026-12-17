@@ -1,0 +1,2531 @@
+{
+  "source": "https://huggingface.co/datasets/asdmd/PVSDL_DATASET",
+  "revision": "adb5be58b27d58f3631496df187817380b0b75de",
+  "protocol": {
+    "stage": "Exploratory real-clean-negative adaptation after the original 50-image diagnostic failed",
+    "revision": "adb5be58b27d58f3631496df187817380b0b75de",
+    "seed": 43,
+    "trainCleanImages": 128,
+    "validationPerClass": 25,
+    "freshTestPerClass": 50,
+    "epochs": 3,
+    "stepsPerEpoch": 128,
+    "batchPositive": 4,
+    "batchClean": 4,
+    "learningRate": 3e-05,
+    "pixelThreshold": "Keep the selected U-Net's original validation-selected threshold, no new pixel threshold search",
+    "dirtyFrameFraction": 0.005,
+    "selection": "Among baseline and adapted checkpoints whose source validation Dice is at least baseline minus 0.05, maximize new image-validation balanced accuracy at the fixed 0.5% rule; tie by source validation Dice, then earlier checkpoint.",
+    "maskStatus": "Only existing author stain masks are pixel references. Public clean image labels supply weak all-zero stain masks during training, assuming the clean label is correct; no dirty image label becomes a positive pixel mask.",
+    "holdout": "Freeze fresh publisher test images before training, excluding the first diagnostic 50 and exact/very-close perceptual matches across cohorts. Final test never selects a checkpoint or threshold. Site independence is not verified.",
+    "nearDuplicateRule": "Exclude equal decoded RGB hashes, or 63-bit DCT distance <= 2 AND RMS difference <= 0.03 on 32x32 normalized grayscale. Homogeneous images may also be conservatively excluded.",
+    "scope": "Selected-architecture adaptation experiment, not a repeated four-model comparison or independent real pixel validation. The original external test is now diagnostic. New image-level labels cannot validate mask areas."
+  },
+  "records": [
+    {
+      "source": "test/general_0862_0.jpg",
+      "file": "ecc79098c77764bf1538a6aff0d8f6c27b3a53f8a14d41b5ff8d033acb05f1f0.jpg",
+      "sha256": "ecc79098c77764bf1538a6aff0d8f6c27b3a53f8a14d41b5ff8d033acb05f1f0",
+      "decodedSha256": "e5953f77b39b4b7e81f73a45aa34c34c2b5dd593fd3a96bc372b2ed7bc219a46",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0804_0.jpg",
+      "file": "f99f9e4d31ba42c6515012710244469d3a1500750a9aba001903627d79ebfeb7.jpg",
+      "sha256": "f99f9e4d31ba42c6515012710244469d3a1500750a9aba001903627d79ebfeb7",
+      "decodedSha256": "3aa798659bbfcceb480c7e52ad97142e31b5caa0dcc4899125908f6e13a32a1e",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0772_0.jpg",
+      "file": "f42b83eb38d740f0cc30bb784f9964f985eeff3c8c2e82d58ba2d55d7ba89796.jpg",
+      "sha256": "f42b83eb38d740f0cc30bb784f9964f985eeff3c8c2e82d58ba2d55d7ba89796",
+      "decodedSha256": "5ad1e739ccf50b50773ce214cd27b2dcc66aac64accecbd047aa1379fcdb3368",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0393_0.jpg",
+      "file": "89ed2cd3db8e1ae137723297d6d93598e6e28b91bd3cef939bcbab6ddf358542.jpg",
+      "sha256": "89ed2cd3db8e1ae137723297d6d93598e6e28b91bd3cef939bcbab6ddf358542",
+      "decodedSha256": "d9b20f225cb57d6244b3d20a38825aced96d053af3056bb5cb0b59a3a76501ef",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0452_0.jpg",
+      "file": "99f40202ef08f1a2af9904e34e21d721cad297c6462cc6664afe67269a36eaa9.jpg",
+      "sha256": "99f40202ef08f1a2af9904e34e21d721cad297c6462cc6664afe67269a36eaa9",
+      "decodedSha256": "ab08551cfc933301cb4e23a9e8c699de0f8f6506254e4a1345f3612aab1eddc4",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0632_0.jpg",
+      "file": "0a5f7c939c432bcd0ab8dd0195e73f2f274cee3eb8800ea2bbd0c9f5cf89e6db.jpg",
+      "sha256": "0a5f7c939c432bcd0ab8dd0195e73f2f274cee3eb8800ea2bbd0c9f5cf89e6db",
+      "decodedSha256": "43f64803582752c713f690bb0cd2ed34f31e7f34b4970da43f025b5afeaf827f",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0532_0.jpg",
+      "file": "3f9c74ef6a1a0028deacc0a4e16e26344765d5c3a995db98de1a4c81022339ea.jpg",
+      "sha256": "3f9c74ef6a1a0028deacc0a4e16e26344765d5c3a995db98de1a4c81022339ea",
+      "decodedSha256": "8fbb57662d23f931c52a600b6d990875303b94e3d591af0e143c955b7492ea55",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0217_0.jpg",
+      "file": "30892e7a5b05957554955373780acca667f708b9d437a89426210de2ee188419.jpg",
+      "sha256": "30892e7a5b05957554955373780acca667f708b9d437a89426210de2ee188419",
+      "decodedSha256": "8604e28b932f0bcfe39b85d3a330df793be26d245767ac5558bb1c5b9a6cb716",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1465_0.jpg",
+      "file": "801eba1ad2963cd61647c2ae143c54d297417b1941b590ab97fee7c622355112.jpg",
+      "sha256": "801eba1ad2963cd61647c2ae143c54d297417b1941b590ab97fee7c622355112",
+      "decodedSha256": "7b1f90c2721eb88b32c8d8b7caf205967ae8648f2ba4847b984ec058fb8ba80c",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0699_0.jpg",
+      "file": "1d6ccd3fe4b8ded43a02cb40229c55ea6640ad89cfa583f88034708623a15f95.jpg",
+      "sha256": "1d6ccd3fe4b8ded43a02cb40229c55ea6640ad89cfa583f88034708623a15f95",
+      "decodedSha256": "21a658e0312b82471905a5b9c03aea123333b5f6e09b3c51f89178e0a95fbd86",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/city_0022_0.jpg",
+      "file": "6e510b5514d3f64edb680d0ce85d9d2859ddfa3db25181ae71b026d42fef0251.jpg",
+      "sha256": "6e510b5514d3f64edb680d0ce85d9d2859ddfa3db25181ae71b026d42fef0251",
+      "decodedSha256": "8345b4932815c54bd70e56dc90e61979212bc299375bcfb6e569e80a48746773",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0703_0.jpg",
+      "file": "7a6323778a1bd60753139fa5c1159fad7ed8d5876c6edce468db5a6e2e96c191.jpg",
+      "sha256": "7a6323778a1bd60753139fa5c1159fad7ed8d5876c6edce468db5a6e2e96c191",
+      "decodedSha256": "fb07cd6fd08037dacd2b21e5070ba4369c5a0aca4485b6cad285ae083df52762",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0787_0.jpg",
+      "file": "0c9876e26c045314bd95b35022d6646295ee4315ac5fd78f86b3b1f9c20b5430.jpg",
+      "sha256": "0c9876e26c045314bd95b35022d6646295ee4315ac5fd78f86b3b1f9c20b5430",
+      "decodedSha256": "c40871313658d15ec9dfa559b4335ff54cba995d78eb59b69d07e6223e1e53c5",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/city_0015_0.jpg",
+      "file": "837f37d4cd0d10c8c0706dc3702b48cb94d1464a0ce2f9637d160345f54302b8.jpg",
+      "sha256": "837f37d4cd0d10c8c0706dc3702b48cb94d1464a0ce2f9637d160345f54302b8",
+      "decodedSha256": "38f96c95b54a26be52e26dbe0b3cfff253bfbfd6c2948070f7995c566dbc08a3",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0846_0.jpg",
+      "file": "2a9c961de8bed569ace5343bc376a30d3c348656f0334eaed2b687e17c9bdbef.jpg",
+      "sha256": "2a9c961de8bed569ace5343bc376a30d3c348656f0334eaed2b687e17c9bdbef",
+      "decodedSha256": "dc8b75bbf100464aa6f4d387684af2cdd83fb5309a04fbc9cb62516cfdc96dd2",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0021_0.jpg",
+      "file": "b72b778ce99f28e213a1427c2d2ea26c1ee0a51c61605721c9aa89fde28ac1f5.jpg",
+      "sha256": "b72b778ce99f28e213a1427c2d2ea26c1ee0a51c61605721c9aa89fde28ac1f5",
+      "decodedSha256": "79c3fd472eec7df80085cbbd6312d4c19eb33b3049605f998fc2495c790144ce",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1490_0.jpg",
+      "file": "5dfc1d318edf5c0655d3ed0f975ae0174a0a2c4a59d91abe06152f26e6b723c8.jpg",
+      "sha256": "5dfc1d318edf5c0655d3ed0f975ae0174a0a2c4a59d91abe06152f26e6b723c8",
+      "decodedSha256": "2c168ba4dce65004119db901cdbaca1c363ad63e18cf36f37764d32200fac64b",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0412_0.jpg",
+      "file": "73ef44e3866cfabc3339c5df6932ec51282501775174f3ed91e6e377f849360b.jpg",
+      "sha256": "73ef44e3866cfabc3339c5df6932ec51282501775174f3ed91e6e377f849360b",
+      "decodedSha256": "447c38f6ab7512cc021678679cdc863627150d281ef96cf777898f6bb9eadded",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0711_0.jpg",
+      "file": "8e7c863360b604cafa592213a356dcd6c25c0503302e69ab4f125d8cc5dc0c82.jpg",
+      "sha256": "8e7c863360b604cafa592213a356dcd6c25c0503302e69ab4f125d8cc5dc0c82",
+      "decodedSha256": "93c0b144e47aff1cb1107e332ada1e9d7e085b43988e7b1e78c1375ad5a8d9e1",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/ocean_0001_0.jpg",
+      "file": "ab4230536e069049d74cc9855e2751c3d1c31a7514e160bd56c819e0adf840f7.jpg",
+      "sha256": "ab4230536e069049d74cc9855e2751c3d1c31a7514e160bd56c819e0adf840f7",
+      "decodedSha256": "fdd1bf3a93ffd34be830562559b9c24f2fea7fbb82cafade5be9f522c81712c3",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0467_0.jpg",
+      "file": "299c1804f6061d4219c883860f0e830ba1dbfd02d86ef7f1d85baf679c5273df.jpg",
+      "sha256": "299c1804f6061d4219c883860f0e830ba1dbfd02d86ef7f1d85baf679c5273df",
+      "decodedSha256": "a88c563a6c9a725a91cc4e5f27ed895e5f22a7742127533acead9a47911a6070",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0529_0.jpg",
+      "file": "f75cb455bf8dcedb39d317d9e2af26591a1eb0b421a4d9f5a34d8b9453c52f18.jpg",
+      "sha256": "f75cb455bf8dcedb39d317d9e2af26591a1eb0b421a4d9f5a34d8b9453c52f18",
+      "decodedSha256": "3d750141bea5ecc3aeb14eb7df643ee283f1b02318b475a7c1f41f2cea085f1d",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0245_0.jpg",
+      "file": "cf8e270f1148c135d8ba97deb160771bfa0526519fd618bd827c138c4a36b28f.jpg",
+      "sha256": "cf8e270f1148c135d8ba97deb160771bfa0526519fd618bd827c138c4a36b28f",
+      "decodedSha256": "4eeafbbb92e4ed05a5dac2c69c0b26b50992779725e90c59cdc6939d3df89a6d",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0515_0.jpg",
+      "file": "48343ba002511298e9cb67948ae7525fcd159e654264575a92f71fff81ebbb47.jpg",
+      "sha256": "48343ba002511298e9cb67948ae7525fcd159e654264575a92f71fff81ebbb47",
+      "decodedSha256": "feb0b288738a2be3e8df275efcb6e5d71e7512da0caacc6f071de3266ce13f9c",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0526_0.jpg",
+      "file": "03e8aca10369a0402fc6471aecf72d3b62a4b8d3243fac064729ed7196c7a21a.jpg",
+      "sha256": "03e8aca10369a0402fc6471aecf72d3b62a4b8d3243fac064729ed7196c7a21a",
+      "decodedSha256": "0fce858ae10f41257443c2e299ef0520ede6126c29d936a4f13d4914ab81588b",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0517_0.jpg",
+      "file": "f4440049f84d3add5c6882a508c7fd8a9f1c51e246eb5b5c8d75cfdf9fd37a95.jpg",
+      "sha256": "f4440049f84d3add5c6882a508c7fd8a9f1c51e246eb5b5c8d75cfdf9fd37a95",
+      "decodedSha256": "8f08dacd616c5895fa41faa6674399d6f0783673aa5ae825459edd1146bd96ea",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0302_0.jpg",
+      "file": "6d6dca758461468bc3042d6c549a5960e6d41d46dcbe5861f61524b848278b38.jpg",
+      "sha256": "6d6dca758461468bc3042d6c549a5960e6d41d46dcbe5861f61524b848278b38",
+      "decodedSha256": "d0ace6a2ae3bee54e7a8454bfcda457b11d8768f0bb0f23e35ebe74ae959e49a",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0199_0.jpg",
+      "file": "8646d60771a6427dd6f3b4a05ddc0a7d61ed96955e009253bafd4e9d593944e5.jpg",
+      "sha256": "8646d60771a6427dd6f3b4a05ddc0a7d61ed96955e009253bafd4e9d593944e5",
+      "decodedSha256": "2ca91d8872bc458944d02a7a9fd609f0093d44c33a66f7e8141273c2ec08e9b4",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/ocean_0011_0.jpg",
+      "file": "99b39facc1a0f49131044da87ae30bbeaf682c1a25a4c8064898a25831f663d4.jpg",
+      "sha256": "99b39facc1a0f49131044da87ae30bbeaf682c1a25a4c8064898a25831f663d4",
+      "decodedSha256": "d7c8b9ca74e3fdba33cfeaf86a6b683270a85ee0048be8c1ce89ba5972a9b0ba",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0664_0.jpg",
+      "file": "697b5f2cf6754ad9d7587df9df429aa580487d3771214e80dcfe5b52efd7a099.jpg",
+      "sha256": "697b5f2cf6754ad9d7587df9df429aa580487d3771214e80dcfe5b52efd7a099",
+      "decodedSha256": "254709b4a164d945236b298ed6bcf9ab42f724d0cc0b14b190a7ebcab6287a9b",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0346_0.jpg",
+      "file": "9889a682e9586a86b3db42b4d7f3c6448195d325bc22dd316dd6230cecd4d1ca.jpg",
+      "sha256": "9889a682e9586a86b3db42b4d7f3c6448195d325bc22dd316dd6230cecd4d1ca",
+      "decodedSha256": "f35f3d2d1d93ddcb39505c589336d39fdcc93b2fadfa7f29b5c895773f0e3ac0",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0279_0.jpg",
+      "file": "c177bd4cb1ea959ab09ec599f1a7e167faf3f70d06b1ae1de30f81321cee188a.jpg",
+      "sha256": "c177bd4cb1ea959ab09ec599f1a7e167faf3f70d06b1ae1de30f81321cee188a",
+      "decodedSha256": "92dbc9c48e1e3203d1af3faf9dd644c352538b0cda8a53ea6463624bd8d557ad",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0838_0.jpg",
+      "file": "2fed95b443b9b27a906c384369fd2760117d1b7877ae6dc2af2ac5b864905204.jpg",
+      "sha256": "2fed95b443b9b27a906c384369fd2760117d1b7877ae6dc2af2ac5b864905204",
+      "decodedSha256": "1439082541f088ad44ee2aa4ffc681bbeaeb371aad693cae4d9f6bcec5856795",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0263_0.jpg",
+      "file": "a4288b27ecf3a118d7d79f171b010b9af7b51dc976003eff22e3a99eec75294f.jpg",
+      "sha256": "a4288b27ecf3a118d7d79f171b010b9af7b51dc976003eff22e3a99eec75294f",
+      "decodedSha256": "0b92a4eef013f8365ed6836241a5e377624c30f7251005addd08f4baf0a964d4",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0453_0.jpg",
+      "file": "cbbb737cd360d77a8a93b53ae7fa31ec97ee4976a62fa7aff93861de75a174d6.jpg",
+      "sha256": "cbbb737cd360d77a8a93b53ae7fa31ec97ee4976a62fa7aff93861de75a174d6",
+      "decodedSha256": "d53f6206c897737b403d76173474c7ae17d41b52fb2f1a63e887b46e2bedaf80",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0286_0.jpg",
+      "file": "6ae3542fb3d7637e0b68f1f636a444664d2942d40569ad60616a58b78b57b765.jpg",
+      "sha256": "6ae3542fb3d7637e0b68f1f636a444664d2942d40569ad60616a58b78b57b765",
+      "decodedSha256": "c3ec26a7d29f1c73e602aca8aee68a4b6039990bf508ddcefd59a25f9a6a7e2d",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0769_0.jpg",
+      "file": "1ee3b40c31a71ee2a2c5f30501a4dc9ea24a70b48539436eab5ef3bd25f45bf0.jpg",
+      "sha256": "1ee3b40c31a71ee2a2c5f30501a4dc9ea24a70b48539436eab5ef3bd25f45bf0",
+      "decodedSha256": "3504d138568f4f408d56c3cc498278316d2463f30b4d3bad85a5c12c19443b9a",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0705_0.jpg",
+      "file": "b432210bf40220a1994ccfdd7079d777b4fbf1cb13cc0049d4a19b75ff6568f6.jpg",
+      "sha256": "b432210bf40220a1994ccfdd7079d777b4fbf1cb13cc0049d4a19b75ff6568f6",
+      "decodedSha256": "dfeba732801ca41ab41c0ff310bcccbffe5f2c8c9727cd50e86a6034e8eff3f7",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0563_0.jpg",
+      "file": "8581861e18eeddfbd7f47ed1f0d5b6259bbeaca077b2bcc77e8e7bcae3179a08.jpg",
+      "sha256": "8581861e18eeddfbd7f47ed1f0d5b6259bbeaca077b2bcc77e8e7bcae3179a08",
+      "decodedSha256": "7616e929f9fea658a38f2b8ec16ece3b95ef41f0d2f9433964e552cb01a5aea3",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/plain_0032_0.jpg",
+      "file": "1e3508aeaaba10a77c3d1b7402b3804085b0cfea6c1f822f969cf3743fc88f0b.jpg",
+      "sha256": "1e3508aeaaba10a77c3d1b7402b3804085b0cfea6c1f822f969cf3743fc88f0b",
+      "decodedSha256": "da18e353385359f5af6e85c7bcf86a123cdf05c471ccf0f04a9c9a26b2923bd2",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0331_0.jpg",
+      "file": "ee147881091d7ab24010f249284e2528ab89c7616dd74d30530f06ad7b08cf51.jpg",
+      "sha256": "ee147881091d7ab24010f249284e2528ab89c7616dd74d30530f06ad7b08cf51",
+      "decodedSha256": "a816a4c5da1926e11b1c532f49a1bfdd787563f6ba3e0bd01bec48f18f97fb59",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/desert_0036_0.jpg",
+      "file": "ec84558f2f9e54a62d11755eb05270d9b50ccf9eee479d5503edcb373cb44c63.jpg",
+      "sha256": "ec84558f2f9e54a62d11755eb05270d9b50ccf9eee479d5503edcb373cb44c63",
+      "decodedSha256": "15f2bc7d635cc458b943409425028ffdd3fcd21e494c21d24e22e85f78d0ec5e",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0797_0.jpg",
+      "file": "f1fea8669556631779001f7b338cb88968c06a283bf73e5d8a2ce96da0fc56b2.jpg",
+      "sha256": "f1fea8669556631779001f7b338cb88968c06a283bf73e5d8a2ce96da0fc56b2",
+      "decodedSha256": "d7840eb47f9b9299aa89679d3e660d0ef8e42ba4e32465dde5be7b18775e6ec0",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0056_0.jpg",
+      "file": "a1fd5bca62191d2150831db4977ae668e3c2346d47829caa3095e0b7ae63203e.jpg",
+      "sha256": "a1fd5bca62191d2150831db4977ae668e3c2346d47829caa3095e0b7ae63203e",
+      "decodedSha256": "0a21f0980b19cb060a3eea3964e25411ecbd7b8695aa784ce5c71fa439c18ebb",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0566_0.jpg",
+      "file": "9e6727b6e75d606d0688c5600ccebea11f446e8af2e3a862d47ab23528dcfb0b.jpg",
+      "sha256": "9e6727b6e75d606d0688c5600ccebea11f446e8af2e3a862d47ab23528dcfb0b",
+      "decodedSha256": "9364cde53e3c7d965eb5c964961e9ab514de7089e7b80b98ffb33ff516f9a45e",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/city_0041_0.jpg",
+      "file": "9997fc6aa6a269a218cbc35c99149b591e2afff820d7b29b4baed9c15a19aa2d.jpg",
+      "sha256": "9997fc6aa6a269a218cbc35c99149b591e2afff820d7b29b4baed9c15a19aa2d",
+      "decodedSha256": "c05168bb7e42addac95f4b9e982c19dcf5fdabe66365d93db770ed9a31108399",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0730_0.jpg",
+      "file": "bb2af11c065e9d464718b22bbd40f2e19e43d37d74bd86b3d14490de430f554c.jpg",
+      "sha256": "bb2af11c065e9d464718b22bbd40f2e19e43d37d74bd86b3d14490de430f554c",
+      "decodedSha256": "b71b5b2c99ef33c2369ed1f48e7c4fd714a5fae6cb338626aafff5565d10a0c2",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/city_0047_0.jpg",
+      "file": "d7c6ec928fe5af042aa8638ded33fcf3bb1921da549b66fefb43d6d58b95a474.jpg",
+      "sha256": "d7c6ec928fe5af042aa8638ded33fcf3bb1921da549b66fefb43d6d58b95a474",
+      "decodedSha256": "7f7f27c9cf4a7de036b964d98ad43828d38f60415e0352492262e4bd08f7397b",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0799_0.jpg",
+      "file": "f37c946e1a843254be1702ebcde909264fa8fd58a994230c11cef7db4fa162f0.jpg",
+      "sha256": "f37c946e1a843254be1702ebcde909264fa8fd58a994230c11cef7db4fa162f0",
+      "decodedSha256": "5854755b032700c994a95eddf0b8efe4071f5f097a0239f1da4b8e2b37194819",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/desert_0026_0.jpg",
+      "file": "611c377906f0a72e13f68d876d6ec458f77c605c6cab8834fcfdc573936a4f91.jpg",
+      "sha256": "611c377906f0a72e13f68d876d6ec458f77c605c6cab8834fcfdc573936a4f91",
+      "decodedSha256": "151de35d253a0fc92c2abb138da25f68d97d3ca6e6556d196aa690005e0140a3",
+      "split": "test_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1373_1.jpg",
+      "file": "854ff2fc3630c75780bc5e74380e8024a85627c01258f5fb906b17685ccd5093.jpg",
+      "sha256": "854ff2fc3630c75780bc5e74380e8024a85627c01258f5fb906b17685ccd5093",
+      "decodedSha256": "fd6dedef3ed37502a5921b10a5f01f94d0c0e0a733619cd3ea79a89dc0448ea0",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1312_1.jpg",
+      "file": "1af0fb3afea00fb0ccc66169c97be1a81f7b82146798cbcfe7b596bd2be5969a.jpg",
+      "sha256": "1af0fb3afea00fb0ccc66169c97be1a81f7b82146798cbcfe7b596bd2be5969a",
+      "decodedSha256": "4726573e6c3c6d19369c92dac1167b9741f60a0cb07580bcf52ab814215c082f",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1291_1.jpg",
+      "file": "739832da95e628bb8070da0d2ae1f11de055823a8b9c5f24ad261021912e2ff1.jpg",
+      "sha256": "739832da95e628bb8070da0d2ae1f11de055823a8b9c5f24ad261021912e2ff1",
+      "decodedSha256": "2bf558aa7be69dd30ba02c8e92790b4b2c5d077918a1abc7bc40da9d648389f8",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1037_1.jpg",
+      "file": "347b1372827d6c85973ad8bff2474f23b468e4e76edb1c2787cd3ad4de2042b8.jpg",
+      "sha256": "347b1372827d6c85973ad8bff2474f23b468e4e76edb1c2787cd3ad4de2042b8",
+      "decodedSha256": "74b91ac7e00f83d3db72bd1aa82d9da5a7c946b64f24d69e2811e8c78143f882",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1185_1.jpg",
+      "file": "918c463c6125544516cd3367f7796cbb85f1d7de65297744431c627644a62d29.jpg",
+      "sha256": "918c463c6125544516cd3367f7796cbb85f1d7de65297744431c627644a62d29",
+      "decodedSha256": "5f73431dd25a607b15e174712ca39d1ec619ad9c9f6347f8b0034109ee343798",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1008_1.jpg",
+      "file": "c93e35ee7525784b1b3e1e988deb84a61a20e7c740cc0f86f64c389fbf1c61d8.jpg",
+      "sha256": "c93e35ee7525784b1b3e1e988deb84a61a20e7c740cc0f86f64c389fbf1c61d8",
+      "decodedSha256": "ac446b639d792e0f0f02499feaa5079052a403466eeba5897f069fd2e22786f3",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1214_1.jpg",
+      "file": "741e5ded1884c7d3f12676d49c29a40022632a4655280f3338d53d000da3cdb3.jpg",
+      "sha256": "741e5ded1884c7d3f12676d49c29a40022632a4655280f3338d53d000da3cdb3",
+      "decodedSha256": "977d09fc48493df3412da4b10f3ac086df53be07c9f05b2279197ce57af43699",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0115_1.jpg",
+      "file": "51eff2dc3c9d0dc85ab5af163ece52bddaee6f2de1e2a088a9e43cf2b88df46d.jpg",
+      "sha256": "51eff2dc3c9d0dc85ab5af163ece52bddaee6f2de1e2a088a9e43cf2b88df46d",
+      "decodedSha256": "cf08926d8e6e9e05353a24e83aed19916926f543e2594a3091c7d882203b4106",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1125_1.jpg",
+      "file": "fc325be490c4321e6f48bb8775e36ab741bd051ee180b1cfcd92f1824f9b684c.jpg",
+      "sha256": "fc325be490c4321e6f48bb8775e36ab741bd051ee180b1cfcd92f1824f9b684c",
+      "decodedSha256": "fb2f16e3590610eda4da7a826a6625f17270cba497b0a3dd0eedd6399beecc6f",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0107_1.jpg",
+      "file": "2c1cb47920bf2c487ee3d54b985580c28c03ced7e0d0414444fc6528bda43f29.jpg",
+      "sha256": "2c1cb47920bf2c487ee3d54b985580c28c03ced7e0d0414444fc6528bda43f29",
+      "decodedSha256": "92255e9d2c559a0ecfe6f51755bc97687acd33365804cb8574de18e7ebd92a8e",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1103_1.jpg",
+      "file": "b5eb35ae97cb9e392ac5b62316484a714012f90cc2ed089fc23ba1d8ee5440a4.jpg",
+      "sha256": "b5eb35ae97cb9e392ac5b62316484a714012f90cc2ed089fc23ba1d8ee5440a4",
+      "decodedSha256": "394296835916fbbf070d9352629bf989990e0cb0cef2a765adce98b91f22fd7b",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1162_1.jpg",
+      "file": "c3780f52e0f61bd2d822a725c68777222ed775e0d7e84d58852281aca3ed6d5b.jpg",
+      "sha256": "c3780f52e0f61bd2d822a725c68777222ed775e0d7e84d58852281aca3ed6d5b",
+      "decodedSha256": "3a0c02278fde7146e864e7309c4216f10c4527fadc61441964c3b3a1d10ea345",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1159_1.jpg",
+      "file": "7bfcd13359ad084f2510e4bb4c07eeae5788bb53955d793584f800b346f8ec87.jpg",
+      "sha256": "7bfcd13359ad084f2510e4bb4c07eeae5788bb53955d793584f800b346f8ec87",
+      "decodedSha256": "ea8b7f18d2e65ebd6479672f81971ae8d70fab45ba3823f93ccc972ef43ccf9a",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1427_1.jpg",
+      "file": "a2b794417f21384868088ddd41f3495d57a0f235bdab6f998a6ea2d5710dfb28.jpg",
+      "sha256": "a2b794417f21384868088ddd41f3495d57a0f235bdab6f998a6ea2d5710dfb28",
+      "decodedSha256": "05ec695fd0a1970f5b75004f28929f3b49b09458931071c11eb64e77ea907a2d",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1472_1.jpg",
+      "file": "eb5bd41516ecec3095098838ec4064f31402853261e6da1658bcfc1b7761f92c.jpg",
+      "sha256": "eb5bd41516ecec3095098838ec4064f31402853261e6da1658bcfc1b7761f92c",
+      "decodedSha256": "4bd2a621f98b285486cc7b41e59916a18dc1950f230864298e4c0bd836a85344",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0958_1.jpg",
+      "file": "0d4c59b3ff57254a11b2441ccc228a0087c58cf63e94812571a39b474f103f3f.jpg",
+      "sha256": "0d4c59b3ff57254a11b2441ccc228a0087c58cf63e94812571a39b474f103f3f",
+      "decodedSha256": "726b035652bbb8554db078afc537a928e475ec0b2696c4ee8f3391beeed6aa1c",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1035_1.jpg",
+      "file": "18b0318a018f5b058fd0e129e5ebc8b3073db707ae8743b404a28ae93fb02ce6.jpg",
+      "sha256": "18b0318a018f5b058fd0e129e5ebc8b3073db707ae8743b404a28ae93fb02ce6",
+      "decodedSha256": "bba947168968d7188684585a0ea8b2ed32adda5e4d212c336e8e3ddae2ca16bf",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1208_1.jpg",
+      "file": "185709c3364bca3a95e5b7e0d9c1b5875e9499e6653265387577b3b71f2f49f1.jpg",
+      "sha256": "185709c3364bca3a95e5b7e0d9c1b5875e9499e6653265387577b3b71f2f49f1",
+      "decodedSha256": "3442c67cb4bf319039bb70696b4c823876c393055cf462b85ff65eb86c51265d",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1204_1.jpg",
+      "file": "57304e5d23ee804c26b44cf9ce8948735b275cf44aa960d2a3d24104d3fc7eab.jpg",
+      "sha256": "57304e5d23ee804c26b44cf9ce8948735b275cf44aa960d2a3d24104d3fc7eab",
+      "decodedSha256": "ee250807559f5070d008b7ff36ed4fca02c50e193ce54eb30564d0b3d639dff0",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0093_1.jpg",
+      "file": "afaa77c57ecb00ac42f7f6bc2c7436607dc9a87a5fe9ffaa52c6a1380c9a35f1.jpg",
+      "sha256": "afaa77c57ecb00ac42f7f6bc2c7436607dc9a87a5fe9ffaa52c6a1380c9a35f1",
+      "decodedSha256": "e5bd841bf580640a6b9a4d463bf3e6d6b5c6accdcd63850dfee9386aadfcf888",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/desert_0033_1.jpg",
+      "file": "7e246e67df728af6f6935b5f736804e3d941df40a8ddd047da8ba48a83ceff0c.jpg",
+      "sha256": "7e246e67df728af6f6935b5f736804e3d941df40a8ddd047da8ba48a83ceff0c",
+      "decodedSha256": "0664ab38e598152fe4925946c1847a3d79dcfb761cc7d08e7455f56871a30865",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0078_1.jpg",
+      "file": "a791e83210d1ee71234be777bc9159870531920406852ee6bdbcf0eb92503e15.jpg",
+      "sha256": "a791e83210d1ee71234be777bc9159870531920406852ee6bdbcf0eb92503e15",
+      "decodedSha256": "f0e8d25af2e03c6e3eff5f4bebc6d6f74d3c5c6ef6bb9c3d1072b512720c44d3",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1143_1.jpg",
+      "file": "6d1f93e71dd32a1ef04d0a2121a4e54dff9496d0a03b9dcc95470fcb8a9ce485.jpg",
+      "sha256": "6d1f93e71dd32a1ef04d0a2121a4e54dff9496d0a03b9dcc95470fcb8a9ce485",
+      "decodedSha256": "e0d4b4850830ec97b136dede796029654aa6b5d5008212724cbb352934381a34",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1364_1.jpg",
+      "file": "6c161803b795b289e174636f82143ec4b8f6408e21b33eab76dbf7160bbb7acc.jpg",
+      "sha256": "6c161803b795b289e174636f82143ec4b8f6408e21b33eab76dbf7160bbb7acc",
+      "decodedSha256": "e51dc690593b52bd359eeb4b7d4768e153c87d48ef0593f682a7f69d3f1857ab",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1382_1.jpg",
+      "file": "56ca5d4883a20c18b97f4d2ef90b6a1d7ecf703a66319e746f418c8d158de49b.jpg",
+      "sha256": "56ca5d4883a20c18b97f4d2ef90b6a1d7ecf703a66319e746f418c8d158de49b",
+      "decodedSha256": "c2b5bb4ad343bb6ea2d5ec89b78dfa0a1979ecf2f3d5a03650d1b884391bdfda",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0131_1.jpg",
+      "file": "f41220e1e9a1d4d2ca152eea68c2f306510bdc405cd3fc16b1df0aac670a35a0.jpg",
+      "sha256": "f41220e1e9a1d4d2ca152eea68c2f306510bdc405cd3fc16b1df0aac670a35a0",
+      "decodedSha256": "5ebe038dd3120df7f3181fc6a530998f9287f4d07238401ba7266003cefa3348",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0108_1.jpg",
+      "file": "7e8f7c2b859132a9ba08114b3d3068ed2ab4106e7e8f0d2d446c3d4e70b145e9.jpg",
+      "sha256": "7e8f7c2b859132a9ba08114b3d3068ed2ab4106e7e8f0d2d446c3d4e70b145e9",
+      "decodedSha256": "806731cee09138507dcc75af62037a8f0b134c8d1440ca76190ac7b896d381f2",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1212_1.jpg",
+      "file": "c7c6d37d3f955d9500b23268ea8f3bd79aa619c88ca6bf12585a8eddbbcf074d.jpg",
+      "sha256": "c7c6d37d3f955d9500b23268ea8f3bd79aa619c88ca6bf12585a8eddbbcf074d",
+      "decodedSha256": "b3800c9ec6a113637dc7e91171bfa41265051f631fa36f3e0067bf654bcc652c",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1336_1.jpg",
+      "file": "b55ae1436e6aa04a65ba751b86b99bc00aaab291ab4a2032771ec84d788a13a9.jpg",
+      "sha256": "b55ae1436e6aa04a65ba751b86b99bc00aaab291ab4a2032771ec84d788a13a9",
+      "decodedSha256": "7dfe33256875308210f54e78edc749249509c200ec4f92660b48053e5f46ab25",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0955_1.jpg",
+      "file": "00c72dd7b8fc48f8e9e84024c25f12752c5f8573e77e407e4c513d2065e2e533.jpg",
+      "sha256": "00c72dd7b8fc48f8e9e84024c25f12752c5f8573e77e407e4c513d2065e2e533",
+      "decodedSha256": "2c88a25748afb11ff0c68559c593045aec77a5c4895c440d9174056356fb39c4",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1215_1.jpg",
+      "file": "18070470e04841bdfe1483cc84d29a6c716b6d1754dcb2a1d34eeda6e6f3bd67.jpg",
+      "sha256": "18070470e04841bdfe1483cc84d29a6c716b6d1754dcb2a1d34eeda6e6f3bd67",
+      "decodedSha256": "bd8a89e901c6d201aa0e67252b59120597fbdc3d1875601db1960bc214823a9b",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1040_1.jpg",
+      "file": "a90f968d8702cd76469a0fcda52882cf04630e826136deffc8349667c0d63ce8.jpg",
+      "sha256": "a90f968d8702cd76469a0fcda52882cf04630e826136deffc8349667c0d63ce8",
+      "decodedSha256": "61a0f4d90cfb20d92a8aa9fe74c48e38cfccea5ce2d45da9211de230e4fb4332",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1221_1.jpg",
+      "file": "cc872fef519c70495ccae2b4dd4f9d18c4bb13776d47d9a25c973a7f5080140e.jpg",
+      "sha256": "cc872fef519c70495ccae2b4dd4f9d18c4bb13776d47d9a25c973a7f5080140e",
+      "decodedSha256": "54838543fc956b4ffdcfa1e20b2e389c037dea441a08bdbc2aa71fd5bf017f18",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1276_1.jpg",
+      "file": "c2c6872191f00cab776fea15f1cd875d71cf8f2beb9d8b28d06a4b42bdd2c4f3.jpg",
+      "sha256": "c2c6872191f00cab776fea15f1cd875d71cf8f2beb9d8b28d06a4b42bdd2c4f3",
+      "decodedSha256": "1ed133a173a16e010891f5837baf13685512b14ae60894d98ada1609a4679ae1",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0977_1.jpg",
+      "file": "3ab3ad84448ada8e1cf1c8eee4a430a8f0b28f1163e95d92965f61120943f620.jpg",
+      "sha256": "3ab3ad84448ada8e1cf1c8eee4a430a8f0b28f1163e95d92965f61120943f620",
+      "decodedSha256": "3fe1fe73b37db4049331c9c62a4d30f04859bf11555c618c56fa8f9796fb3a29",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1148_1.jpg",
+      "file": "030eed33d6df4abe8a953992d72e940ef97d3b38d455afa4c9c67342225ba08e.jpg",
+      "sha256": "030eed33d6df4abe8a953992d72e940ef97d3b38d455afa4c9c67342225ba08e",
+      "decodedSha256": "e2f969a9cac8f16fcb594f4ee8c300f730ede2ee651f635e07e2d77ec9b7b8c8",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0925_1.jpg",
+      "file": "758cb9893e4a462b912e851d2d71b302a6fe24759537767b099f5df737ce3203.jpg",
+      "sha256": "758cb9893e4a462b912e851d2d71b302a6fe24759537767b099f5df737ce3203",
+      "decodedSha256": "1310078565912039b317abfa5fae6633e3eb79aebc82e5220b4b945e8c1cfe76",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0149_1.jpg",
+      "file": "bd25db29ae901aace871e8a7ecfd8df92185d273adefce2be11df6597e5e432a.jpg",
+      "sha256": "bd25db29ae901aace871e8a7ecfd8df92185d273adefce2be11df6597e5e432a",
+      "decodedSha256": "f4a8c201ec0f74cf78c989faf8c3f073afe30d14d0d8ee35636188d9aa791cce",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1197_1.jpg",
+      "file": "02acd10510d8ff115814de27b5da1faf66847ad153ab4dfef6caf21cde9466dc.jpg",
+      "sha256": "02acd10510d8ff115814de27b5da1faf66847ad153ab4dfef6caf21cde9466dc",
+      "decodedSha256": "d88a2b1d8b76052720bbe9b73d62008e1f66d11801ac973d39af587841d93a3d",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0968_1.jpg",
+      "file": "237af77ef03ffb12f0f3cfc0d8c48d20ed8a6b4d7f9ac302cbf5b84f19721f2d.jpg",
+      "sha256": "237af77ef03ffb12f0f3cfc0d8c48d20ed8a6b4d7f9ac302cbf5b84f19721f2d",
+      "decodedSha256": "05b441cd2531ac64eb14ecb5be1322a8beb036c56bdc89365196ac9176648a71",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1191_1.jpg",
+      "file": "8b98a870822754a898e0d31e8e70d01c0ee6beecac656c3c975e8a97ad241fd8.jpg",
+      "sha256": "8b98a870822754a898e0d31e8e70d01c0ee6beecac656c3c975e8a97ad241fd8",
+      "decodedSha256": "3fa0e67de0059123ec3082b2eb6bc9c02d5bff690884a617fa71fe6100ae787a",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1386_1.jpg",
+      "file": "1629d1ad5a8c6749ecc7fa063aa60543a1249d6aa631f595d67ef8d0a029c2e0.jpg",
+      "sha256": "1629d1ad5a8c6749ecc7fa063aa60543a1249d6aa631f595d67ef8d0a029c2e0",
+      "decodedSha256": "4ba6dd51bdc473b753e174880ea1fbe0687235d75643247d0b3320e08bd3377c",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0118_1.jpg",
+      "file": "11cb146441f5ad512b7883ad6584114cbbf537e8fc9b29f6e41827c2cf289692.jpg",
+      "sha256": "11cb146441f5ad512b7883ad6584114cbbf537e8fc9b29f6e41827c2cf289692",
+      "decodedSha256": "86d79c8e4d176b6b82adb098493b14a011a7a735dfed0502a2fb1f450f613aab",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0119_1.jpg",
+      "file": "df2c060ba7d13aaa7edd023490208499ee2b3999c5c11da19217f9911fb88fcb.jpg",
+      "sha256": "df2c060ba7d13aaa7edd023490208499ee2b3999c5c11da19217f9911fb88fcb",
+      "decodedSha256": "a80b262cd58f75230c055c8b44cf607a7eda5cc86071ef85bc17ce6828adf2d6",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_0101_1.jpg",
+      "file": "1e1bb1651b63d05f2d5cb3f50509de7d91e9a164bca51da2f5aa04c48be069a7.jpg",
+      "sha256": "1e1bb1651b63d05f2d5cb3f50509de7d91e9a164bca51da2f5aa04c48be069a7",
+      "decodedSha256": "2f2c5c533f3cba239f66e6180179ff0ce932f67789b9c1a1452e0dcc457d6b48",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1147_1.jpg",
+      "file": "ea921e6c33a7f21bb05a41cb7bdab773f55707793e15138b5280b8745ef5cdc3.jpg",
+      "sha256": "ea921e6c33a7f21bb05a41cb7bdab773f55707793e15138b5280b8745ef5cdc3",
+      "decodedSha256": "b41413618fe54c8a5433cee3096bbf752770c1501c2a022c8383ed58d0cb3552",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1351_1.jpg",
+      "file": "79b3b3f7a65c3fe6b273c1b66da23c3ea00760b3e03d8209ad5aeec7b02daf33.jpg",
+      "sha256": "79b3b3f7a65c3fe6b273c1b66da23c3ea00760b3e03d8209ad5aeec7b02daf33",
+      "decodedSha256": "121fcf8b47bda4d57c58dd56b10ce047725e8d1607cd0099fdcee113846c7945",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1329_1.jpg",
+      "file": "b7d5f93bc00440fd08b30827803f051b7207fc9ddb47d001b249a66401b6e035.jpg",
+      "sha256": "b7d5f93bc00440fd08b30827803f051b7207fc9ddb47d001b249a66401b6e035",
+      "decodedSha256": "aff0b855e67a047016107cc572b99ccb37ff3a289293d526bc7c1abde7e86dcc",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1001_1.jpg",
+      "file": "540dbe53cdf1ce235132c7a05e999de19f74c4c83e5918393b110c1d9bf5f4f9.jpg",
+      "sha256": "540dbe53cdf1ce235132c7a05e999de19f74c4c83e5918393b110c1d9bf5f4f9",
+      "decodedSha256": "56498275f60e76a3ba2f098bdfb65edf8da6675ba53552fbb7e0ca95e3e5adb9",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "test/general_1203_1.jpg",
+      "file": "6dd8592831973258b3de30508bb04e3525d75a34208f8452c1ca0d6decba2860.jpg",
+      "sha256": "6dd8592831973258b3de30508bb04e3525d75a34208f8452c1ca0d6decba2860",
+      "decodedSha256": "29204b95099c618c620e26d405c3f6613870fb0b76fbda6e4a8f6f136aebbc19",
+      "split": "test_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0527_0.jpg",
+      "file": "8d010432a7df1dbdb7e40390ee9e02ed89ac4c978740560ea847c5c19f9cd3c6.jpg",
+      "sha256": "8d010432a7df1dbdb7e40390ee9e02ed89ac4c978740560ea847c5c19f9cd3c6",
+      "decodedSha256": "47216315ebf72d5ea5e6925b711fc93ca5a751f01e849884de8de2e9f327b5ca",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0748_0.jpg",
+      "file": "f9569e8436436bda2e0b1a2f2fd29332eac79ff7a898bb5b42efedd7c4bde792.jpg",
+      "sha256": "f9569e8436436bda2e0b1a2f2fd29332eac79ff7a898bb5b42efedd7c4bde792",
+      "decodedSha256": "eed7aba488416909ab6698108b65b81d965961aed7ec5acafe37b561569a3653",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0382_0.jpg",
+      "file": "6e7bca61cffcde6fbec6b74e651b1702cb3485d0b14befb81119692fdfa30410.jpg",
+      "sha256": "6e7bca61cffcde6fbec6b74e651b1702cb3485d0b14befb81119692fdfa30410",
+      "decodedSha256": "6d480a652e3e64df67675c879a9c89ee8e917eafbed2ff282b97c26cae312939",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0767_0.jpg",
+      "file": "df30d0135624fbd1622b85776e43087afc66baa62d612dabcaa0cecfa007d954.jpg",
+      "sha256": "df30d0135624fbd1622b85776e43087afc66baa62d612dabcaa0cecfa007d954",
+      "decodedSha256": "c22b6050548a372c3db7e561d3fb23eeeb02a10a2cf12ded2f616bd5e7bcf9b9",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0605_0.jpg",
+      "file": "7942068d91a74f4c8f657d52d6cdcfb6a5ee473094a193ff0e5d3e26c327388f.jpg",
+      "sha256": "7942068d91a74f4c8f657d52d6cdcfb6a5ee473094a193ff0e5d3e26c327388f",
+      "decodedSha256": "7e3f90bce7ad6bbe7ef5badb531f5cfb42dfad70359be102bcc63a7a82017ac7",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0817_0.jpg",
+      "file": "7eccb0d5d6e626e207acbfae9e4d513638a00afb7ad6ef2329edfd7a3422f72c.jpg",
+      "sha256": "7eccb0d5d6e626e207acbfae9e4d513638a00afb7ad6ef2329edfd7a3422f72c",
+      "decodedSha256": "bcd309f72cd1c537ce3164555e47c0f219b4cd916f4536194c03009003882779",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0845_0.jpg",
+      "file": "83b780a3d54510e8d2a5f7b06c9e46bc7023fb49f57eb86a61cbf1fcc28e91dd.jpg",
+      "sha256": "83b780a3d54510e8d2a5f7b06c9e46bc7023fb49f57eb86a61cbf1fcc28e91dd",
+      "decodedSha256": "ec6046daaa4b77cd628e57a53e74d878553226a343d9a579bfbc128da7503ed4",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0309_0.jpg",
+      "file": "754445cf775b27fcd6c6ce4a6d2c6e57806c9a12fb640a1a517f4b39947d6752.jpg",
+      "sha256": "754445cf775b27fcd6c6ce4a6d2c6e57806c9a12fb640a1a517f4b39947d6752",
+      "decodedSha256": "b69fa6423d5916320be67597e2bdd21586371537dc4e736249e32a6d249374b5",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0651_0.jpg",
+      "file": "07d162e93efe5ada2bc25704022e41c1fccf195e32d61dc1e198b63e7eeadec7.jpg",
+      "sha256": "07d162e93efe5ada2bc25704022e41c1fccf195e32d61dc1e198b63e7eeadec7",
+      "decodedSha256": "880ce138efc20819836789daafc66fbd4ad3a834ef5315d76a8986c9c5150132",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0347_0.jpg",
+      "file": "dc91ec83a99ebac7a9a6566c94e7f6f80e767330b7635913680ec080657c34d9.jpg",
+      "sha256": "dc91ec83a99ebac7a9a6566c94e7f6f80e767330b7635913680ec080657c34d9",
+      "decodedSha256": "d301c3a1dc6b69e2241f7cbc4e10955f6ad08edf49e2f71c4706d122a3a26d79",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0568_0.jpg",
+      "file": "6cd7740dd4848056287bbf6325f033c6df288d5f98bb2342f660fc0aeb273558.jpg",
+      "sha256": "6cd7740dd4848056287bbf6325f033c6df288d5f98bb2342f660fc0aeb273558",
+      "decodedSha256": "c896f7181a64b4f35430a3b9b70920006968c58ffd5baf54cc575ee7e0c1a7a4",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0022_0.jpg",
+      "file": "09f64eac70a1203b11b2bce0c8b8ba3f5513a19731c5fcee06ae095d7deb1a3d.jpg",
+      "sha256": "09f64eac70a1203b11b2bce0c8b8ba3f5513a19731c5fcee06ae095d7deb1a3d",
+      "decodedSha256": "1ac4c937bc1bd4077e87036872c3cd49d3f3ee161cb69b6e5532dda74b398af7",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0016_0.jpg",
+      "file": "9e2a8fd6cd77f182307ae765144978bbe7b002842e3322b5b13b78ae0cd9b537.jpg",
+      "sha256": "9e2a8fd6cd77f182307ae765144978bbe7b002842e3322b5b13b78ae0cd9b537",
+      "decodedSha256": "dcfee471cbf8c1648d05eb1b012ac23014f268008d54a450c5545dd56c6d69f3",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0483_0.jpg",
+      "file": "8072b8dd2a09b3e6d190561f1ecf967420bcb5030051f7d9bb5cecfdbda4a6f0.jpg",
+      "sha256": "8072b8dd2a09b3e6d190561f1ecf967420bcb5030051f7d9bb5cecfdbda4a6f0",
+      "decodedSha256": "03dad4801796969ae2ea3132e3d14e3797d6e5ff7667d9a32f1b22339b6c1835",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1482_0.jpg",
+      "file": "377cb5a9d7db9050275164acc07285842bc92c5d84b571ba8121bf9cbcd58b2f.jpg",
+      "sha256": "377cb5a9d7db9050275164acc07285842bc92c5d84b571ba8121bf9cbcd58b2f",
+      "decodedSha256": "332fa236d164fd45132e374bb21ecd944f00471e59017666e4083a826f701f2f",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0512_0.jpg",
+      "file": "cd7f3d9a2fa288003dd15cbede0640c549df54d0bba63391595e6a892ee0502e.jpg",
+      "sha256": "cd7f3d9a2fa288003dd15cbede0640c549df54d0bba63391595e6a892ee0502e",
+      "decodedSha256": "7c247e9ed6563beb4fa3647c8dc1737026201b7661f1ff2318096fdac57790f8",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/ocean_0049_0.jpg",
+      "file": "b9e117b05e73878b6b43e19634e5752299cd9cdb164e32d0336def0bbb1b6101.jpg",
+      "sha256": "b9e117b05e73878b6b43e19634e5752299cd9cdb164e32d0336def0bbb1b6101",
+      "decodedSha256": "dee192d0fb054ff79fb987bc0068d275a014398c7ef1f85e682ceaad1a73e2e3",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0447_0.jpg",
+      "file": "1d7569865964800b3d179b63a9b4f38ff4072f21600f8b9afadee00530ffebaf.jpg",
+      "sha256": "1d7569865964800b3d179b63a9b4f38ff4072f21600f8b9afadee00530ffebaf",
+      "decodedSha256": "b526ce07b2b949e80439c5863de4741a7afcefa751ce35963e39fbc687c9b152",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0161_0.jpg",
+      "file": "464d79cec5f84de16ee969659db97d76cc747f9e9230294f2716722c90cfe29c.jpg",
+      "sha256": "464d79cec5f84de16ee969659db97d76cc747f9e9230294f2716722c90cfe29c",
+      "decodedSha256": "7f53070586a4582304a3333795f2cfb7503218d0ea467aa000a3b18818e80956",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/plain_0021_0.jpg",
+      "file": "287621ff059c9a438e4ea4bcce15b2492f0f6cb14051f510c234f4adecb37f03.jpg",
+      "sha256": "287621ff059c9a438e4ea4bcce15b2492f0f6cb14051f510c234f4adecb37f03",
+      "decodedSha256": "368e39f9677a73b0c31718d59528f6ad748503e483579aa438a3ed7177ecf23c",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0655_0.jpg",
+      "file": "440befc0bc6793cad40ae14a5616aa24356d3c86ae57a6a504595ff0fab89163.jpg",
+      "sha256": "440befc0bc6793cad40ae14a5616aa24356d3c86ae57a6a504595ff0fab89163",
+      "decodedSha256": "c7107277006b96e65bbbc5d637560e036d3d5e728a818e0154b62e61de2c1ade",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/ocean_0014_0.jpg",
+      "file": "4b90ddb68a1c12867a113722892c0f75fb7812bb552a770db069852715973d71.jpg",
+      "sha256": "4b90ddb68a1c12867a113722892c0f75fb7812bb552a770db069852715973d71",
+      "decodedSha256": "ae90d41672c7fc65279ad2325c3d1147b79d8c660a4f606b96c6dddf629a39bf",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/plain_0036_0.jpg",
+      "file": "e3b60d965ef349041c9edcc3ea172259f2bac5ee7cee70ff33ceac5c6ec815c2.jpg",
+      "sha256": "e3b60d965ef349041c9edcc3ea172259f2bac5ee7cee70ff33ceac5c6ec815c2",
+      "decodedSha256": "d00e065cab9d449c52f71c4ceeb899daccefee5b6837f32ac2790d6a991ccd4b",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0807_0.jpg",
+      "file": "96779e8b202224137ec28321a4788850db5ea74a422a4e9041ca89501f3726d3.jpg",
+      "sha256": "96779e8b202224137ec28321a4788850db5ea74a422a4e9041ca89501f3726d3",
+      "decodedSha256": "e4bcd06aa110994939cbe4a8eb70aa25b51f7d725b791b559d49bd1cad31cbd1",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0023_0.jpg",
+      "file": "db21611b46f5f1e3d30306b91a66639b8ea58e70692208e70a65840f7552c2b7.jpg",
+      "sha256": "db21611b46f5f1e3d30306b91a66639b8ea58e70692208e70a65840f7552c2b7",
+      "decodedSha256": "01ebf0a0ea8a5b3ea10919d0fcd7a5450ad53b2e1094b41ee8c325b114ecd895",
+      "split": "val_classification",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1428_1.jpg",
+      "file": "30054fa3c61609f7efb84497ab0f4e5710b9ac856c2cd3fcf72e3820196c255f.jpg",
+      "sha256": "30054fa3c61609f7efb84497ab0f4e5710b9ac856c2cd3fcf72e3820196c255f",
+      "decodedSha256": "ff5f2247352d0fcb44a0fc3ef44920c58e9828c92deabddb96c10caf761cc83d",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1076_1.jpg",
+      "file": "4d72caf85d3a2ed8ba5fb605749907bdcd9070dfb1d7ad269e266dc4d19f740c.jpg",
+      "sha256": "4d72caf85d3a2ed8ba5fb605749907bdcd9070dfb1d7ad269e266dc4d19f740c",
+      "decodedSha256": "ef8e7c04dc2b4252b44b4029f3900848f9735d43a66a57b036a252a1fc660094",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1389_1.jpg",
+      "file": "148d430a014650ad4046f01830870278cefa5e30c508996e78cb81d2220b1c6a.jpg",
+      "sha256": "148d430a014650ad4046f01830870278cefa5e30c508996e78cb81d2220b1c6a",
+      "decodedSha256": "eed67822083a97d3e02bb0eb3f51c83fcd8ecdf68b145b56d85cfed469fac65a",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1100_1.jpg",
+      "file": "f863b2c54cc9e7920ccbaa3ea1eba4ded59644a23fc4307e354a721598c9139c.jpg",
+      "sha256": "f863b2c54cc9e7920ccbaa3ea1eba4ded59644a23fc4307e354a721598c9139c",
+      "decodedSha256": "e56fdd78c489335fcbebf7f96e0fb42d44e64a68658a7e83e2210313b28ad8ab",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1366_1.jpg",
+      "file": "86ee68fbec4d9b6c91e3a659a125b02b208b553361eed79533638af3e5c1f187.jpg",
+      "sha256": "86ee68fbec4d9b6c91e3a659a125b02b208b553361eed79533638af3e5c1f187",
+      "decodedSha256": "3a971603a4f90f5e15decfa8d9a175eab503601f4d327ccba7cf67ec4993ec3a",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1402_1.jpg",
+      "file": "01e50918687213e586612a5e69250dc370ddad43f19118e69fc67bfd7beef994.jpg",
+      "sha256": "01e50918687213e586612a5e69250dc370ddad43f19118e69fc67bfd7beef994",
+      "decodedSha256": "722220f831d33a1f3404ad72669aaff46982e78cfbbe08f4b5bcec84304512f6",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1121_1.jpg",
+      "file": "4a37ecde026dea648dce4a26249f55af2eef12f2b2060b5a5fae1624ea438d92.jpg",
+      "sha256": "4a37ecde026dea648dce4a26249f55af2eef12f2b2060b5a5fae1624ea438d92",
+      "decodedSha256": "6329fcec1a449f04db79c2bb9096ef73838270ca29daff520b55fa8247f3b86b",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1021_1.jpg",
+      "file": "d5ff5158be68c03942d9e868855d824082fb03461f60d74076f61dbbcf57a465.jpg",
+      "sha256": "d5ff5158be68c03942d9e868855d824082fb03461f60d74076f61dbbcf57a465",
+      "decodedSha256": "f5304be4f1c9ec4714c1ed3dabb6266b99b7fd38b89c4c1ba02d4534e4c8f87c",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0918_1.jpg",
+      "file": "15c3cba23c752c196df496e1894dd7e3edcaaa0f8e2c6af6b790f4052f24757c.jpg",
+      "sha256": "15c3cba23c752c196df496e1894dd7e3edcaaa0f8e2c6af6b790f4052f24757c",
+      "decodedSha256": "0ebd09332a2be5ea9a64a98f03b0598e4cfc0de45fe874f3ff07c0b4bbbc7064",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/desert_0014_1.jpg",
+      "file": "780c4a81a98a0973b34356612c1d285b199925a24868270cda3b5f8bd5f33fdd.jpg",
+      "sha256": "780c4a81a98a0973b34356612c1d285b199925a24868270cda3b5f8bd5f33fdd",
+      "decodedSha256": "d37bc19002b0bd747bd70998b382a9d3e5f6b1b24adbd3974203c27630944bd5",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1005_1.jpg",
+      "file": "e8bbf3ea6cfbe4661332b965adbb5d3716a66d6bdbaa9dfce38a19dd7bc64658.jpg",
+      "sha256": "e8bbf3ea6cfbe4661332b965adbb5d3716a66d6bdbaa9dfce38a19dd7bc64658",
+      "decodedSha256": "db293b691f494132660443bc4c88655fc08d1ba6d63fd8cffeb87b72fed7dd60",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1153_1.jpg",
+      "file": "5a43aca89ac58bfa1097d9d972144d94d380fbc0a85529ed9f5684bdebfdb849.jpg",
+      "sha256": "5a43aca89ac58bfa1097d9d972144d94d380fbc0a85529ed9f5684bdebfdb849",
+      "decodedSha256": "c6254f9a67f84897e957c3914dab4a49511cf01edc4a3ec66e7d6c980162537b",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1362_1.jpg",
+      "file": "5ce93ae7bec8e7c0d7631a10eef85acf4b3012bbbd2d439b33f7f9c22a5ac5c4.jpg",
+      "sha256": "5ce93ae7bec8e7c0d7631a10eef85acf4b3012bbbd2d439b33f7f9c22a5ac5c4",
+      "decodedSha256": "132dc39e7a55e3b65ec66984068d5de564fb1c99aba9ea6b82e0bdcc4f0b87d6",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1273_1.jpg",
+      "file": "661b417a8b03c14409e143aa21e3ac5f30ecb022436510bd55eb1e2c01b3515a.jpg",
+      "sha256": "661b417a8b03c14409e143aa21e3ac5f30ecb022436510bd55eb1e2c01b3515a",
+      "decodedSha256": "be6de3c576ffa16ddc32785608abf0f425754bffcdc653dbd11e98980fe99b0d",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0929_1.jpg",
+      "file": "7689a4ccf8b8a224e7720c9c11df97988357890148d8cd1c324be58f9644c190.jpg",
+      "sha256": "7689a4ccf8b8a224e7720c9c11df97988357890148d8cd1c324be58f9644c190",
+      "decodedSha256": "e8a892ffb53e99f8b5d3254668898b2673ab60497a9f847e262e740e746478ff",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1344_1.jpg",
+      "file": "61f82725de284091fcfb0fff25f1e1823d1b819660daa34273171073c15b5c95.jpg",
+      "sha256": "61f82725de284091fcfb0fff25f1e1823d1b819660daa34273171073c15b5c95",
+      "decodedSha256": "81b04867861540ae56112cea8bc032b88572423e8dd56c2e9e135f8a229c6932",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1333_1.jpg",
+      "file": "edfe5163b4b350e884deb641d9ff3d715690a197aaacdd4d3d46ce98dba886a7.jpg",
+      "sha256": "edfe5163b4b350e884deb641d9ff3d715690a197aaacdd4d3d46ce98dba886a7",
+      "decodedSha256": "70ff3703c1ec559e8140b6e5754ab1d598b6fd614fd97222afe52cdecd4fcac3",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0967_1.jpg",
+      "file": "0ca2b07b34e59c08b4ebc01fba7939891f0015d364642a09d8833efb17ed24bf.jpg",
+      "sha256": "0ca2b07b34e59c08b4ebc01fba7939891f0015d364642a09d8833efb17ed24bf",
+      "decodedSha256": "68f175d623b7a57834f16d087d560ba758c0e82f8a0b6a9438e3ee40bdc179c7",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/city_0035_1.jpg",
+      "file": "46f1ee4df61191c8fb1c227f1ff1cfbea3d2c8fc40db895fde7065909c9d197f.jpg",
+      "sha256": "46f1ee4df61191c8fb1c227f1ff1cfbea3d2c8fc40db895fde7065909c9d197f",
+      "decodedSha256": "a0bdfb46a24aaae073646ea1432cba8c7671ebf95f33102b46cee6724503ac25",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0120_1.jpg",
+      "file": "a9f0758d88002c4b4b02ff7bbf67f20279899f56a5ce3c173270080da4b84611.jpg",
+      "sha256": "a9f0758d88002c4b4b02ff7bbf67f20279899f56a5ce3c173270080da4b84611",
+      "decodedSha256": "b3aab85676ed429f6efa76ecab174c15ad2936a0fa83fb0ac82643edd44e49a2",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1266_1.jpg",
+      "file": "3fefe716de2cd9cb709429859c07730d07ea4a4a20966941acd7cf55aa207aa7.jpg",
+      "sha256": "3fefe716de2cd9cb709429859c07730d07ea4a4a20966941acd7cf55aa207aa7",
+      "decodedSha256": "1d557ae697e6ecd6a4b45ce31c8b6bea83d0c29d0aed94ff3e3fc8827ae0221f",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_0933_1.jpg",
+      "file": "4710ecefb8824e18ccbaabc2745230b837af3461baa5fb6b2559396073fc7c14.jpg",
+      "sha256": "4710ecefb8824e18ccbaabc2745230b837af3461baa5fb6b2559396073fc7c14",
+      "decodedSha256": "ca9237b796ab01e9e4f4a8a35e604f7253d5c926044c13f21fcafd3294be104f",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1442_1.jpg",
+      "file": "40f0672f1b332387d877c319bdcd3994cf31f39a9c8e927142657d4b77254ba8.jpg",
+      "sha256": "40f0672f1b332387d877c319bdcd3994cf31f39a9c8e927142657d4b77254ba8",
+      "decodedSha256": "6bc84aa15bdce0767f1adca3d9cf4681f658214290db9491e7111176128fdd2a",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1311_1.jpg",
+      "file": "e8f3ac91fc167374587bcdecc7189a7673409a4c3e85c7434f41fd4bbf0fb41a.jpg",
+      "sha256": "e8f3ac91fc167374587bcdecc7189a7673409a4c3e85c7434f41fd4bbf0fb41a",
+      "decodedSha256": "121d640529eb9e8589306dbe68100240349e58aff7d40fe72c9d4c1364cade09",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "val/general_1436_1.jpg",
+      "file": "e2a628d5bbee37a09cfe885dfa1e45b07750185b5ed887c802aa02ae063ad0a6.jpg",
+      "sha256": "e2a628d5bbee37a09cfe885dfa1e45b07750185b5ed887c802aa02ae063ad0a6",
+      "decodedSha256": "8e5c09c8b9096947aeeca71d5a199aaee75e63a8530b6e6c1bfff7113abb94c1",
+      "split": "val_classification",
+      "label": 1,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0785_0.jpg",
+      "file": "d04dd5ba36d4f0afc625728a66bd1e6d14cdd62652c69727e7e2f1bf30d62ea1.jpg",
+      "sha256": "d04dd5ba36d4f0afc625728a66bd1e6d14cdd62652c69727e7e2f1bf30d62ea1",
+      "decodedSha256": "50b4ac38c0372fd3c7ecddd6c3720abd1d1bfa19382b6b6c2ceaeb8f4bdf876d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0044_0.jpg",
+      "file": "3c15f9b08a3e4c1ea1b118325c3e9e296232f80fa54bc7d8d7da79c77ea61c49.jpg",
+      "sha256": "3c15f9b08a3e4c1ea1b118325c3e9e296232f80fa54bc7d8d7da79c77ea61c49",
+      "decodedSha256": "1fa543887e00de388f3bbe697e0e1e612e04d6010b6fa65e5b05a36c8610ad67",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0002_0.jpg",
+      "file": "6b74e74d0de97826241085824747e1cfd51ea32149cb7a0dab6f0f37beb4410e.jpg",
+      "sha256": "6b74e74d0de97826241085824747e1cfd51ea32149cb7a0dab6f0f37beb4410e",
+      "decodedSha256": "7f68bb2148f25833da7035752c9c6195147e37b92ce731a5e206699b2f56a553",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/city_0039_0.jpg",
+      "file": "20a383ebd7c2d6e0ddb8782c1d858a8eb97f3eef04a38973eae566d1721010be.jpg",
+      "sha256": "20a383ebd7c2d6e0ddb8782c1d858a8eb97f3eef04a38973eae566d1721010be",
+      "decodedSha256": "63b3e114ebcd962fc0df48dcc5feffd747ba0b9dc9d93ab9f5bff83af145f0a7",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0864_0.jpg",
+      "file": "2f0f40afb3868229a1370da30331e33a9520516831cefbdaca4c49f646b2ec0f.jpg",
+      "sha256": "2f0f40afb3868229a1370da30331e33a9520516831cefbdaca4c49f646b2ec0f",
+      "decodedSha256": "cb248fe67ef75f84b785b59d4715944f0d4820ecc1d07e82008dd66cc9d405eb",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0168_0.jpg",
+      "file": "ced92ba14796030e8eac158a26c187b3a06175ecf93cdb4688138463ddc39946.jpg",
+      "sha256": "ced92ba14796030e8eac158a26c187b3a06175ecf93cdb4688138463ddc39946",
+      "decodedSha256": "a2979560852d98ac572e2a505d782df0c8fe7350aea99fa569bba623ecbc75b9",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0533_0.jpg",
+      "file": "42cac92aa6a61bf591370410e5d41a647c075f6a008682f3516bb99192614b64.jpg",
+      "sha256": "42cac92aa6a61bf591370410e5d41a647c075f6a008682f3516bb99192614b64",
+      "decodedSha256": "511f9986091b6cc9389cf4c263e5bfbb33233d7793f79eb7ded0cae686a9b12d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0766_0.jpg",
+      "file": "6d285eeedbf123b138662b2dd1be0061b34849a3c975ab264fa3f46bf9da9630.jpg",
+      "sha256": "6d285eeedbf123b138662b2dd1be0061b34849a3c975ab264fa3f46bf9da9630",
+      "decodedSha256": "02821e64645e7b9a61282b19f84351cbc5dbc87d2f0628e1ed5c5bfefb3811bd",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0004_0.jpg",
+      "file": "844e151e6ddcae6707afeb4fcafb0c9c6f7d55b7032c387935387b9c5f61e58e.jpg",
+      "sha256": "844e151e6ddcae6707afeb4fcafb0c9c6f7d55b7032c387935387b9c5f61e58e",
+      "decodedSha256": "54ad65dfac24b85e87b58fab528be4fa2142c3f569725c6637d252fd20859849",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0549_0.jpg",
+      "file": "2190aebd9d63b9e47ca71a4f08e5a90ee7496b8054e3cc18867e77141d067a46.jpg",
+      "sha256": "2190aebd9d63b9e47ca71a4f08e5a90ee7496b8054e3cc18867e77141d067a46",
+      "decodedSha256": "e118d5cdf67b4a62f51e3e6f706341253e700b39e8f277ab512890224d1214c5",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0478_0.jpg",
+      "file": "7260e238e49d9713054909c0a8708828b322ea64805d8e04b2c82aa43ba61958.jpg",
+      "sha256": "7260e238e49d9713054909c0a8708828b322ea64805d8e04b2c82aa43ba61958",
+      "decodedSha256": "4629383d9aba9c54cf7e7887f0369e659bdb3cfa0a4766faee51ef92bcdc9e07",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_1486_0.jpg",
+      "file": "62a9bb013ea886cd5015c7184019db198e613168eaf8e6445e52335236a65189.jpg",
+      "sha256": "62a9bb013ea886cd5015c7184019db198e613168eaf8e6445e52335236a65189",
+      "decodedSha256": "d6fd1ef60414329ac29546284cc0dee4bad5d8b848df1820c8e938a5b5c3aecc",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0178_0.jpg",
+      "file": "41376c0e752885e756325dcb23c819748932baef6db5b705780815708ed582de.jpg",
+      "sha256": "41376c0e752885e756325dcb23c819748932baef6db5b705780815708ed582de",
+      "decodedSha256": "dde2508468fdef734c665df794aaa2cd9f8bd1a5fa3266411913d91276a4bcf3",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0793_0.jpg",
+      "file": "6d187faf061dd0d6d1a87a3f981762ce0467718c65041da559efb65f0551c28a.jpg",
+      "sha256": "6d187faf061dd0d6d1a87a3f981762ce0467718c65041da559efb65f0551c28a",
+      "decodedSha256": "df8168340b0fe512572ffd8890c386ede56300d2d887802e37bc635f5191b3ff",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0588_0.jpg",
+      "file": "1b86966ade683a9fa9536d4f9feafea680dd4739c28a55c856df60f08ae93e84.jpg",
+      "sha256": "1b86966ade683a9fa9536d4f9feafea680dd4739c28a55c856df60f08ae93e84",
+      "decodedSha256": "7450b523f911b1b542fea3c7556dce0328d9f41f9a0d2aa71ab5f6743973166a",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0159_0.jpg",
+      "file": "6385a1bcbd4e0bbbdfcec457aed464a2963f6de3950d6d77c555847a5d2da1e3.jpg",
+      "sha256": "6385a1bcbd4e0bbbdfcec457aed464a2963f6de3950d6d77c555847a5d2da1e3",
+      "decodedSha256": "aeeccaf3690c389b5b18dad7e5ce93aabdc04fcdbd91188bad7b515f1c4a04b8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0010_0.jpg",
+      "file": "69bcc672a139688d07b44ac310478451fdf770cfbe2fc0d5afa2bd273707112b.jpg",
+      "sha256": "69bcc672a139688d07b44ac310478451fdf770cfbe2fc0d5afa2bd273707112b",
+      "decodedSha256": "7d8d046b13eacb931a6e16f1fc241cfd08f432d4d1b9735b15e17042cefb1f29",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0174_0.jpg",
+      "file": "b01302efef7e4ced450ca7003d4fbf05ed60f242f0105e9ccf5bff6011f80e56.jpg",
+      "sha256": "b01302efef7e4ced450ca7003d4fbf05ed60f242f0105e9ccf5bff6011f80e56",
+      "decodedSha256": "27830a79a5becf541f6d2421a77ad7a3f83839b0448fdfeb38523e43941a849e",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0468_0.jpg",
+      "file": "7fa8498c48e1e6a7f387a5245284ff7bd6152467f97d77898ea42afc4b339b92.jpg",
+      "sha256": "7fa8498c48e1e6a7f387a5245284ff7bd6152467f97d77898ea42afc4b339b92",
+      "decodedSha256": "b6527ac27022196c3137c037dbf62583cb4a54f4da42742599ff1969f6b07fac",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0612_0.jpg",
+      "file": "fe46b97c0beac97ffca0bf63cd75f67012d8a4a4c12ccf877888b4de6d8cc71a.jpg",
+      "sha256": "fe46b97c0beac97ffca0bf63cd75f67012d8a4a4c12ccf877888b4de6d8cc71a",
+      "decodedSha256": "24610a8abb4f3a59a2717d0997b8fe96878ef4f754e4623ba3e8b4db00af3d38",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/desert_0037_0.jpg",
+      "file": "b1863f3e88f16df23d6504ae1aaaf52fc6939b2c267ee5d3dab5067a97c4f331.jpg",
+      "sha256": "b1863f3e88f16df23d6504ae1aaaf52fc6939b2c267ee5d3dab5067a97c4f331",
+      "decodedSha256": "7eaa26bb406a88fa53b48654d7590507c56a34210cd0e8008687b8a03ddca4b6",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0775_0.jpg",
+      "file": "9cad17f4a96cc34f81664c223aae8ecdd39eb9c4f1e5ddaa364df6415268f56a.jpg",
+      "sha256": "9cad17f4a96cc34f81664c223aae8ecdd39eb9c4f1e5ddaa364df6415268f56a",
+      "decodedSha256": "534e63586597e6cb8dc6d9822f2afc0d90551adc981ba4ebfde3e40b31e9cc74",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_1468_0.jpg",
+      "file": "4ba66d277b06b3fa826b4aa923287b9d5e70761c4e5f57d65a2be6be8d0da73f.jpg",
+      "sha256": "4ba66d277b06b3fa826b4aa923287b9d5e70761c4e5f57d65a2be6be8d0da73f",
+      "decodedSha256": "68eb4ecbbdd1d5eb2f6b2318c537be4a9d0bb75412fa62811f4eea698fe72835",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0036_0.jpg",
+      "file": "6ff60fdb4872bd4cbd1a28696dc2034b3c8c0de625f872ff1fad043228800ab5.jpg",
+      "sha256": "6ff60fdb4872bd4cbd1a28696dc2034b3c8c0de625f872ff1fad043228800ab5",
+      "decodedSha256": "c7f66a65f79f7a8002702a1fd381eb4eb7367faff8179c0b0c286f76ed08ffab",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0252_0.jpg",
+      "file": "a8f5569b4eebdda14a86befb53fdcf45ba1548dfe1e0572a6d40b43556714fd2.jpg",
+      "sha256": "a8f5569b4eebdda14a86befb53fdcf45ba1548dfe1e0572a6d40b43556714fd2",
+      "decodedSha256": "19df7f5fc4baed4588335fc0cede08d84894b0cd2e8f878184052437f77b2592",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0678_0.jpg",
+      "file": "1e9c4dfff1866ddaeb891c9ddc674d2b0769655372342b2509c33805d018efba.jpg",
+      "sha256": "1e9c4dfff1866ddaeb891c9ddc674d2b0769655372342b2509c33805d018efba",
+      "decodedSha256": "97071d4c14d6143629ee7d7d034e2fef6d9dc5b4cede46be22e6390085392e8a",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0024_0.jpg",
+      "file": "3ca9530d0f8f9214a49a6155915c2d568d0c965a06c5cbb46535b4888936305b.jpg",
+      "sha256": "3ca9530d0f8f9214a49a6155915c2d568d0c965a06c5cbb46535b4888936305b",
+      "decodedSha256": "c317918381d851f9d6ff75cf4f1a3b969bcd401eee2bb6499f68954067f09d7a",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0649_0.jpg",
+      "file": "94bb6a22a95f7612f9e8a80c98f4dffdff73a75dcaa96de4a26170c82dda8589.jpg",
+      "sha256": "94bb6a22a95f7612f9e8a80c98f4dffdff73a75dcaa96de4a26170c82dda8589",
+      "decodedSha256": "7f669b4f77353c0ab238ddbacd4a51195a569b8e4ca5973f15eace82a787f059",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0754_0.jpg",
+      "file": "951747fe25eac3d877afcfb8d2dc2ddcf62fd0441e21e93a25926ae427b3d01b.jpg",
+      "sha256": "951747fe25eac3d877afcfb8d2dc2ddcf62fd0441e21e93a25926ae427b3d01b",
+      "decodedSha256": "70939402f71c311a1a08991c8ec605cfaf19fa3448de7337a5a489cb48b6b42d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0229_0.jpg",
+      "file": "472400725072de7334036c56f7f1ec0b35dbe8456effd97f6174b86e3f9aaa72.jpg",
+      "sha256": "472400725072de7334036c56f7f1ec0b35dbe8456effd97f6174b86e3f9aaa72",
+      "decodedSha256": "4574aa939f1fc9b084d3438480088391b5009175d085e6863ef5af5ed62567a7",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/city_0017_0.jpg",
+      "file": "ed6336e55f38e53e2384c21800859b7c0b1f78b88d6b4dba1a3ccbc6c14aecb5.jpg",
+      "sha256": "ed6336e55f38e53e2384c21800859b7c0b1f78b88d6b4dba1a3ccbc6c14aecb5",
+      "decodedSha256": "17093e18a0868728148c980c66cae6b01d75a5eeadbcf2103660fe84b37d766e",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0050_0.jpg",
+      "file": "e8b1ca5cdd7ae82adff2b9f730f70c59ebde867b343ddf865310cc1d6c770d6a.jpg",
+      "sha256": "e8b1ca5cdd7ae82adff2b9f730f70c59ebde867b343ddf865310cc1d6c770d6a",
+      "decodedSha256": "21c3e033094677e71482ffc7030cb63dc641e9d1952ad88b9388de4e2ca7a822",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0380_0.jpg",
+      "file": "dff0978dacbb102f021bb415c07dda44fa947492ebecd23278fe1312ff1c6a32.jpg",
+      "sha256": "dff0978dacbb102f021bb415c07dda44fa947492ebecd23278fe1312ff1c6a32",
+      "decodedSha256": "78a3680159edd95e44b95844ce742185ecb3ec8e9eb57efad247cbe33533e46f",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0572_0.jpg",
+      "file": "4a865b92a6da221c33b84298cb9445eb67b180d34c4aa2b96e88761646dbf317.jpg",
+      "sha256": "4a865b92a6da221c33b84298cb9445eb67b180d34c4aa2b96e88761646dbf317",
+      "decodedSha256": "5b334967e0cd423636f18c58f59f29e4919ff9378feb54a26a8c654f155bf4e8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0822_0.jpg",
+      "file": "ed8fc63c38224c72bdf7fb9e8588b55f3553c7699f3081dc2303c3b74680cc72.jpg",
+      "sha256": "ed8fc63c38224c72bdf7fb9e8588b55f3553c7699f3081dc2303c3b74680cc72",
+      "decodedSha256": "16840ceb9ecbc4e10ea8c4628ce81d6c3c72341643b500845e774d1930f2b849",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0562_0.jpg",
+      "file": "4396458f19b7e10b9b77e81bfa3f7d0d0446a20ab014e340ac0d46c5f2155d45.jpg",
+      "sha256": "4396458f19b7e10b9b77e81bfa3f7d0d0446a20ab014e340ac0d46c5f2155d45",
+      "decodedSha256": "127ed1eda1914a9385f9ffeb14b6c626feff585c5c47cdaac68319afeb5322b1",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0458_0.jpg",
+      "file": "10e0a2fd15a06c146c20967cb2ea10113157ed481b4f43466dbfc83399a105b5.jpg",
+      "sha256": "10e0a2fd15a06c146c20967cb2ea10113157ed481b4f43466dbfc83399a105b5",
+      "decodedSha256": "f1c23541c782b7c31c1a387c68c3098ae1fb4f7b9a891e74623c9e38186c251e",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0479_0.jpg",
+      "file": "670ab5b25e8746e88cf33665c742752beebf65f43f2a5d93262a572df1d350aa.jpg",
+      "sha256": "670ab5b25e8746e88cf33665c742752beebf65f43f2a5d93262a572df1d350aa",
+      "decodedSha256": "5749fa633fed1bd1c517e46491470c01d1a2ca1b2eb5f0145c8da114c17ecac4",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0288_0.jpg",
+      "file": "5bfe30c1da54cfd0428ad8535143f086632e78c1e5254b8b4a8684e59f370754.jpg",
+      "sha256": "5bfe30c1da54cfd0428ad8535143f086632e78c1e5254b8b4a8684e59f370754",
+      "decodedSha256": "47c1bcc5b68859b154a905486e235d495212a8a6989b5404f28b2e330e22a549",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0048_0.jpg",
+      "file": "447817ea00c21f957eee9447ba8a37340bd815b3cbce52e88aee493809b2659f.jpg",
+      "sha256": "447817ea00c21f957eee9447ba8a37340bd815b3cbce52e88aee493809b2659f",
+      "decodedSha256": "b66e64d95fef90e1df28e54fbc713cafe360fa9c2e57f0ff342778fbcb2c869b",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/desert_0039_0.jpg",
+      "file": "b1ca1a93ebdbc06336e3b3a548cf446799f1a143fd20f86cad2179851310f60e.jpg",
+      "sha256": "b1ca1a93ebdbc06336e3b3a548cf446799f1a143fd20f86cad2179851310f60e",
+      "decodedSha256": "c09d2309d7312c5ff6ca3b4f3d282410a27ba535ab10ec012263d5f7c38d70bb",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0426_0.jpg",
+      "file": "c8480bf461dd0e1db51e8e5cafc4a7747a1598e0e193bf3b42d95c5be0ef4c8c.jpg",
+      "sha256": "c8480bf461dd0e1db51e8e5cafc4a7747a1598e0e193bf3b42d95c5be0ef4c8c",
+      "decodedSha256": "1520d1c13a2671c0505d11048146ad3df8b71fd9d7257a48e0d25813622a959c",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0897_0.jpg",
+      "file": "3a2b978fef281d0c314b88675d00cf6d91d15f688f45b2e135a3dc4cf7d00df0.jpg",
+      "sha256": "3a2b978fef281d0c314b88675d00cf6d91d15f688f45b2e135a3dc4cf7d00df0",
+      "decodedSha256": "533f3739c12b18f684f465a21b1bd5345c7fb17aa2b33c43756937098e7041cf",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0827_0.jpg",
+      "file": "7aa45cd20f21dd608dda45e593ece655cdfdaa98ffafbd7ea2afb6dc531a8f5f.jpg",
+      "sha256": "7aa45cd20f21dd608dda45e593ece655cdfdaa98ffafbd7ea2afb6dc531a8f5f",
+      "decodedSha256": "e37c837701eec6fbf65f5a6c8f571e4f2363c1ceab8daee3cd69281a4a1a6c70",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0014_0.jpg",
+      "file": "96fc79273eb6abcc8d7e6927407e9165670a8f4d47e4bc03e603e98330604ee9.jpg",
+      "sha256": "96fc79273eb6abcc8d7e6927407e9165670a8f4d47e4bc03e603e98330604ee9",
+      "decodedSha256": "c0de361e86a69cf82dc17b9015e43c328b82b3400e2683d85a1c06de73c9957b",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0732_0.jpg",
+      "file": "5c94555f10d247d7f1cb58873a963cd81954375d0d7e287466e6f91307081f35.jpg",
+      "sha256": "5c94555f10d247d7f1cb58873a963cd81954375d0d7e287466e6f91307081f35",
+      "decodedSha256": "c811ea27b67942c3c641c7d3f73cbbe372872d10f38e965cdab8707cc0d65caf",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0215_0.jpg",
+      "file": "582de74d7022eddb57a988b9b4948062f5f5922fd7efaa67f4fd6d11d5269d34.jpg",
+      "sha256": "582de74d7022eddb57a988b9b4948062f5f5922fd7efaa67f4fd6d11d5269d34",
+      "decodedSha256": "9f5afa5a58c9d13db444f665fcb08dfa2b8dde5c3f2a7b60673f8bfec09b3d97",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0473_0.jpg",
+      "file": "2601255938a6c558dd323016277fdfb10325c0ec38b5e5219803f72cc609ff8e.jpg",
+      "sha256": "2601255938a6c558dd323016277fdfb10325c0ec38b5e5219803f72cc609ff8e",
+      "decodedSha256": "240ab5c440c3a6038561cfeec56f2e409912b00e5c2feab82e6812d2e98a3b5d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0160_0.jpg",
+      "file": "88be6405faee3a6f6c2a03fd1db1776236a20b02df9a39cf6ddaec9118a392fa.jpg",
+      "sha256": "88be6405faee3a6f6c2a03fd1db1776236a20b02df9a39cf6ddaec9118a392fa",
+      "decodedSha256": "d563adb5588fd885d1ff8f957d01605284d860848865393caf1c3f9e23621879",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0872_0.jpg",
+      "file": "4ebaf6333ec266bb24eb4fe6607354812828d751dc28c70f5c560676adf17252.jpg",
+      "sha256": "4ebaf6333ec266bb24eb4fe6607354812828d751dc28c70f5c560676adf17252",
+      "decodedSha256": "ddad8e3daf7b76f38d48aa664509976d6ff24865678476e5011aafe6b36aa7fc",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/desert_0003_0.jpg",
+      "file": "eaa80a9782d10b97149f0b80644eadbdb5be0426dffcc5f00eda210f581a5363.jpg",
+      "sha256": "eaa80a9782d10b97149f0b80644eadbdb5be0426dffcc5f00eda210f581a5363",
+      "decodedSha256": "65a36bc96e5ceba228f6d681c1095d9dbd963943816dc57c2fdc797bd8a71bb1",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0186_0.jpg",
+      "file": "b4942eed5e97a3318d295eddb880d91e5f48633d64b329a9fc9f16aa6600eecd.jpg",
+      "sha256": "b4942eed5e97a3318d295eddb880d91e5f48633d64b329a9fc9f16aa6600eecd",
+      "decodedSha256": "58ef507f97d3e626cdb695fcb0b0d921ee784ff0931d1d27941853317333bbdb",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0648_0.jpg",
+      "file": "9f0076517fe0fc45686966e8a9b03654186db7d6e08331c2c6b5eb133efeea93.jpg",
+      "sha256": "9f0076517fe0fc45686966e8a9b03654186db7d6e08331c2c6b5eb133efeea93",
+      "decodedSha256": "ebf935deba616b42832352745b650b88bedf250c828672bbfad6dfd88b539617",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0777_0.jpg",
+      "file": "09025835009d2bdf1ab4afc63b9b1a6a1edfd6ebcd42c2dd20beeed0500a3993.jpg",
+      "sha256": "09025835009d2bdf1ab4afc63b9b1a6a1edfd6ebcd42c2dd20beeed0500a3993",
+      "decodedSha256": "ba5c4ff81071dc9554eef8d214a69180ca8d0279f400428625721e926ca9e0bf",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0370_0.jpg",
+      "file": "b1c169aabed14e3ab5e0ca358c8aeaf6c9110d019a02ef13e28c54f6005a280f.jpg",
+      "sha256": "b1c169aabed14e3ab5e0ca358c8aeaf6c9110d019a02ef13e28c54f6005a280f",
+      "decodedSha256": "1e2e83ee00329fe9c61d0ef6e1aff92839dc16084f8f5683631c5bbd2cec03af",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0858_0.jpg",
+      "file": "9be7b0590113a8cbabdb7e5ed01560a38229d7706cea3f3f8c0d630bfb8eff87.jpg",
+      "sha256": "9be7b0590113a8cbabdb7e5ed01560a38229d7706cea3f3f8c0d630bfb8eff87",
+      "decodedSha256": "9e9b400abacf7ef5b31f3a783728cc114acb62f0c95b20e2ad1d22c0a5fb1d82",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0013_0.jpg",
+      "file": "50cdf9e36f29958444cf46755dcee2610927d0d4f916c93d946b10e051c02d25.jpg",
+      "sha256": "50cdf9e36f29958444cf46755dcee2610927d0d4f916c93d946b10e051c02d25",
+      "decodedSha256": "711bb67c08b64008c745a80a5c9ac4604a508098a0231b14dd3342c8662458a8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0709_0.jpg",
+      "file": "d91a8966a9fe39aa60c89e32f712e837fc2d83044e2255e3c3c0a0679c98fce9.jpg",
+      "sha256": "d91a8966a9fe39aa60c89e32f712e837fc2d83044e2255e3c3c0a0679c98fce9",
+      "decodedSha256": "ca1de0ddf2291bc63afb33453dfcccaff7b8a17d60cda3b1b36af12021e56cf9",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0283_0.jpg",
+      "file": "7040480633ba894abce71c4111885e9c6446b3243023c62d1d5fdb72a795a2e4.jpg",
+      "sha256": "7040480633ba894abce71c4111885e9c6446b3243023c62d1d5fdb72a795a2e4",
+      "decodedSha256": "91cd118d5afe0ab91b48e1b76216a732a1ea0db63c96bacbfcf4b13f1b805fad",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/city_0009_0.jpg",
+      "file": "d3d7d534694a0c0748444e6729546952ed9640f686ec0257d7febc19ec1d7b7a.jpg",
+      "sha256": "d3d7d534694a0c0748444e6729546952ed9640f686ec0257d7febc19ec1d7b7a",
+      "decodedSha256": "9da6eadb4d14e65894cdfc71f7394a45e9dcbb79a9e6eddd744eaff5b374deac",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0537_0.jpg",
+      "file": "4f320e7f525424f9efa74a366f7db89889b65341d54a89f46e5400a903e402c7.jpg",
+      "sha256": "4f320e7f525424f9efa74a366f7db89889b65341d54a89f46e5400a903e402c7",
+      "decodedSha256": "578f78ef8bf7dea9ad83eb6d71f946b668a5e92034873717579f6c6281a43d10",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0221_0.jpg",
+      "file": "816d4831b202b3f2050b2fb3e79d1e46c7133c4340ea15230b07f3f0b48564d8.jpg",
+      "sha256": "816d4831b202b3f2050b2fb3e79d1e46c7133c4340ea15230b07f3f0b48564d8",
+      "decodedSha256": "5998ad2bd67b036120912b40e1f8df6f825486e7cd3762ee0218f3a9ef3b1b28",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0733_0.jpg",
+      "file": "66014803d2cc96657e3c030a6b84f881fdef18374895e49557366fdd049d6c83.jpg",
+      "sha256": "66014803d2cc96657e3c030a6b84f881fdef18374895e49557366fdd049d6c83",
+      "decodedSha256": "d6527600ad4d170d934ce4fc7f99cc81dce2128ef02f484ea4177c86fd467ca0",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0603_0.jpg",
+      "file": "b8e72c4bded806e4a78bac4b9811ae7461b4d5420b47541e7d5420594aaa857d.jpg",
+      "sha256": "b8e72c4bded806e4a78bac4b9811ae7461b4d5420b47541e7d5420594aaa857d",
+      "decodedSha256": "ed369f85678133a5ad1420b8d5b22e0099abdc7b19816e37ef916586305891a7",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0901_0.jpg",
+      "file": "abbbbda14edfd40e6bf176565571a286bf6e7f1a8590f7528854d60ed23e0a54.jpg",
+      "sha256": "abbbbda14edfd40e6bf176565571a286bf6e7f1a8590f7528854d60ed23e0a54",
+      "decodedSha256": "cccfd620b75eea9ffbd4e2c673b07eeb38ceb988fa3f4e9531df0a7c323cf15d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0043_0.jpg",
+      "file": "39772f39e13a3d4b079a06b4ca86f5b83bfabe2adaa1d78e758119613a809de2.jpg",
+      "sha256": "39772f39e13a3d4b079a06b4ca86f5b83bfabe2adaa1d78e758119613a809de2",
+      "decodedSha256": "931ebdcddac8ab33efb5751fc372f16c5957831bbb84b46dbeb85ed867c815c0",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0759_0.jpg",
+      "file": "aa29e4cd707e2b17520ec6ae4570dac6f1602aefc353761344a50b50f0d9ac27.jpg",
+      "sha256": "aa29e4cd707e2b17520ec6ae4570dac6f1602aefc353761344a50b50f0d9ac27",
+      "decodedSha256": "29ef845a63ae085f4bede7bd4325a5604bf7858d9114d8e56dc8201812e85417",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0227_0.jpg",
+      "file": "101278537b935b4d025af36c40977a367c9f1d9ca99da719fc9ee090e7beed7c.jpg",
+      "sha256": "101278537b935b4d025af36c40977a367c9f1d9ca99da719fc9ee090e7beed7c",
+      "decodedSha256": "dea75ce323ca291df0a1cde5fbfa6b46d198d7fdc19eab0808a798722abe9639",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0343_0.jpg",
+      "file": "bc6c796db097f65093f63d321d8d3924efcb0a383bedceda8a95c6834a967497.jpg",
+      "sha256": "bc6c796db097f65093f63d321d8d3924efcb0a383bedceda8a95c6834a967497",
+      "decodedSha256": "0aab1437a57d6b4e36fc07553ef5dfdbfde34f08998baeb9e35ef74136f94f55",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0887_0.jpg",
+      "file": "47488be36ab909d6dd154b2a0169a33ce9d3abb1275529e234754f9745e5af80.jpg",
+      "sha256": "47488be36ab909d6dd154b2a0169a33ce9d3abb1275529e234754f9745e5af80",
+      "decodedSha256": "ddebb2d3bc49c9042fed15ba915187241f9d1858a91abd44150a930b846b790f",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0021_0.jpg",
+      "file": "9735941dbf96b6d905ec2aa612b64c5dacfa213cc698ed81913af65ff51c0b55.jpg",
+      "sha256": "9735941dbf96b6d905ec2aa612b64c5dacfa213cc698ed81913af65ff51c0b55",
+      "decodedSha256": "3c81dee533b4484308f8fef2f4e9c9331eaf652ea7bc7c9490f160663cf3fc2f",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0254_0.jpg",
+      "file": "b4dfe3641b48977f9ebbca7fad410946bf1ad41198314ce2e062cbf39f523853.jpg",
+      "sha256": "b4dfe3641b48977f9ebbca7fad410946bf1ad41198314ce2e062cbf39f523853",
+      "decodedSha256": "1ac606d3519d17c7ce19c9a738dc7ecaa6e4c47e038532892ddc4ade9ccabcd9",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0017_0.jpg",
+      "file": "ee94ef3cd22495cfa38b87b66644457897e41ad54c4e933535accc325480741a.jpg",
+      "sha256": "ee94ef3cd22495cfa38b87b66644457897e41ad54c4e933535accc325480741a",
+      "decodedSha256": "ece2e1a8a4e67924dd1c3833a4f88401fdb150cb079b130ceeebb89286509f33",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/city_0038_0.jpg",
+      "file": "6f43094bb4c6f1953bd737558eeca7b0e5ce4051f9de6f23781ef0ecaab96e5a.jpg",
+      "sha256": "6f43094bb4c6f1953bd737558eeca7b0e5ce4051f9de6f23781ef0ecaab96e5a",
+      "decodedSha256": "68da9df3dffa08e4ed8fa43a9ffb8f1a941909c7e54ee3a51c4d31497dec2cc8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0436_0.jpg",
+      "file": "6c4aaa2145c2ae8ef39d2c57af5f72d16f6a44c65355285323da681014dbf414.jpg",
+      "sha256": "6c4aaa2145c2ae8ef39d2c57af5f72d16f6a44c65355285323da681014dbf414",
+      "decodedSha256": "f429c684561e403ddf1f38b9e68a1bac77df9336c8c518a984674560cac83442",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0003_0.jpg",
+      "file": "ded7bf9d9a439e67e54d8355f93f06bf865091f27764864421692804ce6bad8b.jpg",
+      "sha256": "ded7bf9d9a439e67e54d8355f93f06bf865091f27764864421692804ce6bad8b",
+      "decodedSha256": "10c0e8e523c7ed7f5dbc4f8ecc5a93bfa181f8bd207767908736c86533a34417",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0407_0.jpg",
+      "file": "da5b2ceabd0953d5c5af4415c1593ca5a31bdff2ad6e774a5c33fac454d74e67.jpg",
+      "sha256": "da5b2ceabd0953d5c5af4415c1593ca5a31bdff2ad6e774a5c33fac454d74e67",
+      "decodedSha256": "915a4725bb0d8537aa688e42156ccc2e55a0e3ec48d8cc00ad08af455457f51d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0675_0.jpg",
+      "file": "2cc0cd4305f6a0a08170f08a4f12b8461ef7430b49a1b6edd61ceaec7029c2b7.jpg",
+      "sha256": "2cc0cd4305f6a0a08170f08a4f12b8461ef7430b49a1b6edd61ceaec7029c2b7",
+      "decodedSha256": "bc8ada06bc8f641da7730587f74fabe6a0bc64e3225fc69b57c944421b522574",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0623_0.jpg",
+      "file": "1ab936f7d17c8528b9df2b1ce44d6f47a970861999516fb843c6642f3fd1b124.jpg",
+      "sha256": "1ab936f7d17c8528b9df2b1ce44d6f47a970861999516fb843c6642f3fd1b124",
+      "decodedSha256": "b76841b74a563ac672b40b67f8c6bc469ea85646f15cf86cfea03935094df05b",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0041_0.jpg",
+      "file": "ebb5a7ef59cf3e7221fbe800543344c199b4baa35064d76d158609ebd04d045e.jpg",
+      "sha256": "ebb5a7ef59cf3e7221fbe800543344c199b4baa35064d76d158609ebd04d045e",
+      "decodedSha256": "c67bb4cb4089eb5eee781e15c008f2b3f3ffd19b901b03ddff6fb6be1f63c870",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_1494_0.jpg",
+      "file": "e762a8f5476fd8bd05172a3b2c56bb97745d07300cb7ab166cebdd36b485ac85.jpg",
+      "sha256": "e762a8f5476fd8bd05172a3b2c56bb97745d07300cb7ab166cebdd36b485ac85",
+      "decodedSha256": "d8892fd9316dad7af92ea03b138f765f13fae6ce1e389b3b5caf9e365f41b7a8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0493_0.jpg",
+      "file": "b47965634377fe191bb714e32a9338e740e917e4fff53e6ff36655d49bc1e5b5.jpg",
+      "sha256": "b47965634377fe191bb714e32a9338e740e917e4fff53e6ff36655d49bc1e5b5",
+      "decodedSha256": "53ff7bfc24e5ddccd74838be7bfd4f08503361fd091bf9b8bcea63a906629487",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0679_0.jpg",
+      "file": "5382a42887b3c4a3da26fc380ab1fd92f92128cd04f15c25092cc2dea702e67c.jpg",
+      "sha256": "5382a42887b3c4a3da26fc380ab1fd92f92128cd04f15c25092cc2dea702e67c",
+      "decodedSha256": "43de4aa4874ee175ef3a3e63bd629bc5b5727e4c040eaa1b0667ba7268da0ab3",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0030_0.jpg",
+      "file": "25f8a42cbd3a80014bb6581e45c7c7a6a953a30660ef09c45be8e1ba6e6ee1f5.jpg",
+      "sha256": "25f8a42cbd3a80014bb6581e45c7c7a6a953a30660ef09c45be8e1ba6e6ee1f5",
+      "decodedSha256": "c38fa578af71c98ae31b21ccd8ece4ee99469aea5a677f5328c36de790989d81",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0519_0.jpg",
+      "file": "6a31fb5c4693fcefbfead6508a80b0d7ed9c0edb9532dd67c2cee0324f2b04a7.jpg",
+      "sha256": "6a31fb5c4693fcefbfead6508a80b0d7ed9c0edb9532dd67c2cee0324f2b04a7",
+      "decodedSha256": "3124cee996065292f18bc8895f81a4801353e85be2f87945f8260e34e583fbc1",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0033_0.jpg",
+      "file": "9254d50fe9c2881b8f9785ed794c40997f613ffdc6ac0ebf5e79c8d2789f02d3.jpg",
+      "sha256": "9254d50fe9c2881b8f9785ed794c40997f613ffdc6ac0ebf5e79c8d2789f02d3",
+      "decodedSha256": "bd9d3122e61dfd596cef8a91d4a3dc68f96623feec68a72cbbce25f2e262cffb",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0222_0.jpg",
+      "file": "ac8681a6c0560301c11a884058cbbf3a17cb4bf5ad29ed7b4a501f4605b10d7d.jpg",
+      "sha256": "ac8681a6c0560301c11a884058cbbf3a17cb4bf5ad29ed7b4a501f4605b10d7d",
+      "decodedSha256": "4d9d67642a0b9edbf65cb6f4216763090c627f549840a831fe17201bf654f4e0",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0354_0.jpg",
+      "file": "a462768070f0cf6f1d40b1bba6ab1245db07008fc81a8ccabf3c9bae5990049f.jpg",
+      "sha256": "a462768070f0cf6f1d40b1bba6ab1245db07008fc81a8ccabf3c9bae5990049f",
+      "decodedSha256": "c4a15b586001424493c70a4da7cdb9001b9e953c2f37dd20467e97033859a7cc",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0033_0.jpg",
+      "file": "0eb77987dc447705a25ad1d3127ea7d5833a53d9f70885ae6014691de7936a1b.jpg",
+      "sha256": "0eb77987dc447705a25ad1d3127ea7d5833a53d9f70885ae6014691de7936a1b",
+      "decodedSha256": "d5ab462dca7b9e6d0aac66d067fd7bc34cd89fa2c3a0a84d4584e25e10a7d7ce",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0425_0.jpg",
+      "file": "5769213e85f7beed6fb335402e1f75266a72694eecff5e7997c24b25b20a666d.jpg",
+      "sha256": "5769213e85f7beed6fb335402e1f75266a72694eecff5e7997c24b25b20a666d",
+      "decodedSha256": "c49c56c3799bc8d5b9b6fb6484e46caa45cc66001aaed8c247b928fbec2a4f9a",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0654_0.jpg",
+      "file": "a296bce263abd9088f188b51b9941ed26c622d91ab7243787c30de6a7beb6b20.jpg",
+      "sha256": "a296bce263abd9088f188b51b9941ed26c622d91ab7243787c30de6a7beb6b20",
+      "decodedSha256": "c3e4fc73e717931a114fcc9047ffc30697669e8b7a24b088e9c2133e8c8bf175",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0561_0.jpg",
+      "file": "a87dfc7ff57dca8a18c504c69350bdebb6cd80f0ea78e101ffdeebe01c8a1b21.jpg",
+      "sha256": "a87dfc7ff57dca8a18c504c69350bdebb6cd80f0ea78e101ffdeebe01c8a1b21",
+      "decodedSha256": "d3a2327279ef4ac7f978d277ea7fba20569ea41e93ccc6665a8b224a50f0ab50",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0293_0.jpg",
+      "file": "9d8cf7267d28dae198324a8be31a482e0793b036a3e9b91db70e9f65228f3721.jpg",
+      "sha256": "9d8cf7267d28dae198324a8be31a482e0793b036a3e9b91db70e9f65228f3721",
+      "decodedSha256": "ac652b9a8369e35ac772c7aad0b3b4d311a2d39b63e74fa2c320f1606f69d509",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0318_0.jpg",
+      "file": "53da0c40cfdd0149fb68fdcbf63d98d52ad0363d5696bab9f0abb41cd7a50139.jpg",
+      "sha256": "53da0c40cfdd0149fb68fdcbf63d98d52ad0363d5696bab9f0abb41cd7a50139",
+      "decodedSha256": "028a8f43b5d59177f60b87edaba58f2335d83ad28892f8e5236516216c046012",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/ocean_0026_0.jpg",
+      "file": "c87f435cfed52e87f566ebef73d73b7c51f5509c52d00b9b08bd565a317effe7.jpg",
+      "sha256": "c87f435cfed52e87f566ebef73d73b7c51f5509c52d00b9b08bd565a317effe7",
+      "decodedSha256": "ad0a016eba8265f7eb86305af42983695f68c0daca03385f0ae07cfe935bdf5f",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0471_0.jpg",
+      "file": "998a932479765c6cce8ea7a3098ef4be56065a5d4e370a50aae7c21ebdc5c9ba.jpg",
+      "sha256": "998a932479765c6cce8ea7a3098ef4be56065a5d4e370a50aae7c21ebdc5c9ba",
+      "decodedSha256": "a38da1826d9508213a944fdf251bcd49800034a495a289ec75904f83be8e94a9",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0480_0.jpg",
+      "file": "84491cf7a0940e1bf41586c9844a8fe05d8fc484fe22fb8da952a1440e8b0aa6.jpg",
+      "sha256": "84491cf7a0940e1bf41586c9844a8fe05d8fc484fe22fb8da952a1440e8b0aa6",
+      "decodedSha256": "dbb0629e10b8adc4e5e84ae437e565216f4c7e751a76097313220a8e83e92f7a",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0463_0.jpg",
+      "file": "d5b9e696b419ee8b9ac983fdf1e521171031e96056889555ae2ec739ba9d4366.jpg",
+      "sha256": "d5b9e696b419ee8b9ac983fdf1e521171031e96056889555ae2ec739ba9d4366",
+      "decodedSha256": "98059f685e9233f4c25cf15b820c5edc98e1ccf8e582de0ce118f50d196b7af7",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/plain_0039_0.jpg",
+      "file": "eda093786cb14da7ba6b63532c0dad4b2983d762ebe094dfac63fbfd48a2ad33.jpg",
+      "sha256": "eda093786cb14da7ba6b63532c0dad4b2983d762ebe094dfac63fbfd48a2ad33",
+      "decodedSha256": "8a47bae69bad7e8e395abc5a9fb951b4f5d939ef62dcd5458c689f6ea26f76da",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0586_0.jpg",
+      "file": "73bc4c4cd0346d3da44f5ae0361405edeee18b2ac12fa4f5236cd77f34c8273a.jpg",
+      "sha256": "73bc4c4cd0346d3da44f5ae0361405edeee18b2ac12fa4f5236cd77f34c8273a",
+      "decodedSha256": "d1fcf1a3e2f2c4ea1b39bbb5c669a178da9b0ef05c9c124f6b2b6727ce65df7e",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0557_0.jpg",
+      "file": "2424e7f6b34ee9532785c74117214d50d5802fbc719f6a4d349be5ae4a413d4b.jpg",
+      "sha256": "2424e7f6b34ee9532785c74117214d50d5802fbc719f6a4d349be5ae4a413d4b",
+      "decodedSha256": "4b3f989f90d5279b018e8330eb1f23de35b09aa682e9d69f5de77620aaa8fa15",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0290_0.jpg",
+      "file": "72f91569763bb1df607ab974e96f6f36c6a7131bdc6ba15c99d6148c2e5a3979.jpg",
+      "sha256": "72f91569763bb1df607ab974e96f6f36c6a7131bdc6ba15c99d6148c2e5a3979",
+      "decodedSha256": "b242e01eed8320e201c6b65d219aa0a1c8b1ea1ecde6ddad0c59357c1a1580d4",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0877_0.jpg",
+      "file": "3eefefd0c5118f680a6a68674bddb23bc135cbe2579e4d331169d8a03d3d232e.jpg",
+      "sha256": "3eefefd0c5118f680a6a68674bddb23bc135cbe2579e4d331169d8a03d3d232e",
+      "decodedSha256": "341767ba6f8b5a2e48a44e9dc807fffcefdfb042dbf49c6ef5eb17890c13b1dc",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0585_0.jpg",
+      "file": "9d208a637f5012a26897c85ee51769a799a1af4862ecfc35f5e789b869361484.jpg",
+      "sha256": "9d208a637f5012a26897c85ee51769a799a1af4862ecfc35f5e789b869361484",
+      "decodedSha256": "fd11800053504cf6393fe1a1571e4292dc6d247b5322db0271fb5fd86b70e1e9",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0685_0.jpg",
+      "file": "54723615a90b68bcf0d43fd11f2f40fd6cee53597356d406f5b53caf08300e9d.jpg",
+      "sha256": "54723615a90b68bcf0d43fd11f2f40fd6cee53597356d406f5b53caf08300e9d",
+      "decodedSha256": "1e3675ec10b234c867f9f43376febb209b7fac04f0b8b26af4bbb7957b44fd67",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0251_0.jpg",
+      "file": "4f44552d714538d7b4b9abc9462d21600ad82067394fa343bda3a46775d2e52a.jpg",
+      "sha256": "4f44552d714538d7b4b9abc9462d21600ad82067394fa343bda3a46775d2e52a",
+      "decodedSha256": "6750ea7ae63d5777c78d3531a26f1bc318e59770fc56b0f27e564b426d26b3bd",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0012_0.jpg",
+      "file": "b9214934e6a8f67210c8a00d3d1d05b6692b4de73fdca738542a0d0872901846.jpg",
+      "sha256": "b9214934e6a8f67210c8a00d3d1d05b6692b4de73fdca738542a0d0872901846",
+      "decodedSha256": "488a841fa14c56a9aa8ac4162a0a9d9ec1198093b3d6b6d9acc880749b5aec72",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0009_0.jpg",
+      "file": "16c2f5e65cfc54ad59f9ce6d7ccf1a5ade2b2e4fb9b19e349ce45cedd201e288.jpg",
+      "sha256": "16c2f5e65cfc54ad59f9ce6d7ccf1a5ade2b2e4fb9b19e349ce45cedd201e288",
+      "decodedSha256": "7b467db5278019d5ee4f9a08ead894011a0ad168be96a0120cb3549fe82ace6d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0038_0.jpg",
+      "file": "f79bf597b9ba960482b143e2b229c2674b30a6724edb1fe876a83f99790cda66.jpg",
+      "sha256": "f79bf597b9ba960482b143e2b229c2674b30a6724edb1fe876a83f99790cda66",
+      "decodedSha256": "387a8db2dce4a8d4df7e78501aea485891aeff096a2cc804e0ed31e921b426e2",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0275_0.jpg",
+      "file": "60cc7962d08fca44a736c3010a348eb630695a6106a0d3b1d73cfe4237d7b23a.jpg",
+      "sha256": "60cc7962d08fca44a736c3010a348eb630695a6106a0d3b1d73cfe4237d7b23a",
+      "decodedSha256": "cab8a9078cff2cc851844074a5b54aae3495fcc2d84754ae2fe4ce0a9920928d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_1495_0.jpg",
+      "file": "782e56cd35acf72a96b1131a4b87051d6902aaa212200ca9efcd7de17f382ec7.jpg",
+      "sha256": "782e56cd35acf72a96b1131a4b87051d6902aaa212200ca9efcd7de17f382ec7",
+      "decodedSha256": "8688134458fae351bb5405e8bad5e442eab823e547f4322e50261eb9d8758299",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0595_0.jpg",
+      "file": "11c56e276c60231e6465e65ff70f307d8628242fce6e5c671f11266565acb5d1.jpg",
+      "sha256": "11c56e276c60231e6465e65ff70f307d8628242fce6e5c671f11266565acb5d1",
+      "decodedSha256": "a4d9ed895fecb30af562d750f0a95b2acf24ddf6f744fdc674ebe01b208a67cd",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0653_0.jpg",
+      "file": "dd0cffd21226f5fed1b2fa54d522b5147101d959e2b79ec1623b82ddff66281a.jpg",
+      "sha256": "dd0cffd21226f5fed1b2fa54d522b5147101d959e2b79ec1623b82ddff66281a",
+      "decodedSha256": "bc4a9a1985f9ad89660944973a652fe26aa621c125c9908de8fb4dbe43daaf63",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0505_0.jpg",
+      "file": "557a2c72d0943de2d2efcfc7bb8ae8f63a9c7b453b1a48db7a90c980249330e5.jpg",
+      "sha256": "557a2c72d0943de2d2efcfc7bb8ae8f63a9c7b453b1a48db7a90c980249330e5",
+      "decodedSha256": "323f674365a19a115d36e1fea40d69de15f264071300cd4f83b1efb6302354db",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0791_0.jpg",
+      "file": "8ff188d2f4b8c2e4e527da7e2913b6a6cf98a87d1979c4af2c1fbfa8910d8269.jpg",
+      "sha256": "8ff188d2f4b8c2e4e527da7e2913b6a6cf98a87d1979c4af2c1fbfa8910d8269",
+      "decodedSha256": "fbf8868464687ef4b03e0082a7e6360c4f2106353742e807d5398d7591dcea3c",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0197_0.jpg",
+      "file": "92106c50487bd4f7f66624dd98a2d47a5565b53513f2e6b1a1b20afca6c61516.jpg",
+      "sha256": "92106c50487bd4f7f66624dd98a2d47a5565b53513f2e6b1a1b20afca6c61516",
+      "decodedSha256": "07f750332caff6f8ac6ca424c05a160c4049317ca0f7e08b7722606fef4f78b4",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/city_0005_0.jpg",
+      "file": "34d3f656abb76d49fe2b92003741480e862fd96d66340cc40cdf90502a351fcd.jpg",
+      "sha256": "34d3f656abb76d49fe2b92003741480e862fd96d66340cc40cdf90502a351fcd",
+      "decodedSha256": "13d9951098341fd3c8b2ba827c4b93cba5169d3dd8c9dca83b5f957df46000a6",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0851_0.jpg",
+      "file": "7cdd524adea32d9ca8d0f5d7d20c302acc285b489a7bf9ee35dd034b7686dd4f.jpg",
+      "sha256": "7cdd524adea32d9ca8d0f5d7d20c302acc285b489a7bf9ee35dd034b7686dd4f",
+      "decodedSha256": "5f26240d8b9577b2e709563b1af538cce04721364797dd846a6e01415e7923a5",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0607_0.jpg",
+      "file": "1badf50aa2559075c76be0ecbc236f2184b8dc7b0e23da180834b46e3cff760f.jpg",
+      "sha256": "1badf50aa2559075c76be0ecbc236f2184b8dc7b0e23da180834b46e3cff760f",
+      "decodedSha256": "1f6382addd4b849207cf238ad5ac47ed84bfefb24755fe2d053084d11600e8e1",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0700_0.jpg",
+      "file": "29b30f2fda5cbdbab12d10f54a293e316c7d53db5590fc66ef577a8dfbb0a7f5.jpg",
+      "sha256": "29b30f2fda5cbdbab12d10f54a293e316c7d53db5590fc66ef577a8dfbb0a7f5",
+      "decodedSha256": "669b8bb0a2979131c2d560f67953853935513acfb451badb7d409b5084885a95",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0182_0.jpg",
+      "file": "2fa2973daa1e5270451057669cfed908ef8668237824e24a6a20c09d5177c9d8.jpg",
+      "sha256": "2fa2973daa1e5270451057669cfed908ef8668237824e24a6a20c09d5177c9d8",
+      "decodedSha256": "788e61bc20ef7c8656164bcd817bcb59ae910fc0fed1aeadec810ee39f23a06d",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0041_0.jpg",
+      "file": "d840ddeb2fc101b845d677bc1363b705681db20a911a463b397b50dd49a2bd3f.jpg",
+      "sha256": "d840ddeb2fc101b845d677bc1363b705681db20a911a463b397b50dd49a2bd3f",
+      "decodedSha256": "6fbb809a2d8b0596a0c4199da331945fb587486ea8ec2fec9c04cbba7c6435e2",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_1484_0.jpg",
+      "file": "ef8522726e55bc2d892da38af2b54854aae6b9e44eea186e0e1f7261cf5ad92a.jpg",
+      "sha256": "ef8522726e55bc2d892da38af2b54854aae6b9e44eea186e0e1f7261cf5ad92a",
+      "decodedSha256": "ced59cccc490c06c3f85bc5b23effeef97c16cbea7855061cf7315f4980a4fdd",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0260_0.jpg",
+      "file": "5aadbf84766a684a76df247c37f4c7fa9de61c6cfef4179af443791973675af1.jpg",
+      "sha256": "5aadbf84766a684a76df247c37f4c7fa9de61c6cfef4179af443791973675af1",
+      "decodedSha256": "cea67cfecae647f55baf62120a5b82a24e09ac56407e016fee16f1cb58bacf27",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0231_0.jpg",
+      "file": "347f679105076a77e146b7c1964d0ea5a8267a1fe9aecc6aac850de7da21b195.jpg",
+      "sha256": "347f679105076a77e146b7c1964d0ea5a8267a1fe9aecc6aac850de7da21b195",
+      "decodedSha256": "ee6aec5c3b9e465b91995f83e9c6ab860b0c3635e5f145a09f35387d6fc875d8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/desert_0017_0.jpg",
+      "file": "475d8404a042d402790f398c6820b33239a03fe59eebca7e58005fb5ac3c6552.jpg",
+      "sha256": "475d8404a042d402790f398c6820b33239a03fe59eebca7e58005fb5ac3c6552",
+      "decodedSha256": "05ecce09af8c0d42fca21fbe8c4e0c177a7f3ce3f5a93383b870af521202cf76",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0469_0.jpg",
+      "file": "74732d35f48a71aa5c196856fb2d6b9db77f2015c16c57c1b1b69343d6501b9f.jpg",
+      "sha256": "74732d35f48a71aa5c196856fb2d6b9db77f2015c16c57c1b1b69343d6501b9f",
+      "decodedSha256": "4cef085da2c08580fe8d74cb282f6d04040bda63bd14321e58075d3c369a1ca8",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    },
+    {
+      "source": "train/general_0470_0.jpg",
+      "file": "b180f28044ab80c110ae84182b0674a1d3be53bfa34997cad2d036cd1a7a7985.jpg",
+      "sha256": "b180f28044ab80c110ae84182b0674a1d3be53bfa34997cad2d036cd1a7a7985",
+      "decodedSha256": "a9628f27f006f1b538bdecaee3404de4bba8101b11c26109adf852ed309497af",
+      "split": "train_negative",
+      "label": 0,
+      "labelSource": "Publisher filename clean/dirty class; not a positive stain mask."
+    }
+  ],
+  "excluded": [],
+  "scope": "Fresh image-label holdout and weak clean-negative training masks. Same-site independence and publisher label correctness are not independently established.",
+  "fingerprint": "124347b55d433a12d666f7c39cf4c9a314dc77d5049f3f6b0043601a3cb5d33c"
+}

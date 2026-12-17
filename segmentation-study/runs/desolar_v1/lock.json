@@ -1,0 +1,9 @@
+{
+  "protocolSha256": "18dedd1f5efbd9ca8849f968dface378c834d7a344ecc33a4e24ee60b31828a3",
+  "manifestFingerprint": "5db06bb5b13bb646c61f660ff7a50d362760dc99679878fccddfdedd6c7f16f5",
+  "counts": {
+    "train": 1180,
+    "val": 323,
+    "test": 628
+  }
+}

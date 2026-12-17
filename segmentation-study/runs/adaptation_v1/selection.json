@@ -1,0 +1,17 @@
+{
+  "selectedEpoch": 0,
+  "validation": {
+    "epoch": 0,
+    "loss": null,
+    "sourceValidationDice": 0.7347336402642276,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": true
+  },
+  "selectionData": "Validation only; see protocol.json"
+}

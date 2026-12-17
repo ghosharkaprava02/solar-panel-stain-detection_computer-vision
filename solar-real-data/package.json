@@ -1,0 +1,19 @@
+{
+  "name": "solar-real-data-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "acquire": "node acquire-data.mjs",
+    "prepare:detection": "node prepare-detection.mjs",
+    "compare": "node compare-detection.mjs",
+    "detect": "node detect.mjs",
+    "prepare": "node prepare.mjs",
+    "baseline": "node baseline.mjs",
+    "propose": "node propose.mjs",
+    "review": "node server.mjs",
+    "status": "node status.mjs",
+    "test": "node --test"
+  }
+}

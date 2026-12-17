@@ -1,0 +1,76 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "characters": 2059,
+      "outOfMargins": 0
+    },
+    {
+      "page": 2,
+      "characters": 2226,
+      "outOfMargins": 0
+    },
+    {
+      "page": 3,
+      "characters": 2822,
+      "outOfMargins": 0
+    },
+    {
+      "page": 4,
+      "characters": 2547,
+      "outOfMargins": 0
+    },
+    {
+      "page": 5,
+      "characters": 1339,
+      "outOfMargins": 0
+    },
+    {
+      "page": 6,
+      "characters": 2529,
+      "outOfMargins": 0
+    },
+    {
+      "page": 7,
+      "characters": 1783,
+      "outOfMargins": 0
+    },
+    {
+      "page": 8,
+      "characters": 1833,
+      "outOfMargins": 0
+    },
+    {
+      "page": 9,
+      "characters": 2472,
+      "outOfMargins": 0
+    },
+    {
+      "page": 10,
+      "characters": 2480,
+      "outOfMargins": 0
+    },
+    {
+      "page": 11,
+      "characters": 2807,
+      "outOfMargins": 0
+    },
+    {
+      "page": 12,
+      "characters": 3044,
+      "outOfMargins": 0
+    },
+    {
+      "page": 13,
+      "characters": 2421,
+      "outOfMargins": 0
+    },
+    {
+      "page": 14,
+      "characters": 2420,
+      "outOfMargins": 0
+    }
+  ],
+  "textMarginCheck": "passed",
+  "rendering": "Poppler PNG review required in addition to this check"
+}

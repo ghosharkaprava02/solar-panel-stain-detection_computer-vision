@@ -1,0 +1,17 @@
+{
+  "key": "segformer_b0_bce_dice",
+  "model": "segformer_b0",
+  "objective": "bce_dice",
+  "seed": 42,
+  "inputSize": 192,
+  "checkpoint": "runs/desolar_v1/segformer_b0_bce_dice/best.pt",
+  "checkpointSha256": "f2218618a5e99da30255dfb027217d5daa187ac8dc1a339445b74e69586fc8e0",
+  "trainingSeconds": 30563.04788160324,
+  "threshold": 0.6,
+  "categoryMacroCoverageMAE_PP": 0.5499973827320632,
+  "categoryMacroDice": 0.8230024450940097,
+  "coverageMAE_PP": 0.6731923692131992,
+  "meanDice": 0.7817388699883147,
+  "eligible": true,
+  "epoch": 6
+}

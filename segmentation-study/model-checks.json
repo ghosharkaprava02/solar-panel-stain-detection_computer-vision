@@ -1,0 +1,32 @@
+[
+  {
+    "name": "unet_resnet34",
+    "shape": [
+      2,
+      1,
+      128,
+      128
+    ],
+    "parameters": 24436369
+  },
+  {
+    "name": "segformer_b0",
+    "shape": [
+      2,
+      1,
+      128,
+      128
+    ],
+    "parameters": 3451361
+  },
+  {
+    "name": "upernet_convnextv2_atto",
+    "shape": [
+      2,
+      1,
+      128,
+      128
+    ],
+    "parameters": 5581497
+  }
+]

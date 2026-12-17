@@ -1,0 +1,86 @@
+[
+  {
+    "part": "ppt/notesSlides/notesSlide1.xml",
+    "textRuns": 10,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide2.xml",
+    "textRuns": 8,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide3.xml",
+    "textRuns": 14,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide4.xml",
+    "textRuns": 9,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide5.xml",
+    "textRuns": 10,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide6.xml",
+    "textRuns": 11,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide7.xml",
+    "textRuns": 10,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide8.xml",
+    "textRuns": 8,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide9.xml",
+    "textRuns": 10,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide10.xml",
+    "textRuns": 9,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide11.xml",
+    "textRuns": 10,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide12.xml",
+    "textRuns": 10,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide13.xml",
+    "textRuns": 9,
+    "hasNotes": true,
+    "hasSources": true
+  },
+  {
+    "part": "ppt/notesSlides/notesSlide14.xml",
+    "textRuns": 9,
+    "hasNotes": true,
+    "hasSources": true
+  }
+]

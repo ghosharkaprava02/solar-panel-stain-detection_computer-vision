@@ -1,0 +1,14 @@
+{
+  "model": "segformer_b0",
+  "seed": 2026,
+  "checkpoint": "runs/soilingnet_v1/segformer_b0_seed2026/best.pt",
+  "inputSize": 192,
+  "threshold": 0.5,
+  "coverageMAE_PP": 0.7093641493055556,
+  "meanDice": 0.6548110156574855,
+  "eligible": true,
+  "epoch": 12,
+  "trainingSeconds": 162.72921323776245,
+  "historyEpochs": 12,
+  "checkpointSha256": "241b10bed0d6027dd0049d74510ff72899213eefad800d03c4d02cc5d7378963"
+}

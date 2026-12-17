@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "status": "passed",
+  "studyStarted": "2026-12-13",
+  "scope": "Existing-mask real-UAV panel-crop research extension. Local portable same-environment check, not a fresh-machine installation or unseen-site certification.",
+  "selectedKey": "segformer_b0_bce_dice_area",
+  "validationOnlySelection": "All choices and guards use validation only, frozen before target test predictions.",
+  "globalPromotionAccepted": false,
+  "checks": {
+    "regression": {
+      "methods": 16,
+      "log": "real-data-regression-tests.log"
+    },
+    "sourceAndUAVScience": {
+      "methods": 10,
+      "log": "real-data-science-tests.log"
+    },
+    "frozenRestoration": {
+      "methods": 2,
+      "log": "frozen-restoration-tests.log",
+      "elapsedWarning": "Host interruption inflates recorded wall-clock seconds."
+    },
+    "javascript": {
+      "tests": 8,
+      "log": "real-data-js-tests.log"
+    },
+    "mainApplication": {
+      "methods": 12,
+      "log": "real-data-api-tests.log"
+    },
+    "smoke": {
+      "checks": 6,
+      "log": "real-data-smoke-tests.log"
+    },
+    "idleConnection": {
+      "log": "real-data-idle-test.log"
+    },
+    "portableCopyAPI": {
+      "methods": 12,
+      "port": 4181,
+      "log": "real-data-package-api-tests.log",
+      "freshDependencyInstallExercised": false
+    },
+    "nativeDeployment": {
+      "n": 628,
+      "maximumPixelDifference": 0,
+      "log": "runs/desolar_v1/deployment-verification.json"
+    },
+    "priorModelPreservation": {
+      "artifacts": 6,
+      "record": "submission/real-data-model-preservation.json"
+    },
+    "presentation": {
+      "slides": 14,
+      "visualReview": "All14 final slide renders inspected individually. No clipped text, unintended overlaps or unsupported accuracy claims observed.",
+      "nativeTables": 4,
+      "nativeNotes": "All14 have Notes and Sources. Saved structure inspected.",
+      "record": "output/guide-review-build/validation.json",
+      "nativePowerPointApplicationInspection": false
+    },
+    "PDF": {
+      "realDataAddendumPages": 8,
+      "guideExplanationPages": 10,
+      "visualReview": "Every final page rendered with Poppler and inspected individually, including final layout repairs."
+    }
+  },
+  "browserVerification": [
+    "Reloaded original saved assessment and verified new controls appear.",
+    "Try real UAV panel selects the research profile. Same fixed Dirt crop gives14.84% versus18.94% author reference;4.10pp error.",
+    "Orientation range14.02\u201314.84%, spread0.81pp, with explicit sensitivity-not-confidence wording.",
+    "Same crop using Balanced gives66.49% versus18.94%, error47.55pp, with orientation review warning.",
+    "Evidence includes seven frozen target systems and preserves the original four-model comparison and limits.",
+    "Returned to the new UAV result and left the main application running."
+  ],
+  "limitations": [
+    "Assessment crops use author validity geometry and can omit edge deposits; one test case loses all source-positive pixels.",
+    "Approximate groups reduce detected leakage but do not establish independent flights, configurations, panels or sites.",
+    "Area-aware objective does not consistently outperform standard loss on test. Validation selection remains unchanged.",
+    "Earlier Balanced full-cohort score counts forced-rule masks;578/628 would be withheld by current reporting policy. It is not selective reportable accuracy.",
+    "Target model fails sourceDiceGuard and publisherClassGuard, remains optional research.",
+    "SoilingNet shares DeepSolarEye controlled setup with earlier source data and has only three test dates.",
+    "Original full corpora omitted from compact package. Frozen restoration requires public downloads.",
+    "Observed host pauses and runtime replacements invalidate wall-clock efficiency comparisons.",
+    "An initial local server test failed due to sandbox network isolation. The reachable local server passed the full rerun; initial log retained.",
+    "Live Spaces slide editor failed with process-is-not-defined errors, so the verified local PowerPoint is the deliverable."
+  ]
+}

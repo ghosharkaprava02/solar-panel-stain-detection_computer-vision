@@ -1,0 +1,1299 @@
+{
+  "date": "2026-12-13",
+  "source": "https://github.com/ThomasGust/SoilingNet",
+  "commit": "87c4ed6b15db011f61a3b61f53236a4f973888fd",
+  "originalPairs": 184,
+  "upstreamStatement": "184 original images hand annotated by the dataset author; 1104 augmented copies are NOT counted as originals or downloaded.",
+  "scope": "Real-camera controlled-deposition DeepSolarEye photographs; not naturally accumulated multi-site field soiling. Shared original source with Translucent demands leakage audit.",
+  "rights": "Public repository has no explicit dataset licence identified. Local academic analysis only; do not silently relicense or bundle original image/mask files for public redistribution. Original DeepSolarEye terms remain applicable.",
+  "records": [
+    {
+      "id": "solar_Fri_Jun_16_10__0__11_2017_L_0.906153208302_I_0.321592156863",
+      "image": "images/solar_Fri_Jun_16_10__0__11_2017_L_0.906153208302_I_0.321592156863.png",
+      "label": "labels/solar_Fri_Jun_16_10__0__11_2017_L_0.906153208302_I_0.321592156863_label_ground-truth.png",
+      "imageSha256": "bfd08a5e2f46dca9372c4f0a1f274998bbb5632ec3fc113a00e22e885edb9874",
+      "labelSha256": "c1aa31865ee99165f0f0e2989ce203cf64bf228bebd945a6febb005a747f6e04"
+    },
+    {
+      "id": "solar_Fri_Jun_16_10__33__57_2017_L_0.856737696408_I_0.619458823529",
+      "image": "images/solar_Fri_Jun_16_10__33__57_2017_L_0.856737696408_I_0.619458823529.png",
+      "label": "labels/solar_Fri_Jun_16_10__33__57_2017_L_0.856737696408_I_0.619458823529_label_ground-truth.png",
+      "imageSha256": "947dfc79b75b323260deda858c123739316f5a000b95edeffcb92a81652ac8db",
+      "labelSha256": "4fbaf20b80a52b9d03a4c2d4fb1f70fdd5ca7dcaf38134e6f4a153608cb1e687"
+    },
+    {
+      "id": "solar_Fri_Jun_16_10__57__53_2017_L_0.874960886163_I_0.250650980392",
+      "image": "images/solar_Fri_Jun_16_10__57__53_2017_L_0.874960886163_I_0.250650980392.png",
+      "label": "labels/solar_Fri_Jun_16_10__57__53_2017_L_0.874960886163_I_0.250650980392_label_ground-truth.png",
+      "imageSha256": "cc2f22176ea04fab36b8552c743771298b8f440c856b9caef60d4b3799bb86a8",
+      "labelSha256": "fcffb950a7b79bb58559be9f4ab15ade0648dadb3059a54feceee3c31919b737"
+    },
+    {
+      "id": "solar_Fri_Jun_16_11__27__21_2017_L_0.636187538114_I_0.655929411765",
+      "image": "images/solar_Fri_Jun_16_11__27__21_2017_L_0.636187538114_I_0.655929411765.png",
+      "label": "labels/solar_Fri_Jun_16_11__27__21_2017_L_0.636187538114_I_0.655929411765_label_ground-truth.png",
+      "imageSha256": "6cf77a0bbfaf92771e358f97fba44d8e7e72fdca806ea71648313ce3a79e4eaf",
+      "labelSha256": "0e31ccc3a6b639ba674a29f19cd74743a5dcfa7e9b796e3a96f45b550fa3a1ac"
+    },
+    {
+      "id": "solar_Fri_Jun_16_11__50__26_2017_L_0.512844404605_I_0.66497254902",
+      "image": "images/solar_Fri_Jun_16_11__50__26_2017_L_0.512844404605_I_0.66497254902.png",
+      "label": "labels/solar_Fri_Jun_16_11__50__26_2017_L_0.512844404605_I_0.66497254902_label_ground-truth.png",
+      "imageSha256": "0ea27f20d3869bf970c27ff5dcb861c0fb8fc16c54ffd814a2955cf1e01a24ad",
+      "labelSha256": "91e5078a04ba707cb4befe5dfdd8c56ad4fe01d775b3de5168e403b48426349d"
+    },
+    {
+      "id": "solar_Fri_Jun_16_12__1__49_2017_L_0.546425802005_I_0.273090196078",
+      "image": "images/solar_Fri_Jun_16_12__1__49_2017_L_0.546425802005_I_0.273090196078.png",
+      "label": "labels/solar_Fri_Jun_16_12__1__49_2017_L_0.546425802005_I_0.273090196078_label_ground-truth.png",
+      "imageSha256": "7e9a9cbf8b2d425c975eb21aafe1e8c695ab9042b4d4bfc4e1e5730f8cbbb8a6",
+      "labelSha256": "2507f40b1cbc6c6b98ebdaae953b6e77abe7b72c4e89243fa3844835e9ccd10f"
+    },
+    {
+      "id": "solar_Fri_Jun_16_12__43__15_2017_L_0.364883933265_I_0.425211764706",
+      "image": "images/solar_Fri_Jun_16_12__43__15_2017_L_0.364883933265_I_0.425211764706.png",
+      "label": "labels/solar_Fri_Jun_16_12__43__15_2017_L_0.364883933265_I_0.425211764706_label_ground-truth.png",
+      "imageSha256": "23a065d318f875aaec0c043ec8efdee9a8c4a1556939275508f0f9237902dc66",
+      "labelSha256": "1efbb4209cf62e764df31276d262587dff17c1ed206ad88fe1b68d24f6d28246"
+    },
+    {
+      "id": "solar_Fri_Jun_16_13__12__3_2017_L_0.553443921186_I_0.53877254902",
+      "image": "images/solar_Fri_Jun_16_13__12__3_2017_L_0.553443921186_I_0.53877254902.png",
+      "label": "labels/solar_Fri_Jun_16_13__12__3_2017_L_0.553443921186_I_0.53877254902_label_ground-truth.png",
+      "imageSha256": "1d248c68cc0bf908fbdb0619ef4319aa3ece456427abadd568cbec8fb391477b",
+      "labelSha256": "b24bb69dec89244af49fe2d3b0585571720c025eb86b3b4eb3181b8a07489a50"
+    },
+    {
+      "id": "solar_Fri_Jun_16_13__36__9_2017_L_0.509375141192_I_0.347184313725",
+      "image": "images/solar_Fri_Jun_16_13__36__9_2017_L_0.509375141192_I_0.347184313725.png",
+      "label": "labels/solar_Fri_Jun_16_13__36__9_2017_L_0.509375141192_I_0.347184313725_label_ground-truth.png",
+      "imageSha256": "1b03dbb15ffb22b83b681ebcab2c8a4ceb22aa422ce94acd033746afe66c7b69",
+      "labelSha256": "7a0af55b7c7c9fc452c93a701b051a4183c11837cd12f8bddd44b5336e2080c6"
+    },
+    {
+      "id": "solar_Fri_Jun_16_13__5__9_2017_L_0.504762671698_I_0.34088627451",
+      "image": "images/solar_Fri_Jun_16_13__5__9_2017_L_0.504762671698_I_0.34088627451.png",
+      "label": "labels/solar_Fri_Jun_16_13__5__9_2017_L_0.504762671698_I_0.34088627451_label_ground-truth.png",
+      "imageSha256": "47b48575ba0cf5eabfde4e365dab039200c4d73812419c780d3bb7895d3c7db4",
+      "labelSha256": "a5255fd70ae79f7d8305f34f3028c55551deb73905371f731c4db73f4e091295"
+    },
+    {
+      "id": "solar_Fri_Jun_16_14__48__29_2017_L_0.079337401918_I_0.0359843137255",
+      "image": "images/solar_Fri_Jun_16_14__48__29_2017_L_0.079337401918_I_0.0359843137255.png",
+      "label": "labels/solar_Fri_Jun_16_14__48__29_2017_L_0.079337401918_I_0.0359843137255_label_ground-truth.png",
+      "imageSha256": "e3716594a80eeaabf1d5c0605d8f21bf050c510b00d8d69796462330748b8bed",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Fri_Jun_16_6__0__25_2017_L_0.0901960784314_I_0.003",
+      "image": "images/solar_Fri_Jun_16_6__0__25_2017_L_0.0901960784314_I_0.003.png",
+      "label": "labels/solar_Fri_Jun_16_6__0__25_2017_L_0.0901960784314_I_0.003_label_ground-truth.png",
+      "imageSha256": "8827e0c62b2ef487e3ebef627be702d353ed580fdaed5877961006273d4d2950",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Fri_Jun_16_8__22__27_2017_L_0.00726054174811_I_0.112345098039",
+      "image": "images/solar_Fri_Jun_16_8__22__27_2017_L_0.00726054174811_I_0.112345098039.png",
+      "label": "labels/solar_Fri_Jun_16_8__22__27_2017_L_0.00726054174811_I_0.112345098039_label_ground-truth.png",
+      "imageSha256": "914072195cc92599ba8a1583bd6375e7b3300c64f6dfd7023bc6357aced857cd",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Fri_Jun_16_9__30__11_2017_L_0.002384170609_I_0.208894117647",
+      "image": "images/solar_Fri_Jun_16_9__30__11_2017_L_0.002384170609_I_0.208894117647.png",
+      "label": "labels/solar_Fri_Jun_16_9__30__11_2017_L_0.002384170609_I_0.208894117647_label_ground-truth.png",
+      "imageSha256": "5743b4558812f8ec0da9d0710534b0ae64695c01012fcaaf3dcd0a9d4d0d86a7",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Fri_Jun_23_10__0__40_2017_L_0.966138974122_I_0.288839215686",
+      "image": "images/solar_Fri_Jun_23_10__0__40_2017_L_0.966138974122_I_0.288839215686.png",
+      "label": "labels/solar_Fri_Jun_23_10__0__40_2017_L_0.966138974122_I_0.288839215686_label_ground-truth.png",
+      "imageSha256": "f32e8c1800c348b1b8852bbab4e6d9880cdc15095bc563a0dc43ad0141d5ea6a",
+      "labelSha256": "e6fdd18ab0feb9e027e26460d14ba85eecbe6b6ab2709b18e88b1967abbf6f73"
+    },
+    {
+      "id": "solar_Fri_Jun_23_14__15__18_2017_L_0.843269097463_I_0.169717647059",
+      "image": "images/solar_Fri_Jun_23_14__15__18_2017_L_0.843269097463_I_0.169717647059.png",
+      "label": "labels/solar_Fri_Jun_23_14__15__18_2017_L_0.843269097463_I_0.169717647059_label_ground-truth.png",
+      "imageSha256": "5a1f5095cccfcd53f90b1afa25333fd3c431b2e7a6f5d50df59b920a0fe8e6a7",
+      "labelSha256": "1431ff11d9570725efeb2568e2db0037de548d29db0112d075457da4f954e555"
+    },
+    {
+      "id": "solar_Fri_Jun_23_14__41__20_2017_L_0.815972469751_I_0.605109803922",
+      "image": "images/solar_Fri_Jun_23_14__41__20_2017_L_0.815972469751_I_0.605109803922.png",
+      "label": "labels/solar_Fri_Jun_23_14__41__20_2017_L_0.815972469751_I_0.605109803922_label_ground-truth.png",
+      "imageSha256": "ebddb44e23852d60173dfb8517037a914584a7417ce3e8540e2637248cc82d7e",
+      "labelSha256": "67b639422a113cf34d6f3db71e2cf0a7aae5adb700d31dfda9e96fd7a3c2779f"
+    },
+    {
+      "id": "solar_Fri_Jun_23_15__14__11_2017_L_0.817541472395_I_0.587917647059",
+      "image": "images/solar_Fri_Jun_23_15__14__11_2017_L_0.817541472395_I_0.587917647059.png",
+      "label": "labels/solar_Fri_Jun_23_15__14__11_2017_L_0.817541472395_I_0.587917647059_label_ground-truth.png",
+      "imageSha256": "d0c402f74d43a82e893fb44af5c627b952c7a722076ecbfd3efd5c4da834c254",
+      "labelSha256": "0d82c44bfef6546d7b2816fea639c6396d0e1193d4fdc2f968a928b37c5fd69c"
+    },
+    {
+      "id": "solar_Fri_Jun_23_15__38__11_2017_L_0.822215985281_I_0.503011764706",
+      "image": "images/solar_Fri_Jun_23_15__38__11_2017_L_0.822215985281_I_0.503011764706.png",
+      "label": "labels/solar_Fri_Jun_23_15__38__11_2017_L_0.822215985281_I_0.503011764706_label_ground-truth.png",
+      "imageSha256": "6ff0854aec5a3e5bfef424a6820a9f5ce98638566c0a718f02c29c94a573f0fe",
+      "labelSha256": "d2e18766b1939fc7a77cd9bf0cab45d380479e16d29a74aa45a79d64d75ce878"
+    },
+    {
+      "id": "solar_Fri_Jun_23_16__24__16_2017_L_0.290303425471_I_0.336807843137",
+      "image": "images/solar_Fri_Jun_23_16__24__16_2017_L_0.290303425471_I_0.336807843137.png",
+      "label": "labels/solar_Fri_Jun_23_16__24__16_2017_L_0.290303425471_I_0.336807843137_label_ground-truth.png",
+      "imageSha256": "f3fd1c4ab69aefff47d415cc28e3ebc30f3e682d4d6b202cca6f18e6a1b98c51",
+      "labelSha256": "109fd143253fdb6c8f0e700a56f411b3438633c60fe2e31d711eb3fd205c3ffa"
+    },
+    {
+      "id": "solar_Fri_Jun_23_16__50__3_2017_L_0.291980350109_I_0.257847058824",
+      "image": "images/solar_Fri_Jun_23_16__50__3_2017_L_0.291980350109_I_0.257847058824.png",
+      "label": "labels/solar_Fri_Jun_23_16__50__3_2017_L_0.291980350109_I_0.257847058824_label_ground-truth.png",
+      "imageSha256": "be0591ff6d827e257a2801ebfe19cd776a59f854d41ef60247e4887b23033b42",
+      "labelSha256": "c930e91c381ca727268e4ac6349a8438ccb4322c628edeeb1f27c33857641332"
+    },
+    {
+      "id": "solar_Fri_Jun_23_17__23__20_2017_L_0.270772181697_I_0.134937254902",
+      "image": "images/solar_Fri_Jun_23_17__23__20_2017_L_0.270772181697_I_0.134937254902.png",
+      "label": "labels/solar_Fri_Jun_23_17__23__20_2017_L_0.270772181697_I_0.134937254902_label_ground-truth.png",
+      "imageSha256": "f156119df020ce63038e86a6bb57944e2d53ccb02c0ed0bc162c6f126503e463",
+      "labelSha256": "70345ab1ee0cc5d81861bd5873ab8e4058e5a9fb500a8e2e45a7603b48633d39"
+    },
+    {
+      "id": "solar_Fri_Jun_23_6__11__9_2017_L_0.447817836812_I_0.0062",
+      "image": "images/solar_Fri_Jun_23_6__11__9_2017_L_0.447817836812_I_0.0062.png",
+      "label": "labels/solar_Fri_Jun_23_6__11__9_2017_L_0.447817836812_I_0.0062_label_ground-truth.png",
+      "imageSha256": "32fa1e1dcea2805db3c2ca00f7f5b8d4ee6805796c2f73a3c3cea18c88dfabf6",
+      "labelSha256": "a143581ca6764a59c2d961c6d7e7d4a1a351a63ab0670b57a3266e75d6a47690"
+    },
+    {
+      "id": "solar_Fri_Jun_23_6__37__21_2017_L_0.568657478305_I_0.0307294117647",
+      "image": "images/solar_Fri_Jun_23_6__37__21_2017_L_0.568657478305_I_0.0307294117647.png",
+      "label": "labels/solar_Fri_Jun_23_6__37__21_2017_L_0.568657478305_I_0.0307294117647_label_ground-truth.png",
+      "imageSha256": "7a57bc7bde9fd68fc008165b4261337d1110897ae09221b32d899b4273cf11cc",
+      "labelSha256": "7c71393922ccdb73ac7222881ceeb727cabd34be205112a380bc1b244d462714"
+    },
+    {
+      "id": "solar_Fri_Jun_23_7__0__40_2017_L_0.650279489752_I_0.0547215686275",
+      "image": "images/solar_Fri_Jun_23_7__0__40_2017_L_0.650279489752_I_0.0547215686275.png",
+      "label": "labels/solar_Fri_Jun_23_7__0__40_2017_L_0.650279489752_I_0.0547215686275_label_ground-truth.png",
+      "imageSha256": "164045fb31eb229a870d0eeb518cdd7c03eafdbdaf418b99b93ffd57456080fc",
+      "labelSha256": "9c400bfa23295bf718700bdab32ff8c169354c2cd539b047181de91d7d53f284"
+    },
+    {
+      "id": "solar_Fri_Jun_23_9__36__50_2017_L_0.00939545785177_I_0.19408627451",
+      "image": "images/solar_Fri_Jun_23_9__36__50_2017_L_0.00939545785177_I_0.19408627451.png",
+      "label": "labels/solar_Fri_Jun_23_9__36__50_2017_L_0.00939545785177_I_0.19408627451_label_ground-truth.png",
+      "imageSha256": "9ef49a5d5809213355b2c9c920b1532c5fcec441b029c22e99dd66a4f64e3837",
+      "labelSha256": "94986c04e7aa86391c17895dd3b099de8407489cda27d1e16f3998f46ed9b028"
+    },
+    {
+      "id": "solar_Fri_Jun_30_10__37__46_2017_L_0.763547377372_I_0.433482352941",
+      "image": "images/solar_Fri_Jun_30_10__37__46_2017_L_0.763547377372_I_0.433482352941.png",
+      "label": "labels/solar_Fri_Jun_30_10__37__46_2017_L_0.763547377372_I_0.433482352941_label_ground-truth.png",
+      "imageSha256": "fe90e49cccbdfd2f7fdfb319ead8bb2e874d42abe088578c0def909ae2c0cd9c",
+      "labelSha256": "d628c9e44302ad54bedbc0c34424eb2c9e6a79e7d7c5c8557ed39eb10369ea4a"
+    },
+    {
+      "id": "solar_Fri_Jun_30_11__29__55_2017_L_0.794486215539_I_0.305117647059",
+      "image": "images/solar_Fri_Jun_30_11__29__55_2017_L_0.794486215539_I_0.305117647059.png",
+      "label": "labels/solar_Fri_Jun_30_11__29__55_2017_L_0.794486215539_I_0.305117647059_label_ground-truth.png",
+      "imageSha256": "7454322795b0dddc448c2d8e51970f7ffc8d1bc1112d15a609411db278a3a768",
+      "labelSha256": "6f5f9ae56a4b953793916a6db6c48aeeb78e4e5babca092c4b2d337e2b2c14bd"
+    },
+    {
+      "id": "solar_Fri_Jun_30_11__9__6_2017_L_0.764405500734_I_0.67042745098",
+      "image": "images/solar_Fri_Jun_30_11__9__6_2017_L_0.764405500734_I_0.67042745098.png",
+      "label": "labels/solar_Fri_Jun_30_11__9__6_2017_L_0.764405500734_I_0.67042745098_label_ground-truth.png",
+      "imageSha256": "88228f159479dc1aabfd54510104d77050a479fe9072e791ea33e95222003cc0",
+      "labelSha256": "d7565ae48a1748e1656fdd6d298a2d27bd2a171015b077e62b458bd5d952ccfc"
+    },
+    {
+      "id": "solar_Fri_Jun_30_13__14__57_2017_L_0.800267686981_I_0.269556862745",
+      "image": "images/solar_Fri_Jun_30_13__14__57_2017_L_0.800267686981_I_0.269556862745.png",
+      "label": "labels/solar_Fri_Jun_30_13__14__57_2017_L_0.800267686981_I_0.269556862745_label_ground-truth.png",
+      "imageSha256": "37e4d848c9c9f54356ba79c69b7c793d1c57d2a841625a4989f8ae240f5c4fce",
+      "labelSha256": "b6230d32a9ec32be8eb0bdb47dd6b1444d723e5b82678a536bf883fa8365ac5c"
+    },
+    {
+      "id": "solar_Fri_Jun_30_15__14__17_2017_L_0.537256264385_I_0.451509803922",
+      "image": "images/solar_Fri_Jun_30_15__14__17_2017_L_0.537256264385_I_0.451509803922.png",
+      "label": "labels/solar_Fri_Jun_30_15__14__17_2017_L_0.537256264385_I_0.451509803922_label_ground-truth.png",
+      "imageSha256": "2832d09a6c0751639c525041022083c0d6a6b7e8ae887562cfb49d68460dccd4",
+      "labelSha256": "c3a2cc90326d6f19f33edee4a7cf626978c213f45320fdcb31581f7381b41662"
+    },
+    {
+      "id": "solar_Fri_Jun_30_15__5__37_2017_L_0.535254435183_I_0.483654901961",
+      "image": "images/solar_Fri_Jun_30_15__5__37_2017_L_0.535254435183_I_0.483654901961.png",
+      "label": "labels/solar_Fri_Jun_30_15__5__37_2017_L_0.535254435183_I_0.483654901961_label_ground-truth.png",
+      "imageSha256": "6999ee7b910896f4979939e9107230409d5f1ac00529cb849cff42d36436dd6f",
+      "labelSha256": "464932357538fe69f202b971a9967e021ef1215bed07b2577250353bbe657566"
+    },
+    {
+      "id": "solar_Mon_Jun_26_10__15__17_2017_L_0.0405418037691_I_0.41951372549",
+      "image": "images/solar_Mon_Jun_26_10__15__17_2017_L_0.0405418037691_I_0.41951372549.png",
+      "label": "labels/solar_Mon_Jun_26_10__15__17_2017_L_0.0405418037691_I_0.41951372549_label_ground-truth.png",
+      "imageSha256": "d69e4f8364ed9a4e1c0fafada7b74960c82c78847fe6a84feca56b0e3f4c4743",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_10__57__59_2017_L_0.0265238678091_I_0.320392156863",
+      "image": "images/solar_Mon_Jun_26_10__57__59_2017_L_0.0265238678091_I_0.320392156863.png",
+      "label": "labels/solar_Mon_Jun_26_10__57__59_2017_L_0.0265238678091_I_0.320392156863_label_ground-truth.png",
+      "imageSha256": "e488cfb67ec3119ae148cf40f0e11d2c045bcac4cbc366a60a95bca4fe35801e",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_11__38__30_2017_L_0.178881819694_I_0.754447058824",
+      "image": "images/solar_Mon_Jun_26_11__38__30_2017_L_0.178881819694_I_0.754447058824.png",
+      "label": "labels/solar_Mon_Jun_26_11__38__30_2017_L_0.178881819694_I_0.754447058824_label_ground-truth.png",
+      "imageSha256": "7d24473642bca7895e38837d382a2916ae66fa5d2385c562add67d83557500ce",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_12__31__28_2017_L_0.051738849208_I_0.569905882353",
+      "image": "images/solar_Mon_Jun_26_12__31__28_2017_L_0.051738849208_I_0.569905882353.png",
+      "label": "labels/solar_Mon_Jun_26_12__31__28_2017_L_0.051738849208_I_0.569905882353_label_ground-truth.png",
+      "imageSha256": "23a8a246551c4358c982dfe4c9f0771415123dde49cb5d073a6aee6200ba35ac",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_13__24__37_2017_L_0.00833091605268_I_0.337980392157",
+      "image": "images/solar_Mon_Jun_26_13__24__37_2017_L_0.00833091605268_I_0.337980392157.png",
+      "label": "labels/solar_Mon_Jun_26_13__24__37_2017_L_0.00833091605268_I_0.337980392157_label_ground-truth.png",
+      "imageSha256": "1da3d22bf0d436647cbbe16048e49568f9af41b4dca6cd76acdb6a4761b9dbe4",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_14__40__36_2017_L_0.0109802570672_I_0.182145098039",
+      "image": "images/solar_Mon_Jun_26_14__40__36_2017_L_0.0109802570672_I_0.182145098039.png",
+      "label": "labels/solar_Mon_Jun_26_14__40__36_2017_L_0.0109802570672_I_0.182145098039_label_ground-truth.png",
+      "imageSha256": "759c3265e65c0c4e408ccff329fc0d8c8f2a03ab29d34854e77d71215c962081",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_15__33__35_2017_L_0.00219418540867_I_0.3646",
+      "image": "images/solar_Mon_Jun_26_15__33__35_2017_L_0.00219418540867_I_0.3646.png",
+      "label": "labels/solar_Mon_Jun_26_15__33__35_2017_L_0.00219418540867_I_0.3646_label_ground-truth.png",
+      "imageSha256": "47ad5518460b3852c03801f222182da9f7ea31b31ae66104b32e5408419b126c",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_16__13__56_2017_L_0.003451428145_I_0.2102",
+      "image": "images/solar_Mon_Jun_26_16__13__56_2017_L_0.003451428145_I_0.2102.png",
+      "label": "labels/solar_Mon_Jun_26_16__13__56_2017_L_0.003451428145_I_0.2102_label_ground-truth.png",
+      "imageSha256": "63ee3620fa05e94c184df066ef8d2afe094142fb8593de10416770bf61126039",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_17__22__26_2017_L_0.0246955345061_I_0.0695529411765",
+      "image": "images/solar_Mon_Jun_26_17__22__26_2017_L_0.0246955345061_I_0.0695529411765.png",
+      "label": "labels/solar_Mon_Jun_26_17__22__26_2017_L_0.0246955345061_I_0.0695529411765_label_ground-truth.png",
+      "imageSha256": "4691c49a1293c70540cc1a891d98db39884bfaeddfd05b4f05392b73738614a2",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_7__37__52_2017_L_0.00710880999343_I_0.0954352941176",
+      "image": "images/solar_Mon_Jun_26_7__37__52_2017_L_0.00710880999343_I_0.0954352941176.png",
+      "label": "labels/solar_Mon_Jun_26_7__37__52_2017_L_0.00710880999343_I_0.0954352941176_label_ground-truth.png",
+      "imageSha256": "119e8e2795cbeaa0c920508649bdd00b20708041ef6cc24819a33b0c9e286473",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_8__32__57_2017_L_0.000761126467171_I_0.195788235294",
+      "image": "images/solar_Mon_Jun_26_8__32__57_2017_L_0.000761126467171_I_0.195788235294.png",
+      "label": "labels/solar_Mon_Jun_26_8__32__57_2017_L_0.000761126467171_I_0.195788235294_label_ground-truth.png",
+      "imageSha256": "4b64ec161e5269007f886e5209fefd0112f67605660e6eddbaf2d94811e8c6b3",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Mon_Jun_26_9__28__37_2017_L_0.00733870967742_I_0.291764705882",
+      "image": "images/solar_Mon_Jun_26_9__28__37_2017_L_0.00733870967742_I_0.291764705882.png",
+      "label": "labels/solar_Mon_Jun_26_9__28__37_2017_L_0.00733870967742_I_0.291764705882_label_ground-truth.png",
+      "imageSha256": "2362ea36d1dbb40c27319fbcc3eefc81d6e6180173daa3982abb41353c52cd10",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_10__15__53_2017_L_0.0942978827711_I_0.639941176471",
+      "image": "images/solar_Sat_Jun_24_10__15__53_2017_L_0.0942978827711_I_0.639941176471.png",
+      "label": "labels/solar_Sat_Jun_24_10__15__53_2017_L_0.0942978827711_I_0.639941176471_label_ground-truth.png",
+      "imageSha256": "d4509d12731d117ac285479ee32762d3459bc536dfdb5c94bd9850404ccda652",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_10__52__21_2017_L_0.0244561249817_I_0.161152941176",
+      "image": "images/solar_Sat_Jun_24_10__52__21_2017_L_0.0244561249817_I_0.161152941176.png",
+      "label": "labels/solar_Sat_Jun_24_10__52__21_2017_L_0.0244561249817_I_0.161152941176_label_ground-truth.png",
+      "imageSha256": "4361a244074cae34e420d87038d5c6daedbd4bae90f33c129f536c986b1e04b1",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_11__36__24_2017_L_0.0455592716462_I_0.738705882353",
+      "image": "images/solar_Sat_Jun_24_11__36__24_2017_L_0.0455592716462_I_0.738705882353.png",
+      "label": "labels/solar_Sat_Jun_24_11__36__24_2017_L_0.0455592716462_I_0.738705882353_label_ground-truth.png",
+      "imageSha256": "f6ebafbf7846c454c4ae6e91b1ef6b7ed66179eb9a84790ed924d9ec40e89180",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_12__17__21_2017_L_0.0199545023018_I_0.218929411765",
+      "image": "images/solar_Sat_Jun_24_12__17__21_2017_L_0.0199545023018_I_0.218929411765.png",
+      "label": "labels/solar_Sat_Jun_24_12__17__21_2017_L_0.0199545023018_I_0.218929411765_label_ground-truth.png",
+      "imageSha256": "0008df463204e0d34cf70a1dcfe0242cddca4f38a5243e3b709fd251aad11374",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_12__6__54_2017_L_0.0617864338482_I_0.367870588235",
+      "image": "images/solar_Sat_Jun_24_12__6__54_2017_L_0.0617864338482_I_0.367870588235.png",
+      "label": "labels/solar_Sat_Jun_24_12__6__54_2017_L_0.0617864338482_I_0.367870588235_label_ground-truth.png",
+      "imageSha256": "630d10a86a9c8f1304b5d3e55151f45c08bee32995f8acb366be9fe7765ab0f5",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_13__43__1_2017_L_0.0145283780313_I_0.213780392157",
+      "image": "images/solar_Sat_Jun_24_13__43__1_2017_L_0.0145283780313_I_0.213780392157.png",
+      "label": "labels/solar_Sat_Jun_24_13__43__1_2017_L_0.0145283780313_I_0.213780392157_label_ground-truth.png",
+      "imageSha256": "0228d5437f1f36481e0056a05effb52377421578bc9f7d786ba7965f6875ca1b",
+      "labelSha256": "c5bdae4cbacc1ac4ac5659a7e2158c93895f5add9a3652570e2b0e915e324cf8"
+    },
+    {
+      "id": "solar_Sat_Jun_24_14__2__48_2017_L_0.0354009339084_I_0.77011372549",
+      "image": "images/solar_Sat_Jun_24_14__2__48_2017_L_0.0354009339084_I_0.77011372549.png",
+      "label": "labels/solar_Sat_Jun_24_14__2__48_2017_L_0.0354009339084_I_0.77011372549_label_ground-truth.png",
+      "imageSha256": "0f400fdc9bb9909fe1b6309b3d348e9a647214e240aed34c4f0b792dbf670f58",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_15__14__25_2017_L_0.0167067203289_I_0.541756862745",
+      "image": "images/solar_Sat_Jun_24_15__14__25_2017_L_0.0167067203289_I_0.541756862745.png",
+      "label": "labels/solar_Sat_Jun_24_15__14__25_2017_L_0.0167067203289_I_0.541756862745_label_ground-truth.png",
+      "imageSha256": "e2721fbe7de7f8a3e992544a4b454b3508c653ddce8355085c8f2aafad9dce6e",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_15__47__56_2017_L_0.0156994039203_I_0.346709803922",
+      "image": "images/solar_Sat_Jun_24_15__47__56_2017_L_0.0156994039203_I_0.346709803922.png",
+      "label": "labels/solar_Sat_Jun_24_15__47__56_2017_L_0.0156994039203_I_0.346709803922_label_ground-truth.png",
+      "imageSha256": "1974bb5699f0dbeaae90c117f97a0c586a1c534028067e20d3cf138364c40336",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_16__31__29_2017_L_0.000207143491256_I_0.132521568627",
+      "image": "images/solar_Sat_Jun_24_16__31__29_2017_L_0.000207143491256_I_0.132521568627.png",
+      "label": "labels/solar_Sat_Jun_24_16__31__29_2017_L_0.000207143491256_I_0.132521568627_label_ground-truth.png",
+      "imageSha256": "ec211207123cc6bbd2bedafec716430120b96e958e7d31818202842e4ad6bd85",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_6__53__23_2017_L_0.0181908796412_I_0.0314745098039",
+      "image": "images/solar_Sat_Jun_24_6__53__23_2017_L_0.0181908796412_I_0.0314745098039.png",
+      "label": "labels/solar_Sat_Jun_24_6__53__23_2017_L_0.0181908796412_I_0.0314745098039_label_ground-truth.png",
+      "imageSha256": "dd14f20428df2af0a654fd18b24be6125a331112121d54fa382a7650aaacefad",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_8__25__36_2017_L_0.0102368791828_I_0.178133333333",
+      "image": "images/solar_Sat_Jun_24_8__25__36_2017_L_0.0102368791828_I_0.178133333333.png",
+      "label": "labels/solar_Sat_Jun_24_8__25__36_2017_L_0.0102368791828_I_0.178133333333_label_ground-truth.png",
+      "imageSha256": "bb7659aed975f80ecfc577a5e515de93889b0cd430bfb5a1a443fb5fd8895daf",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_9__14__43_2017_L_0.0546883608183_I_0.320317647059",
+      "image": "images/solar_Sat_Jun_24_9__14__43_2017_L_0.0546883608183_I_0.320317647059.png",
+      "label": "labels/solar_Sat_Jun_24_9__14__43_2017_L_0.0546883608183_I_0.320317647059_label_ground-truth.png",
+      "imageSha256": "c738cc1fe26cb115ae976724dc78d22f0e3609f400a4dbf992435dfc2fd43d7c",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sat_Jun_24_9__6__23_2017_L_0.0253012835879_I_0.179949019608",
+      "image": "images/solar_Sat_Jun_24_9__6__23_2017_L_0.0253012835879_I_0.179949019608.png",
+      "label": "labels/solar_Sat_Jun_24_9__6__23_2017_L_0.0253012835879_I_0.179949019608_label_ground-truth.png",
+      "imageSha256": "23ffc0bd5dc1879f1e843296149a90355b96cac53251aa0eaea998d93f8f076d",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_10__36__16_2017_L_0.00705103969754_I_0.207450980392",
+      "image": "images/solar_Sun_Jun_25_10__36__16_2017_L_0.00705103969754_I_0.207450980392.png",
+      "label": "labels/solar_Sun_Jun_25_10__36__16_2017_L_0.00705103969754_I_0.207450980392_label_ground-truth.png",
+      "imageSha256": "e304cb8129aafef9b53cfa326402385fbb4f1ef5571c45a7c5e4fc8e31912e6d",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_11__0__6_2017_L_0.00937879565745_I_0.313180392157",
+      "image": "images/solar_Sun_Jun_25_11__0__6_2017_L_0.00937879565745_I_0.313180392157.png",
+      "label": "labels/solar_Sun_Jun_25_11__0__6_2017_L_0.00937879565745_I_0.313180392157_label_ground-truth.png",
+      "imageSha256": "8778a1e685d3de17861d5cb02070c7f403aca4ae0f9cce82829c9516175aaae4",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_11__39__47_2017_L_0.0162755827812_I_0.306003921569",
+      "image": "images/solar_Sun_Jun_25_11__39__47_2017_L_0.0162755827812_I_0.306003921569.png",
+      "label": "labels/solar_Sun_Jun_25_11__39__47_2017_L_0.0162755827812_I_0.306003921569_label_ground-truth.png",
+      "imageSha256": "106ef08e51c46a472258ec75fd68bedcc4c3c0a94f096a27f0974a9d206854c6",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_12__17__41_2017_L_0.0171473995003_I_0.345333333333",
+      "image": "images/solar_Sun_Jun_25_12__17__41_2017_L_0.0171473995003_I_0.345333333333.png",
+      "label": "labels/solar_Sun_Jun_25_12__17__41_2017_L_0.0171473995003_I_0.345333333333_label_ground-truth.png",
+      "imageSha256": "a0b4446513c267d4b97a3f1c97950931c54b6cc816426ad57a672e747d981df6",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_7__52__20_2017_L_0.0759747102213_I_0.223294117647",
+      "image": "images/solar_Sun_Jun_25_7__52__20_2017_L_0.0759747102213_I_0.223294117647.png",
+      "label": "labels/solar_Sun_Jun_25_7__52__20_2017_L_0.0759747102213_I_0.223294117647_label_ground-truth.png",
+      "imageSha256": "3256eefd6d5ae06eaeb667d7ec1ccb374bcd2cf2d1c683e7c2c52fc03d4b112b",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_8__52__4_2017_L_0.0149256498684_I_0.211505882353",
+      "image": "images/solar_Sun_Jun_25_8__52__4_2017_L_0.0149256498684_I_0.211505882353.png",
+      "label": "labels/solar_Sun_Jun_25_8__52__4_2017_L_0.0149256498684_I_0.211505882353_label_ground-truth.png",
+      "imageSha256": "322bfcf15969ed414f7469a311e937dd5ac8c1ff1e724019d243bbbb0aae61b6",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Sun_Jun_25_9__37__54_2017_L_0.323315295384_I_0.524674509804",
+      "image": "images/solar_Sun_Jun_25_9__37__54_2017_L_0.323315295384_I_0.524674509804.png",
+      "label": "labels/solar_Sun_Jun_25_9__37__54_2017_L_0.323315295384_I_0.524674509804_label_ground-truth.png",
+      "imageSha256": "0a96b5754ddc91d7fc9d109910f5ec033a5a244879e50ea51f8022291d0d1c8d",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Thu_Jun_15_10__14__44_2017_L_0.185477412274_I_0.264415686275",
+      "image": "images/solar_Thu_Jun_15_10__14__44_2017_L_0.185477412274_I_0.264415686275.png",
+      "label": "labels/solar_Thu_Jun_15_10__14__44_2017_L_0.185477412274_I_0.264415686275_label_ground-truth.png",
+      "imageSha256": "06f7873ee0121ce5ae66aeb0c1dc784c7189377c21f80abda3ceeb64eb973e1e",
+      "labelSha256": "37121dbd35130887991a11c40d9e90aedd7a8bd79563e8bbf4c73cd62910cc5f"
+    },
+    {
+      "id": "solar_Thu_Jun_15_10__41__52_2017_L_0.0825554486596_I_0.301639215686",
+      "image": "images/solar_Thu_Jun_15_10__41__52_2017_L_0.0825554486596_I_0.301639215686.png",
+      "label": "labels/solar_Thu_Jun_15_10__41__52_2017_L_0.0825554486596_I_0.301639215686_label_ground-truth.png",
+      "imageSha256": "f574fee6e428c76d38c43a20d68bb11b36dfc7f49343740dfc6071f5c7743198",
+      "labelSha256": "53416fbe1458aa020c7efaedcbc62613cb05e1402ed2c0d825675ce774d48377"
+    },
+    {
+      "id": "solar_Thu_Jun_15_11__11__41_2017_L_0.0753465130986_I_0.378278431373",
+      "image": "images/solar_Thu_Jun_15_11__11__41_2017_L_0.0753465130986_I_0.378278431373.png",
+      "label": "labels/solar_Thu_Jun_15_11__11__41_2017_L_0.0753465130986_I_0.378278431373_label_ground-truth.png",
+      "imageSha256": "d48623c9d2f44f220664d34939dd73e16664dccad03b6c5d0f5229a03eec8c59",
+      "labelSha256": "b6b4bb9436aa336cd21beff0d554679e1d167ad208a368d55f3a7ba9ee096cbe"
+    },
+    {
+      "id": "solar_Thu_Jun_15_11__4__22_2017_L_0.0795284030011_I_0.329294117647",
+      "image": "images/solar_Thu_Jun_15_11__4__22_2017_L_0.0795284030011_I_0.329294117647.png",
+      "label": "labels/solar_Thu_Jun_15_11__4__22_2017_L_0.0795284030011_I_0.329294117647_label_ground-truth.png",
+      "imageSha256": "b8ce9e76b892eb26fba322397b0174c2539375321eb69f5f2c06c6d7a9400182",
+      "labelSha256": "8480d8f5db0d83f02d8f3afb898285c90c4fc523d2ba1111c2cdf19d62e63589"
+    },
+    {
+      "id": "solar_Thu_Jun_15_15__15__13_2017_L_0.396832322527_I_0.179756862745",
+      "image": "images/solar_Thu_Jun_15_15__15__13_2017_L_0.396832322527_I_0.179756862745.png",
+      "label": "labels/solar_Thu_Jun_15_15__15__13_2017_L_0.396832322527_I_0.179756862745_label_ground-truth.png",
+      "imageSha256": "91cad6a359cdea137be1e489f771b36cf2988835ab4511b2fe5cd9a0733581e4",
+      "labelSha256": "9d6f0acdf752e2eee40abcfc13326e5c4f5d6c339da6518257e20bf52a7d97e6"
+    },
+    {
+      "id": "solar_Thu_Jun_15_15__3__12_2017_L_0.415578958906_I_0.429337254902",
+      "image": "images/solar_Thu_Jun_15_15__3__12_2017_L_0.415578958906_I_0.429337254902.png",
+      "label": "labels/solar_Thu_Jun_15_15__3__12_2017_L_0.415578958906_I_0.429337254902_label_ground-truth.png",
+      "imageSha256": "7399f289ed8b13dff79ee674bde5a21633520a2d4d23d0a0873a06000f15d11f",
+      "labelSha256": "8ed52fca5a9e80b19fc89c895a23146b175640e6f4cc97e7010ce68c83587699"
+    },
+    {
+      "id": "solar_Thu_Jun_15_16__33__42_2017_L_0.400969140525_I_0.230647058824",
+      "image": "images/solar_Thu_Jun_15_16__33__42_2017_L_0.400969140525_I_0.230647058824.png",
+      "label": "labels/solar_Thu_Jun_15_16__33__42_2017_L_0.400969140525_I_0.230647058824_label_ground-truth.png",
+      "imageSha256": "642d1ed5eea9396bd7777f97edd1e5dd7785867394b9df53d3582348d1235b95",
+      "labelSha256": "38d159b89221e93390f96fcc6005221ffe7bcbfb7be806b9b7f6e338faebea1b"
+    },
+    {
+      "id": "solar_Thu_Jun_15_16__59__49_2017_L_0.405556603181_I_0.124776470588",
+      "image": "images/solar_Thu_Jun_15_16__59__49_2017_L_0.405556603181_I_0.124776470588.png",
+      "label": "labels/solar_Thu_Jun_15_16__59__49_2017_L_0.405556603181_I_0.124776470588_label_ground-truth.png",
+      "imageSha256": "67e49df8d75f4bd39abf6530b54e1f284933cca3c0987226560a6e6000b39021",
+      "labelSha256": "f79170c6540efc3a102c998678df67c80912327723500baa56749250ab0ccf58"
+    },
+    {
+      "id": "solar_Thu_Jun_15_6__17__9_2017_L_0.19559003675_I_0.00960392156863",
+      "image": "images/solar_Thu_Jun_15_6__17__9_2017_L_0.19559003675_I_0.00960392156863.png",
+      "label": "labels/solar_Thu_Jun_15_6__17__9_2017_L_0.19559003675_I_0.00960392156863_label_ground-truth.png",
+      "imageSha256": "3d650a044edd3303dfc8d50a627f6eb9f18007f669d8d43789ea5dfe63b413a4",
+      "labelSha256": "9ef5886d82e3087c1644bad7223e29bd6926333d82ad7177428ae807b776943f"
+    },
+    {
+      "id": "solar_Thu_Jun_15_6__48__35_2017_L_0.0602852852853_I_0.0522352941176",
+      "image": "images/solar_Thu_Jun_15_6__48__35_2017_L_0.0602852852853_I_0.0522352941176.png",
+      "label": "labels/solar_Thu_Jun_15_6__48__35_2017_L_0.0602852852853_I_0.0522352941176_label_ground-truth.png",
+      "imageSha256": "8f02abea51c6b3c8768c5111a90d2cdc7c82a59bbb7d2387c5f8634575d40b11",
+      "labelSha256": "6b445f7cdc5cded8a82f2cc1ac4ccd2cd14fd60f0e2940fdcf3b3df182cd05ec"
+    },
+    {
+      "id": "solar_Thu_Jun_15_7__22__12_2017_L_0.101658734602_I_0.112062745098",
+      "image": "images/solar_Thu_Jun_15_7__22__12_2017_L_0.101658734602_I_0.112062745098.png",
+      "label": "labels/solar_Thu_Jun_15_7__22__12_2017_L_0.101658734602_I_0.112062745098_label_ground-truth.png",
+      "imageSha256": "fb329c6597fd54dac5d1b5d243111bcb2e3d77253b1de88ede506dd3722cff2d",
+      "labelSha256": "12adfa0de3567b6d8ffe3119b1d5a165bb29a76682fa64bb218333eeb617f069"
+    },
+    {
+      "id": "solar_Thu_Jun_15_7__45__43_2017_L_0.10414653006_I_0.243435294118",
+      "image": "images/solar_Thu_Jun_15_7__45__43_2017_L_0.10414653006_I_0.243435294118.png",
+      "label": "labels/solar_Thu_Jun_15_7__45__43_2017_L_0.10414653006_I_0.243435294118_label_ground-truth.png",
+      "imageSha256": "ed1c525f084525518027663079fd37b9e3eda49e33f5f7c5dff727aabd0703e9",
+      "labelSha256": "2009ca383babd7255c4bd9a410e4812d193c6a8955d56c2852d7fa3b6144b07a"
+    },
+    {
+      "id": "solar_Thu_Jun_15_8__15__3_2017_L_0.096428669769_I_0.142419607843",
+      "image": "images/solar_Thu_Jun_15_8__15__3_2017_L_0.096428669769_I_0.142419607843.png",
+      "label": "labels/solar_Thu_Jun_15_8__15__3_2017_L_0.096428669769_I_0.142419607843_label_ground-truth.png",
+      "imageSha256": "195d2c0acd3b891821bfa68286ac57b7310c2a15143cd544dd74dbfb9d681a85",
+      "labelSha256": "af938effd878677c66fb54e7ec9dee79c01d62bcd6f63bb36d98e409d4c72e60"
+    },
+    {
+      "id": "solar_Thu_Jun_15_8__39__29_2017_L_0.129396054492_I_0.349466666667",
+      "image": "images/solar_Thu_Jun_15_8__39__29_2017_L_0.129396054492_I_0.349466666667.png",
+      "label": "labels/solar_Thu_Jun_15_8__39__29_2017_L_0.129396054492_I_0.349466666667_label_ground-truth.png",
+      "imageSha256": "7a05daa2ae984f1b2c100e7cfc398ac13720ef57e2dbc9bfbf96e3a7a6bd7e49",
+      "labelSha256": "f554e5917cae108d1693e40f78a46fb4ea969b7dad8c4d2ca596f0026f72c515"
+    },
+    {
+      "id": "solar_Thu_Jun_15_8__9__9_2017_L_0.120397216585_I_0.162305882353",
+      "image": "images/solar_Thu_Jun_15_8__9__9_2017_L_0.120397216585_I_0.162305882353.png",
+      "label": "labels/solar_Thu_Jun_15_8__9__9_2017_L_0.120397216585_I_0.162305882353_label_ground-truth.png",
+      "imageSha256": "d0fab77a51e7619a9f74d5a5da4fa2e8bcc5e7db91079ff4b45499c3cd5f62b8",
+      "labelSha256": "62fd82dfbdfc73c139beb8a85fb0183865cbc17529aff331c9b880d0ad77ab25"
+    },
+    {
+      "id": "solar_Thu_Jun_15_9__40__23_2017_L_0.523330912982_I_0.205231372549",
+      "image": "images/solar_Thu_Jun_15_9__40__23_2017_L_0.523330912982_I_0.205231372549.png",
+      "label": "labels/solar_Thu_Jun_15_9__40__23_2017_L_0.523330912982_I_0.205231372549_label_ground-truth.png",
+      "imageSha256": "01e682173b4576c9f1c4ed0aabb902ab1748d9e191c39fe6d08a26102545f97f",
+      "labelSha256": "c0a1f0c6c8efe54e4b43ab8db879149a823019afd80e3afab7f3e74aa07aaa58"
+    },
+    {
+      "id": "solar_Thu_Jun_22_12__27__16_2017_L_0.77529716686_I_0.438784313725",
+      "image": "images/solar_Thu_Jun_22_12__27__16_2017_L_0.77529716686_I_0.438784313725.png",
+      "label": "labels/solar_Thu_Jun_22_12__27__16_2017_L_0.77529716686_I_0.438784313725_label_ground-truth.png",
+      "imageSha256": "8d66f11c2cae134a4d59c03445bd40557f27215611f02066fd17bcc332077f74",
+      "labelSha256": "ca96f790e6a377b25c460372271b5771791654dad85edcf6bbed768433b88598"
+    },
+    {
+      "id": "solar_Thu_Jun_22_12__57__10_2017_L_0.651427690286_I_0.584929411765",
+      "image": "images/solar_Thu_Jun_22_12__57__10_2017_L_0.651427690286_I_0.584929411765.png",
+      "label": "labels/solar_Thu_Jun_22_12__57__10_2017_L_0.651427690286_I_0.584929411765_label_ground-truth.png",
+      "imageSha256": "28241a691b3c9319e71d33c6e9d51086575d020de595bad1ae6a28a4ae955395",
+      "labelSha256": "7296acd4374caa4af56a59fbb624953d6d2b6cd82b2cb38ea1eecb96cbba1b2e"
+    },
+    {
+      "id": "solar_Thu_Jun_22_14__15__21_2017_L_0.266204411268_I_0.243760784314",
+      "image": "images/solar_Thu_Jun_22_14__15__21_2017_L_0.266204411268_I_0.243760784314.png",
+      "label": "labels/solar_Thu_Jun_22_14__15__21_2017_L_0.266204411268_I_0.243760784314_label_ground-truth.png",
+      "imageSha256": "5ea03431b0b6940c5fe3454dbafb25367d7b064be3d2d4421a23617098250fe9",
+      "labelSha256": "e612b0d36e4cfda629fda5476a1fc419d1896ffb6051aea9f950881e0a9ca1a0"
+    },
+    {
+      "id": "solar_Thu_Jun_22_14__41__58_2017_L_0.0919079298115_I_0.338360784314",
+      "image": "images/solar_Thu_Jun_22_14__41__58_2017_L_0.0919079298115_I_0.338360784314.png",
+      "label": "labels/solar_Thu_Jun_22_14__41__58_2017_L_0.0919079298115_I_0.338360784314_label_ground-truth.png",
+      "imageSha256": "eb8c9e8cef96069d30e55caecf200bea1e34a15f6d54ab3e2ed457e0cf1c28bd",
+      "labelSha256": "16ac41887c13507eda34cef85fff4bcd26de111aaa69e83bc79d9693ca0bb53d"
+    },
+    {
+      "id": "solar_Thu_Jun_22_15__13__29_2017_L_0.0576172083396_I_0.183768627451",
+      "image": "images/solar_Thu_Jun_22_15__13__29_2017_L_0.0576172083396_I_0.183768627451.png",
+      "label": "labels/solar_Thu_Jun_22_15__13__29_2017_L_0.0576172083396_I_0.183768627451_label_ground-truth.png",
+      "imageSha256": "2b989c585f6956eb5fab069678dfc7dc76408a4074d67e8bce00a9362b51425b",
+      "labelSha256": "453dd3cb8aaeb4a323401a7e9abf0123448a05d9424fb1e9d11ad247d8f34512"
+    },
+    {
+      "id": "solar_Thu_Jun_22_15__38__19_2017_L_0.0156181258249_I_0.089137254902",
+      "image": "images/solar_Thu_Jun_22_15__38__19_2017_L_0.0156181258249_I_0.089137254902.png",
+      "label": "labels/solar_Thu_Jun_22_15__38__19_2017_L_0.0156181258249_I_0.089137254902_label_ground-truth.png",
+      "imageSha256": "6b9c8df06a4a3089d906de8741c0dac2be3d46fda6cd68f2afc7cc975a9a801b",
+      "labelSha256": "d758f4fe5e14d80412d072ff3bf3f7fd6cfa604af2714eb91e7d481fcf205849"
+    },
+    {
+      "id": "solar_Thu_Jun_22_15__8__31_2017_L_0.0679285127684_I_0.200556862745",
+      "image": "images/solar_Thu_Jun_22_15__8__31_2017_L_0.0679285127684_I_0.200556862745.png",
+      "label": "labels/solar_Thu_Jun_22_15__8__31_2017_L_0.0679285127684_I_0.200556862745_label_ground-truth.png",
+      "imageSha256": "b8d128261843099022cd77c8f9d573947de5f17e88e54af968aad8818441c258",
+      "labelSha256": "0ffa37cb419d2bb69b1c64618fb9166fd79af72de72c8adc054e97c50581bd35"
+    },
+    {
+      "id": "solar_Thu_Jun_22_16__32__39_2017_L_0.869925556493_I_0.213874509804",
+      "image": "images/solar_Thu_Jun_22_16__32__39_2017_L_0.869925556493_I_0.213874509804.png",
+      "label": "labels/solar_Thu_Jun_22_16__32__39_2017_L_0.869925556493_I_0.213874509804_label_ground-truth.png",
+      "imageSha256": "eb8cce60e05a12f57e87f343352c4f84127d91158e59ed14e9e67030d2e6b03d",
+      "labelSha256": "c9a49b045c3661dc44aec960a340cbc4d3bba8b14e187bf9fe052ef3193b87ac"
+    },
+    {
+      "id": "solar_Thu_Jun_22_16__57__55_2017_L_0.719467711429_I_0.174164705882",
+      "image": "images/solar_Thu_Jun_22_16__57__55_2017_L_0.719467711429_I_0.174164705882.png",
+      "label": "labels/solar_Thu_Jun_22_16__57__55_2017_L_0.719467711429_I_0.174164705882_label_ground-truth.png",
+      "imageSha256": "c059fa25370cf44c7c374ed39ef5d06b800711e951ec883450f58f9165890a99",
+      "labelSha256": "68adba8f1009976865234b379db0cf4518207cf5a8a68034fe34ced54e8f72fb"
+    },
+    {
+      "id": "solar_Thu_Jun_22_17__26__4_2017_L_0.711573030036_I_0.119988235294",
+      "image": "images/solar_Thu_Jun_22_17__26__4_2017_L_0.711573030036_I_0.119988235294.png",
+      "label": "labels/solar_Thu_Jun_22_17__26__4_2017_L_0.711573030036_I_0.119988235294_label_ground-truth.png",
+      "imageSha256": "af0302b2df070a3d256f98bae90ddb5866f31c54588420faa80a8c6a7770caf5",
+      "labelSha256": "6874396175d20df930f011c1a757a0898f01547cb98edb81749e9d6a603638ae"
+    },
+    {
+      "id": "solar_Thu_Jun_22_17__4__55_2017_L_0.710624843997_I_0.188533333333",
+      "image": "images/solar_Thu_Jun_22_17__4__55_2017_L_0.710624843997_I_0.188533333333.png",
+      "label": "labels/solar_Thu_Jun_22_17__4__55_2017_L_0.710624843997_I_0.188533333333_label_ground-truth.png",
+      "imageSha256": "4bdd8a8496aa35e32eecdf4bcd23c7e8af6336a24b2e56f8430ad804f1e64c93",
+      "labelSha256": "2307c32db3c02aa2f53614eef816068f0c61b4745a9a499fb273f071fbe64939"
+    },
+    {
+      "id": "solar_Thu_Jun_22_7__11__30_2017_L_0.0216103171837_I_0.0675058823529",
+      "image": "images/solar_Thu_Jun_22_7__11__30_2017_L_0.0216103171837_I_0.0675058823529.png",
+      "label": "labels/solar_Thu_Jun_22_7__11__30_2017_L_0.0216103171837_I_0.0675058823529_label_ground-truth.png",
+      "imageSha256": "2be8c13312e462d99fd200c2bae4a1655799dba8565aa662232eeb265aec0288",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Thu_Jun_29_10__22__59_2017_L_0.648981033523_I_0.732768627451",
+      "image": "images/solar_Thu_Jun_29_10__22__59_2017_L_0.648981033523_I_0.732768627451.png",
+      "label": "labels/solar_Thu_Jun_29_10__22__59_2017_L_0.648981033523_I_0.732768627451_label_ground-truth.png",
+      "imageSha256": "6673c5694e91b048ce96e773f2902a8a64d4654f43aacc5db4091cecd7250e49",
+      "labelSha256": "dd39bd3c814c49f36dbefe77ab66759d88b47b0b652e5d89ef351f12d52abc0c"
+    },
+    {
+      "id": "solar_Thu_Jun_29_11__19__28_2017_L_0.688192419825_I_0.18831372549",
+      "image": "images/solar_Thu_Jun_29_11__19__28_2017_L_0.688192419825_I_0.18831372549.png",
+      "label": "labels/solar_Thu_Jun_29_11__19__28_2017_L_0.688192419825_I_0.18831372549_label_ground-truth.png",
+      "imageSha256": "4682c0fc744c788f1889c656176a34dcdf12cf3bf3a56800f550c197c70ec280",
+      "labelSha256": "04af1daa935b7cd64349eeeb6c097b6c9decc2c9e72ae2e2f11e03cf04e5456e"
+    },
+    {
+      "id": "solar_Thu_Jun_29_11__4__18_2017_L_0.657554108252_I_0.335384313725",
+      "image": "images/solar_Thu_Jun_29_11__4__18_2017_L_0.657554108252_I_0.335384313725.png",
+      "label": "labels/solar_Thu_Jun_29_11__4__18_2017_L_0.657554108252_I_0.335384313725_label_ground-truth.png",
+      "imageSha256": "71b7ea612e9be3930b766287e7038b85ceca052292d7938ca1c29472fdfe9709",
+      "labelSha256": "e09021cb7c1e4011d10470e1ea1f69f6f9600413e7ea2b97dd62f6428b32681b"
+    },
+    {
+      "id": "solar_Thu_Jun_29_12__8__43_2017_L_0.619878870507_I_0.747862745098",
+      "image": "images/solar_Thu_Jun_29_12__8__43_2017_L_0.619878870507_I_0.747862745098.png",
+      "label": "labels/solar_Thu_Jun_29_12__8__43_2017_L_0.619878870507_I_0.747862745098_label_ground-truth.png",
+      "imageSha256": "f76b0641c3f1127e86c53792dc7e1a6fb946843ec00e4df5dc2aaf783881fe6d",
+      "labelSha256": "a5cf2c3790ffd32b0c36ffd502d892926b6b24b66f889d2a19953040c3321fc5"
+    },
+    {
+      "id": "solar_Thu_Jun_29_13__58__48_2017_L_0.00272588258759_I_0.412890196078",
+      "image": "images/solar_Thu_Jun_29_13__58__48_2017_L_0.00272588258759_I_0.412890196078.png",
+      "label": "labels/solar_Thu_Jun_29_13__58__48_2017_L_0.00272588258759_I_0.412890196078_label_ground-truth.png",
+      "imageSha256": "c0ba11485040d738ec2f31c47be5ab9cbeadd3eb3cfb6a97ba00d1107017e534",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Thu_Jun_29_7__5__45_2017_L_0.654617339735_I_0.0416588235294",
+      "image": "images/solar_Thu_Jun_29_7__5__45_2017_L_0.654617339735_I_0.0416588235294.png",
+      "label": "labels/solar_Thu_Jun_29_7__5__45_2017_L_0.654617339735_I_0.0416588235294_label_ground-truth.png",
+      "imageSha256": "a26477d877c5d179221c130cd5945608a9cf76d6dd021ea997e68b0c3052a0ca",
+      "labelSha256": "04a603a93faedf2b00967f9943d04ffafef791058b3f30f0d1491f466d601898"
+    },
+    {
+      "id": "solar_Thu_Jun_29_8__6__0_2017_L_0.67752110273_I_0.349364705882",
+      "image": "images/solar_Thu_Jun_29_8__6__0_2017_L_0.67752110273_I_0.349364705882.png",
+      "label": "labels/solar_Thu_Jun_29_8__6__0_2017_L_0.67752110273_I_0.349364705882_label_ground-truth.png",
+      "imageSha256": "d467ea2ee3ccaabe13bde0e6aeddc5a399f2efe82c86e987105d239089dbd372",
+      "labelSha256": "8c46011d1cc940b8f4d2e37ccce57028c08ce342ef7c01317dfcd57b5454d34c"
+    },
+    {
+      "id": "solar_Thu_Jun_29_9__45__23_2017_L_0.636684340459_I_0.559152941176",
+      "image": "images/solar_Thu_Jun_29_9__45__23_2017_L_0.636684340459_I_0.559152941176.png",
+      "label": "labels/solar_Thu_Jun_29_9__45__23_2017_L_0.636684340459_I_0.559152941176_label_ground-truth.png",
+      "imageSha256": "3d0a55f3c6ad1aa65ae516c575526a56451b7df45a5d8b9ca8a3c0f210e55e64",
+      "labelSha256": "30223f0905ca41a34307035606ddbe5041489cdf7190380aef578f88c473fd06"
+    },
+    {
+      "id": "solar_Tue_Jun_13_10__21__56_2017_L_0.162955984199_I_0.237258823529",
+      "image": "images/solar_Tue_Jun_13_10__21__56_2017_L_0.162955984199_I_0.237258823529.png",
+      "label": "labels/solar_Tue_Jun_13_10__21__56_2017_L_0.162955984199_I_0.237258823529_label_ground-truth.png",
+      "imageSha256": "ede4c8cb436e36a226a5766380da7ed54bb5764abf62e3259374207633866a6a",
+      "labelSha256": "7f9df192cbc55dae6e2756c7c7335b052543a0d4d3827387be03d522c699b03a"
+    },
+    {
+      "id": "solar_Tue_Jun_13_10__46__52_2017_L_0.324694228242_I_0.581941176471",
+      "image": "images/solar_Tue_Jun_13_10__46__52_2017_L_0.324694228242_I_0.581941176471.png",
+      "label": "labels/solar_Tue_Jun_13_10__46__52_2017_L_0.324694228242_I_0.581941176471_label_ground-truth.png",
+      "imageSha256": "2d4cc2ea6991027d808a2d45c1db085a0034c24e50465a8a208f8bcd38b872ba",
+      "labelSha256": "b8abd5d2dd43742fb2e43e0c8e139f931e691df95d05396764bfb49e99b7064e"
+    },
+    {
+      "id": "solar_Tue_Jun_13_11__1__47_2017_L_0.31522645816_I_0.427815686275",
+      "image": "images/solar_Tue_Jun_13_11__1__47_2017_L_0.31522645816_I_0.427815686275.png",
+      "label": "labels/solar_Tue_Jun_13_11__1__47_2017_L_0.31522645816_I_0.427815686275_label_ground-truth.png",
+      "imageSha256": "96dcfcf716332e0922a1beb7ad9e82dc9bad16eca1f415e3956a887a2c5d5eec",
+      "labelSha256": "a3bdb6fec541edb6f31ade40d4910e514781185d3e0b607463557ffdb30e4a25"
+    },
+    {
+      "id": "solar_Tue_Jun_13_11__4__39_2017_L_0.0597482805409_I_0.167631372549",
+      "image": "images/solar_Tue_Jun_13_11__4__39_2017_L_0.0597482805409_I_0.167631372549.png",
+      "label": "labels/solar_Tue_Jun_13_11__4__39_2017_L_0.0597482805409_I_0.167631372549_label_ground-truth.png",
+      "imageSha256": "9c0c08e7281b5fa503f3b93d8d8f5886c75ea5c9d311fe5e9c0faddfc99881fd",
+      "labelSha256": "a057410a7297075f36584bd8904d8a76dba4fc2153f9de34dafeabda52241689"
+    },
+    {
+      "id": "solar_Tue_Jun_13_12__48__56_2017_L_0.0541791297477_I_0.277945098039",
+      "image": "images/solar_Tue_Jun_13_12__48__56_2017_L_0.0541791297477_I_0.277945098039.png",
+      "label": "labels/solar_Tue_Jun_13_12__48__56_2017_L_0.0541791297477_I_0.277945098039_label_ground-truth.png",
+      "imageSha256": "bd4029b4fb123f1e7d1cfabfc3bc148c48d9a451f5735cca17ed37c72cc04c9d",
+      "labelSha256": "b94852890c6bb53173950bbec892056b92a059606c50e8604e58496c06acbdee"
+    },
+    {
+      "id": "solar_Tue_Jun_13_13__25__25_2017_L_0.0654926200936_I_0.302623529412",
+      "image": "images/solar_Tue_Jun_13_13__25__25_2017_L_0.0654926200936_I_0.302623529412.png",
+      "label": "labels/solar_Tue_Jun_13_13__25__25_2017_L_0.0654926200936_I_0.302623529412_label_ground-truth.png",
+      "imageSha256": "8f1153855a3f906710ea3e37ef93dde8e34ef3c98e9d33332107290d2c5827f8",
+      "labelSha256": "38548647b685b21f3513584d955033cd69faef13feae39f8837edc9ea10dbc15"
+    },
+    {
+      "id": "solar_Tue_Jun_13_13__7__33_2017_L_0.0289166929205_I_0.174266666667",
+      "image": "images/solar_Tue_Jun_13_13__7__33_2017_L_0.0289166929205_I_0.174266666667.png",
+      "label": "labels/solar_Tue_Jun_13_13__7__33_2017_L_0.0289166929205_I_0.174266666667_label_ground-truth.png",
+      "imageSha256": "992500573ba8513c67a6e9c04d5f930eab4f98bb03243d9c9e210c0fa94295c2",
+      "labelSha256": "f7dfed6b1e8c47d9bef8771e33ddeacd8d4709bdb4fd115435dd5685f41461fa"
+    },
+    {
+      "id": "solar_Tue_Jun_13_14__39__27_2017_L_0.412768558131_I_0.166831372549",
+      "image": "images/solar_Tue_Jun_13_14__39__27_2017_L_0.412768558131_I_0.166831372549.png",
+      "label": "labels/solar_Tue_Jun_13_14__39__27_2017_L_0.412768558131_I_0.166831372549_label_ground-truth.png",
+      "imageSha256": "a807163539a9f903a761f1ba8505de7938b59fc8d9d44675b1ac85e4cc594ace",
+      "labelSha256": "4cb3875d25f5ddc94808a6db37e6ab56c3be7572e360a3dd1836a6fd8c448ac6"
+    },
+    {
+      "id": "solar_Tue_Jun_13_15__10__2_2017_L_0.104296291917_I_0.265345098039",
+      "image": "images/solar_Tue_Jun_13_15__10__2_2017_L_0.104296291917_I_0.265345098039.png",
+      "label": "labels/solar_Tue_Jun_13_15__10__2_2017_L_0.104296291917_I_0.265345098039_label_ground-truth.png",
+      "imageSha256": "28668261b95c61af5e317c500bbd3a1b51c049374678b17e0763eda412585656",
+      "labelSha256": "10aff7d5b06487f1b49a27f3438db3c871774d85ecdc5eef3ab13cbdf2db3aba"
+    },
+    {
+      "id": "solar_Tue_Jun_13_15__35__59_2017_L_0.692730958587_I_0.582270588235",
+      "image": "images/solar_Tue_Jun_13_15__35__59_2017_L_0.692730958587_I_0.582270588235.png",
+      "label": "labels/solar_Tue_Jun_13_15__35__59_2017_L_0.692730958587_I_0.582270588235_label_ground-truth.png",
+      "imageSha256": "f85fdfe4882caa41b9171d52fc2139712dbd81420775e68f806340d4f9f79933",
+      "labelSha256": "aa7a8f785a609483af483d85ecd6a452f26d7324c83b5a27fc90647493fde325"
+    },
+    {
+      "id": "solar_Tue_Jun_13_15__9__57_2017_L_0.108171309233_I_0.266643137255",
+      "image": "images/solar_Tue_Jun_13_15__9__57_2017_L_0.108171309233_I_0.266643137255.png",
+      "label": "labels/solar_Tue_Jun_13_15__9__57_2017_L_0.108171309233_I_0.266643137255_label_ground-truth.png",
+      "imageSha256": "81ab23b735a7aeb5e24b91ad949cbb5a96b89577194d99fdbe13fb8f42bf2165",
+      "labelSha256": "e7c244dfecd0c79e64abc606acfa21eac05856a80a875bf9f2facfb9c9a205c4"
+    },
+    {
+      "id": "solar_Tue_Jun_13_16__35__51_2017_L_0.125002397622_I_0.204450980392",
+      "image": "images/solar_Tue_Jun_13_16__35__51_2017_L_0.125002397622_I_0.204450980392.png",
+      "label": "labels/solar_Tue_Jun_13_16__35__51_2017_L_0.125002397622_I_0.204450980392_label_ground-truth.png",
+      "imageSha256": "4d12e63a3f959fa1b7634c6bfdf721352941fe01473eb58a7696f6a3afbe302e",
+      "labelSha256": "faae71317596efed135d4aa893167c4e8efaf435ae863a14e3a16b97f4cbaffe"
+    },
+    {
+      "id": "solar_Tue_Jun_13_16__6__22_2017_L_0.118094622846_I_0.437070588235",
+      "image": "images/solar_Tue_Jun_13_16__6__22_2017_L_0.118094622846_I_0.437070588235.png",
+      "label": "labels/solar_Tue_Jun_13_16__6__22_2017_L_0.118094622846_I_0.437070588235_label_ground-truth.png",
+      "imageSha256": "cd5ca2fa681c1b528bd4bbd23082e31060873485c78bdf4672191742ecb106f0",
+      "labelSha256": "49680004f634c71530e05bcff5a272f40e2c5518c608342cf27612665df4fbc9"
+    },
+    {
+      "id": "solar_Tue_Jun_13_9__53__53_2017_L_0.103677814195_I_0.270407843137",
+      "image": "images/solar_Tue_Jun_13_9__53__53_2017_L_0.103677814195_I_0.270407843137.png",
+      "label": "labels/solar_Tue_Jun_13_9__53__53_2017_L_0.103677814195_I_0.270407843137_label_ground-truth.png",
+      "imageSha256": "5e171c3e7bb1afa5a001d149fdcfcaa35ddf0dd4141bcb952e871177060206a1",
+      "labelSha256": "8b3a25edd975ead9e1bd2e4f834ba862c28004df0f0bfe0ec42f8bac1708a1cb"
+    },
+    {
+      "id": "solar_Tue_Jun_20_10__29__34_2017_L_0.486067768851_I_0.708752941176",
+      "image": "images/solar_Tue_Jun_20_10__29__34_2017_L_0.486067768851_I_0.708752941176.png",
+      "label": "labels/solar_Tue_Jun_20_10__29__34_2017_L_0.486067768851_I_0.708752941176_label_ground-truth.png",
+      "imageSha256": "00bd0338dae1eacfee1c36e4d8212f3333d135750322f3689871efd1ecd61b0d",
+      "labelSha256": "9015a7c18868c158a7dedb41a3b37127da764a7a46116ed98ae21fdfb90faf5f"
+    },
+    {
+      "id": "solar_Tue_Jun_20_10__53__19_2017_L_0.0781212436894_I_0.782996078431",
+      "image": "images/solar_Tue_Jun_20_10__53__19_2017_L_0.0781212436894_I_0.782996078431.png",
+      "label": "labels/solar_Tue_Jun_20_10__53__19_2017_L_0.0781212436894_I_0.782996078431_label_ground-truth.png",
+      "imageSha256": "4fdef746ce27586312a6101273d980473a99d8db722753414311711d6daedf78",
+      "labelSha256": "592e98884df313844e1cc38bea7ac8f4a16cbc1088d43640a309e3cf4f89d89a"
+    },
+    {
+      "id": "solar_Tue_Jun_20_11__24__34_2017_L_0.0307713782381_I_0.814737254902",
+      "image": "images/solar_Tue_Jun_20_11__24__34_2017_L_0.0307713782381_I_0.814737254902.png",
+      "label": "labels/solar_Tue_Jun_20_11__24__34_2017_L_0.0307713782381_I_0.814737254902_label_ground-truth.png",
+      "imageSha256": "b83af25cae92927714ace9324f90791042599ac24736aedd3ed8767c270cd95e",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_20_11__8__54_2017_L_0.0561081503999_I_0.611494117647",
+      "image": "images/solar_Tue_Jun_20_11__8__54_2017_L_0.0561081503999_I_0.611494117647.png",
+      "label": "labels/solar_Tue_Jun_20_11__8__54_2017_L_0.0561081503999_I_0.611494117647_label_ground-truth.png",
+      "imageSha256": "aa10cd904c5946bdf7bbbbfa568ac46643a306c4048b6f1bc6c6e3c955fafffb",
+      "labelSha256": "e26c7f409e0fd2fbef7623b041a815024d6eff215afc26839913234a5cff1fd4"
+    },
+    {
+      "id": "solar_Tue_Jun_20_9__43__29_2017_L_0.145476417638_I_0.47268627451",
+      "image": "images/solar_Tue_Jun_20_9__43__29_2017_L_0.145476417638_I_0.47268627451.png",
+      "label": "labels/solar_Tue_Jun_20_9__43__29_2017_L_0.145476417638_I_0.47268627451_label_ground-truth.png",
+      "imageSha256": "6bc1d72d4f3915e750bb6a9214fe3f3645714a769d0ff5a72cbbd77aeb4ee14e",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_11__17__4_2017_L_0.833389010421_I_0.727819607843",
+      "image": "images/solar_Tue_Jun_27_11__17__4_2017_L_0.833389010421_I_0.727819607843.png",
+      "label": "labels/solar_Tue_Jun_27_11__17__4_2017_L_0.833389010421_I_0.727819607843_label_ground-truth.png",
+      "imageSha256": "667c22c82ed2929e0dd35b14a2854b74a6dc3a4554916017a380773a8b6ddb8a",
+      "labelSha256": "b32e992c86cd77b76e6c9e4365685061fb8b989ea9156752cb7d9e837711fde2"
+    },
+    {
+      "id": "solar_Tue_Jun_27_12__19__29_2017_L_0.404695089315_I_0.783964705882",
+      "image": "images/solar_Tue_Jun_27_12__19__29_2017_L_0.404695089315_I_0.783964705882.png",
+      "label": "labels/solar_Tue_Jun_27_12__19__29_2017_L_0.404695089315_I_0.783964705882_label_ground-truth.png",
+      "imageSha256": "c7c6a306d99bbd3860d029fb2f882438e71c94dcceea7c06b37eb64fe3730891",
+      "labelSha256": "88f7248ba35cd9d353979a7c04ba08cc57d5897b340488489ee6e17f6a17a5bb"
+    },
+    {
+      "id": "solar_Tue_Jun_27_12__47__52_2017_L_0.0342340873381_I_0.52911372549",
+      "image": "images/solar_Tue_Jun_27_12__47__52_2017_L_0.0342340873381_I_0.52911372549.png",
+      "label": "labels/solar_Tue_Jun_27_12__47__52_2017_L_0.0342340873381_I_0.52911372549_label_ground-truth.png",
+      "imageSha256": "68d091ac0f366b46310fb3dcfc6133d46849a0abbc1256e30422539a0838e500",
+      "labelSha256": "aaa60b277129c5449967715757bcfaf7291c140f1184aa08376e13c6497eb6ff"
+    },
+    {
+      "id": "solar_Tue_Jun_27_13__26__19_2017_L_0.0252134729017_I_0.670976470588",
+      "image": "images/solar_Tue_Jun_27_13__26__19_2017_L_0.0252134729017_I_0.670976470588.png",
+      "label": "labels/solar_Tue_Jun_27_13__26__19_2017_L_0.0252134729017_I_0.670976470588_label_ground-truth.png",
+      "imageSha256": "fad865feee2075be3e589b295717594f1e55d7684c54a6c162f445b86e4888bc",
+      "labelSha256": "17e8efda22fa31ba8a90f5217f957df1aeb531de3ee47f8e628df8453ad7df42"
+    },
+    {
+      "id": "solar_Tue_Jun_27_13__52__36_2017_L_0.0215941674632_I_0.352854901961",
+      "image": "images/solar_Tue_Jun_27_13__52__36_2017_L_0.0215941674632_I_0.352854901961.png",
+      "label": "labels/solar_Tue_Jun_27_13__52__36_2017_L_0.0215941674632_I_0.352854901961_label_ground-truth.png",
+      "imageSha256": "a4dfb8cc9b82bb6d3d56267bd2a29594cd4ecd8db2ba3aa428ccda158901e7ba",
+      "labelSha256": "122095434e03a51a3f71f49f5ed3d1fd49cf88f339a9afe725166322ff45d0c4"
+    },
+    {
+      "id": "solar_Tue_Jun_27_14__22__0_2017_L_0.0264621527833_I_0.49497254902",
+      "image": "images/solar_Tue_Jun_27_14__22__0_2017_L_0.0264621527833_I_0.49497254902.png",
+      "label": "labels/solar_Tue_Jun_27_14__22__0_2017_L_0.0264621527833_I_0.49497254902_label_ground-truth.png",
+      "imageSha256": "f0617bbfb2b880a63fd05937b7720e5419f907b8bd01979e6a2b263d9edbdff1",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_14__46__26_2017_L_0.0182826252686_I_0.282921568627",
+      "image": "images/solar_Tue_Jun_27_14__46__26_2017_L_0.0182826252686_I_0.282921568627.png",
+      "label": "labels/solar_Tue_Jun_27_14__46__26_2017_L_0.0182826252686_I_0.282921568627_label_ground-truth.png",
+      "imageSha256": "5ff09b3e160211ddf8f439ff992449789ba34b405157e0ac8dae5dbcf6a490b3",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_15__14__9_2017_L_0.0145060509628_I_0.337654901961",
+      "image": "images/solar_Tue_Jun_27_15__14__9_2017_L_0.0145060509628_I_0.337654901961.png",
+      "label": "labels/solar_Tue_Jun_27_15__14__9_2017_L_0.0145060509628_I_0.337654901961_label_ground-truth.png",
+      "imageSha256": "3f7fb045cbf325a7c2281061d3f1de65a0adff3d9b741c45c67db203804f313c",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_15__39__56_2017_L_0.024970377847_I_0.357443137255",
+      "image": "images/solar_Tue_Jun_27_15__39__56_2017_L_0.024970377847_I_0.357443137255.png",
+      "label": "labels/solar_Tue_Jun_27_15__39__56_2017_L_0.024970377847_I_0.357443137255_label_ground-truth.png",
+      "imageSha256": "d33272390a5adb66d1ca0458bffe5523871581ef71395310261637f26c1b58ea",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_15__9__31_2017_L_0.012104674959_I_0.270192156863",
+      "image": "images/solar_Tue_Jun_27_15__9__31_2017_L_0.012104674959_I_0.270192156863.png",
+      "label": "labels/solar_Tue_Jun_27_15__9__31_2017_L_0.012104674959_I_0.270192156863_label_ground-truth.png",
+      "imageSha256": "9aba7143d886378d660b5ac065be295d0745c7edd94d16e0e81cca7386413b6e",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_16__35__6_2017_L_0.096108612223_I_0.190062745098",
+      "image": "images/solar_Tue_Jun_27_16__35__6_2017_L_0.096108612223_I_0.190062745098.png",
+      "label": "labels/solar_Tue_Jun_27_16__35__6_2017_L_0.096108612223_I_0.190062745098_label_ground-truth.png",
+      "imageSha256": "9e58632d42a05b6e6cebd166630b56d3d5ec3de4187ed809462c688fe2de743d",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_17__10__30_2017_L_0.027027027027_I_0.119270588235",
+      "image": "images/solar_Tue_Jun_27_17__10__30_2017_L_0.027027027027_I_0.119270588235.png",
+      "label": "labels/solar_Tue_Jun_27_17__10__30_2017_L_0.027027027027_I_0.119270588235_label_ground-truth.png",
+      "imageSha256": "2747278fc24f7e23df4507cd9650f82424da7f681864a376d742fd43d34beb3f",
+      "labelSha256": "3a256940ba17948d79e366ab962f4f9ed941ab48552a658685c86cbc20ee0d35"
+    },
+    {
+      "id": "solar_Tue_Jun_27_17__45__7_2017_L_0.00912948437701_I_0.0914941176471",
+      "image": "images/solar_Tue_Jun_27_17__45__7_2017_L_0.00912948437701_I_0.0914941176471.png",
+      "label": "labels/solar_Tue_Jun_27_17__45__7_2017_L_0.00912948437701_I_0.0914941176471_label_ground-truth.png",
+      "imageSha256": "f52496e1592adcc2461053239b901f1efc98d681cbb4e5ffc9c7cd235b30f9bf",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Tue_Jun_27_8__1__54_2017_L_0.0536074871381_I_0.223337254902",
+      "image": "images/solar_Tue_Jun_27_8__1__54_2017_L_0.0536074871381_I_0.223337254902.png",
+      "label": "labels/solar_Tue_Jun_27_8__1__54_2017_L_0.0536074871381_I_0.223337254902_label_ground-truth.png",
+      "imageSha256": "964d0c173541a891377bb296419a583d5adc13f12b6cf8c1cf4a33c1e0d04055",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_14_10__39__14_2017_L_0.0680415184002_I_0.689890196078",
+      "image": "images/solar_Wed_Jun_14_10__39__14_2017_L_0.0680415184002_I_0.689890196078.png",
+      "label": "labels/solar_Wed_Jun_14_10__39__14_2017_L_0.0680415184002_I_0.689890196078_label_ground-truth.png",
+      "imageSha256": "6529f0d986205bec7376f198f073761238649face364b3edc585405b764a000d",
+      "labelSha256": "117cf7cc1345a296cfd522d1aed642e6b10a03aef6f577d187d6314ec4f6b941"
+    },
+    {
+      "id": "solar_Wed_Jun_14_11__12__9_2017_L_0.0445936453042_I_0.290290196078",
+      "image": "images/solar_Wed_Jun_14_11__12__9_2017_L_0.0445936453042_I_0.290290196078.png",
+      "label": "labels/solar_Wed_Jun_14_11__12__9_2017_L_0.0445936453042_I_0.290290196078_label_ground-truth.png",
+      "imageSha256": "062d62f9fa6f776d45965d2866c68ac7f2bac33466b5b57b7a2908c2e0997bee",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_14_11__3__59_2017_L_0.196521321997_I_0.474149019608",
+      "image": "images/solar_Wed_Jun_14_11__3__59_2017_L_0.196521321997_I_0.474149019608.png",
+      "label": "labels/solar_Wed_Jun_14_11__3__59_2017_L_0.196521321997_I_0.474149019608_label_ground-truth.png",
+      "imageSha256": "8fbfd091d3a730c63d75141af39df54dccf13c40065b32d9af8f7fada7f05603",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_14_12__16__17_2017_L_0.27105056194_I_0.772882352941",
+      "image": "images/solar_Wed_Jun_14_12__16__17_2017_L_0.27105056194_I_0.772882352941.png",
+      "label": "labels/solar_Wed_Jun_14_12__16__17_2017_L_0.27105056194_I_0.772882352941_label_ground-truth.png",
+      "imageSha256": "44ddffa1f3fe857475ca10a2612ba3edd4f766fbd8698fccda9e012ee0f15499",
+      "labelSha256": "c1f37c5944d175bc726e2abbcea098686d193492d87eda462312ea35a3e9ab2a"
+    },
+    {
+      "id": "solar_Wed_Jun_14_12__42__49_2017_L_0.143425039047_I_0.833584313725",
+      "image": "images/solar_Wed_Jun_14_12__42__49_2017_L_0.143425039047_I_0.833584313725.png",
+      "label": "labels/solar_Wed_Jun_14_12__42__49_2017_L_0.143425039047_I_0.833584313725_label_ground-truth.png",
+      "imageSha256": "d5a85066fab8e24b330c442728f88ccfee5b83e0dd81d1f7ecb47568c8b43073",
+      "labelSha256": "27012797349082e4474b213b290046f5c38887fddc94744a5d392bb1e06203a0"
+    },
+    {
+      "id": "solar_Wed_Jun_14_13__12__58_2017_L_0.16850017988_I_0.414219607843",
+      "image": "images/solar_Wed_Jun_14_13__12__58_2017_L_0.16850017988_I_0.414219607843.png",
+      "label": "labels/solar_Wed_Jun_14_13__12__58_2017_L_0.16850017988_I_0.414219607843_label_ground-truth.png",
+      "imageSha256": "2f3bd1f88df81a69438180f15a21b459dd758baf2eaa4c96a4b5855c2fcfd5dd",
+      "labelSha256": "1a944d1376d5d8c55d19987215018bc1cc69c52b44517c3afbd2ca2b46101b50"
+    },
+    {
+      "id": "solar_Wed_Jun_14_13__38__45_2017_L_0.161556967491_I_0.317862745098",
+      "image": "images/solar_Wed_Jun_14_13__38__45_2017_L_0.161556967491_I_0.317862745098.png",
+      "label": "labels/solar_Wed_Jun_14_13__38__45_2017_L_0.161556967491_I_0.317862745098_label_ground-truth.png",
+      "imageSha256": "8954a02f24e6eb8134fa9a5a695852b0cebd3285e378c8179b374f6be6b7b4ef",
+      "labelSha256": "a475fbdad8648f0c2d3d47a259272367d3bfc57240e2ecbc5b4793d9df230988"
+    },
+    {
+      "id": "solar_Wed_Jun_14_14__10__55_2017_L_0.103288327253_I_0.625623529412",
+      "image": "images/solar_Wed_Jun_14_14__10__55_2017_L_0.103288327253_I_0.625623529412.png",
+      "label": "labels/solar_Wed_Jun_14_14__10__55_2017_L_0.103288327253_I_0.625623529412_label_ground-truth.png",
+      "imageSha256": "a75c32396f020ddb35c2f80961baf331e0786d2d69bedeadceda92ac7e1e066d",
+      "labelSha256": "45d2b98a28af236104a742b4b472c8c39ed707318a27b582175f88e0095b56dc"
+    },
+    {
+      "id": "solar_Wed_Jun_14_14__3__15_2017_L_0.114580395139_I_0.639537254902",
+      "image": "images/solar_Wed_Jun_14_14__3__15_2017_L_0.114580395139_I_0.639537254902.png",
+      "label": "labels/solar_Wed_Jun_14_14__3__15_2017_L_0.114580395139_I_0.639537254902_label_ground-truth.png",
+      "imageSha256": "aaf859dcc893b435cf8501433b5ae1e1b01c740b819b784f1edc856ead7cdf52",
+      "labelSha256": "87e67312059a296ca9c86f9ac53e9f56af0c855e47535325e9aac5d5cf3c9a5a"
+    },
+    {
+      "id": "solar_Wed_Jun_14_15__12__51_2017_L_0.112998429701_I_0.559403921569",
+      "image": "images/solar_Wed_Jun_14_15__12__51_2017_L_0.112998429701_I_0.559403921569.png",
+      "label": "labels/solar_Wed_Jun_14_15__12__51_2017_L_0.112998429701_I_0.559403921569_label_ground-truth.png",
+      "imageSha256": "57e3fe92e2d1f7c3eb5ca21d9b524d6926c92d3acd9583997129ecd834d65e1a",
+      "labelSha256": "f9720b77f4fc4ade5c3fcb67433793184d895d65dbb733a915b9805824518e56"
+    },
+    {
+      "id": "solar_Wed_Jun_14_15__38__41_2017_L_0.11905199032_I_0.469921568627",
+      "image": "images/solar_Wed_Jun_14_15__38__41_2017_L_0.11905199032_I_0.469921568627.png",
+      "label": "labels/solar_Wed_Jun_14_15__38__41_2017_L_0.11905199032_I_0.469921568627_label_ground-truth.png",
+      "imageSha256": "99da0c5c4190546496ca96f5c756b50a8fba9ea7457eb53e3a7b5c103694b5ff",
+      "labelSha256": "4c2efa8adf7fd96fca8c0e772ddd561a4514e5da27386e952c1aa2c6e9609a89"
+    },
+    {
+      "id": "solar_Wed_Jun_14_16__0__35_2017_L_0.124715560168_I_0.41188627451",
+      "image": "images/solar_Wed_Jun_14_16__0__35_2017_L_0.124715560168_I_0.41188627451.png",
+      "label": "labels/solar_Wed_Jun_14_16__0__35_2017_L_0.124715560168_I_0.41188627451_label_ground-truth.png",
+      "imageSha256": "bbe70d204eda39647a074fca0d77b21621373554bf36243d0a1257a029adc6e0",
+      "labelSha256": "3ea5359e17953b4f8d20e0c82a3e55fe90bbb71963f23ca9785f476a917d6f10"
+    },
+    {
+      "id": "solar_Wed_Jun_14_16__36__1_2017_L_0.152428790048_I_0.317756862745",
+      "image": "images/solar_Wed_Jun_14_16__36__1_2017_L_0.152428790048_I_0.317756862745.png",
+      "label": "labels/solar_Wed_Jun_14_16__36__1_2017_L_0.152428790048_I_0.317756862745_label_ground-truth.png",
+      "imageSha256": "26d1710f2c93f0ee8a32f54b8135007e408f231750aa87e1aa32ab906bd3633d",
+      "labelSha256": "3a136f57d4699dfde2ee90e1d84890d177d9b1806ee349f84dcd3ef593cd90d6"
+    },
+    {
+      "id": "solar_Wed_Jun_14_16__57__51_2017_L_0.153392721131_I_0.236839215686",
+      "image": "images/solar_Wed_Jun_14_16__57__51_2017_L_0.153392721131_I_0.236839215686.png",
+      "label": "labels/solar_Wed_Jun_14_16__57__51_2017_L_0.153392721131_I_0.236839215686_label_ground-truth.png",
+      "imageSha256": "8804775f33e9c3d8fdfe993549c891fed1c05ada0fe59b328116327f1c068a14",
+      "labelSha256": "09a25f43fa43a2c60eeae74e8402b1c61c1059f9f3eb1402441b789ee87f1f5f"
+    },
+    {
+      "id": "solar_Wed_Jun_14_17__8__28_2017_L_0.162131340936_I_0.199450980392",
+      "image": "images/solar_Wed_Jun_14_17__8__28_2017_L_0.162131340936_I_0.199450980392.png",
+      "label": "labels/solar_Wed_Jun_14_17__8__28_2017_L_0.162131340936_I_0.199450980392_label_ground-truth.png",
+      "imageSha256": "847240cc59acdafc6feb03698ba631a739b99cbec40323c874387c892e09c893",
+      "labelSha256": "b18e64d578e66f0bf36903b964fca3f4c76d8769e0d5eacc92cba040f954e343"
+    },
+    {
+      "id": "solar_Wed_Jun_14_7__21__39_2017_L_0.0266278872762_I_0.138878431373",
+      "image": "images/solar_Wed_Jun_14_7__21__39_2017_L_0.0266278872762_I_0.138878431373.png",
+      "label": "labels/solar_Wed_Jun_14_7__21__39_2017_L_0.0266278872762_I_0.138878431373_label_ground-truth.png",
+      "imageSha256": "aa4ee164681d85721001081aca0f6bacdd1528c7a92307998a57463721f99f68",
+      "labelSha256": "b28823af32a283dbf4f05ab5fc7ba56913bc1d4241986900351fae60eb88df7a"
+    },
+    {
+      "id": "solar_Wed_Jun_14_7__58__37_2017_L_0.0910489080283_I_0.127490196078",
+      "image": "images/solar_Wed_Jun_14_7__58__37_2017_L_0.0910489080283_I_0.127490196078.png",
+      "label": "labels/solar_Wed_Jun_14_7__58__37_2017_L_0.0910489080283_I_0.127490196078_label_ground-truth.png",
+      "imageSha256": "f79b655adc3a521ce71772926558be4010be3857f9a4f23490a368ec5dabecec",
+      "labelSha256": "5b2eaee5d6ce81c46ab5233e3cda52bde6b61b9b65a45cf0e37c9fd77c78218f"
+    },
+    {
+      "id": "solar_Wed_Jun_14_8__36__38_2017_L_0.045657616967_I_0.159756862745",
+      "image": "images/solar_Wed_Jun_14_8__36__38_2017_L_0.045657616967_I_0.159756862745.png",
+      "label": "labels/solar_Wed_Jun_14_8__36__38_2017_L_0.045657616967_I_0.159756862745_label_ground-truth.png",
+      "imageSha256": "0d7c0b513e40d4897e791f6c967c53aed83179fef7843582197962b91cc24633",
+      "labelSha256": "8f72018507641bd03f53dda5119a1152d9cce69d45e501d2006c440cef45b747"
+    },
+    {
+      "id": "solar_Wed_Jun_14_9__12__46_2017_L_0.0732642057238_I_0.23637254902",
+      "image": "images/solar_Wed_Jun_14_9__12__46_2017_L_0.0732642057238_I_0.23637254902.png",
+      "label": "labels/solar_Wed_Jun_14_9__12__46_2017_L_0.0732642057238_I_0.23637254902_label_ground-truth.png",
+      "imageSha256": "ee1320bfcbc4207ce7faf1a5dd58bdec5994e3f4310f7ffd765bc60a64c268dd",
+      "labelSha256": "f602ba7d10b656d9a28ba6ab62ac1c62865ef274310cedf6638e2fc6c0fef131"
+    },
+    {
+      "id": "solar_Wed_Jun_14_9__38__6_2017_L_0.215779667082_I_0.317807843137",
+      "image": "images/solar_Wed_Jun_14_9__38__6_2017_L_0.215779667082_I_0.317807843137.png",
+      "label": "labels/solar_Wed_Jun_14_9__38__6_2017_L_0.215779667082_I_0.317807843137_label_ground-truth.png",
+      "imageSha256": "d9970d2b9c8c940a780075dbae450bf031b165736aabc47bf7d5446dab895a52",
+      "labelSha256": "1c35d0e2f7d9d3cabf528ae59b6ed088b978da34fee8b55c75677971fcfa9d25"
+    },
+    {
+      "id": "solar_Wed_Jun_21_10__10__29_2017_L_0.0418221767397_I_0.260580392157",
+      "image": "images/solar_Wed_Jun_21_10__10__29_2017_L_0.0418221767397_I_0.260580392157.jpg",
+      "label": "labels/solar_Wed_Jun_21_10__10__29_2017_L_0.0418221767397_I_0.260580392157_label_ground-truth.png",
+      "imageSha256": "c5e0f19231eb563437db0b6e045b935414d1d8dc253476fb9a6c8d31b0a33d8b",
+      "labelSha256": "b2c770c7c5664db4f847f1580b0dc7ec3cae13c7e417ec41f3aebff21f7b2dc6"
+    },
+    {
+      "id": "solar_Wed_Jun_21_10__40__39_2017_L_0.123754188049_I_0.369866666667",
+      "image": "images/solar_Wed_Jun_21_10__40__39_2017_L_0.123754188049_I_0.369866666667.png",
+      "label": "labels/solar_Wed_Jun_21_10__40__39_2017_L_0.123754188049_I_0.369866666667_label_ground-truth.png",
+      "imageSha256": "543749c8680d46712828c381947a8bd8634809f161f5add4e31ab42ba851751c",
+      "labelSha256": "49779914a73eaf65b088ad740a4b1bdddcdecaba4ffd57853a76826ce78fffcf"
+    },
+    {
+      "id": "solar_Wed_Jun_21_11__15__6_2017_L_0.034201729989_I_0.768450980392",
+      "image": "images/solar_Wed_Jun_21_11__15__6_2017_L_0.034201729989_I_0.768450980392.png",
+      "label": "labels/solar_Wed_Jun_21_11__15__6_2017_L_0.034201729989_I_0.768450980392_label_ground-truth.png",
+      "imageSha256": "0d7747613f4671003a4c2e1f23230c5fa596a87e5f3acd155957098b1154c947",
+      "labelSha256": "1cf3869f739a86c6520ed28b4f909e0f2db7cfb2299741edecd1848791ac3d48"
+    },
+    {
+      "id": "solar_Wed_Jun_21_11__57__24_2017_L_0.0218498706181_I_0.337956862745",
+      "image": "images/solar_Wed_Jun_21_11__57__24_2017_L_0.0218498706181_I_0.337956862745.png",
+      "label": "labels/solar_Wed_Jun_21_11__57__24_2017_L_0.0218498706181_I_0.337956862745_label_ground-truth.png",
+      "imageSha256": "3820d93e5c1b29f7ab413dfe8eb8d6fec7a70fc30eb987bc199145f797880eac",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_12__39__5_2017_L_0.0201788652937_I_0.745878431373",
+      "image": "images/solar_Wed_Jun_21_12__39__5_2017_L_0.0201788652937_I_0.745878431373.png",
+      "label": "labels/solar_Wed_Jun_21_12__39__5_2017_L_0.0201788652937_I_0.745878431373_label_ground-truth.png",
+      "imageSha256": "66d70e30b3e13feb8afaa54213213b21a5b167256226e54a99e15730aee7b1f5",
+      "labelSha256": "7287f5e162934ea69c30a089c1761509cb647160ad2b1fd7c1d57216be23afa7"
+    },
+    {
+      "id": "solar_Wed_Jun_21_13__1__50_2017_L_0.279282357178_I_0.849403921569",
+      "image": "images/solar_Wed_Jun_21_13__1__50_2017_L_0.279282357178_I_0.849403921569.png",
+      "label": "labels/solar_Wed_Jun_21_13__1__50_2017_L_0.279282357178_I_0.849403921569_label_ground-truth.png",
+      "imageSha256": "7168d2e7f59f23163998d2c66411f9653480853a004499bdfe8a5ca580a4beae",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_14__15__12_2017_L_0.032425273918_I_0.379031372549",
+      "image": "images/solar_Wed_Jun_21_14__15__12_2017_L_0.032425273918_I_0.379031372549.png",
+      "label": "labels/solar_Wed_Jun_21_14__15__12_2017_L_0.032425273918_I_0.379031372549_label_ground-truth.png",
+      "imageSha256": "478ce0ec842279b6548647c07f708b7e7c93832729f338764c50395c1401464b",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_14__57__9_2017_L_0.0489100331114_I_0.637184313725",
+      "image": "images/solar_Wed_Jun_21_14__57__9_2017_L_0.0489100331114_I_0.637184313725.png",
+      "label": "labels/solar_Wed_Jun_21_14__57__9_2017_L_0.0489100331114_I_0.637184313725_label_ground-truth.png",
+      "imageSha256": "b8c79c8f7b9bd0a8f7ab9f1400eac06df4b2cbae9c91723b854d0cb2b8349434",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_15__48__2_2017_L_0.00192107995846_I_0.151058823529",
+      "image": "images/solar_Wed_Jun_21_15__48__2_2017_L_0.00192107995846_I_0.151058823529.png",
+      "label": "labels/solar_Wed_Jun_21_15__48__2_2017_L_0.00192107995846_I_0.151058823529_label_ground-truth.png",
+      "imageSha256": "5fe1c4d2ab2c04c211851394425fc2cf3f766ec811975e12623ea90b8b8b3a47",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_16__40__1_2017_L_0.024154589372_I_0.227294117647",
+      "image": "images/solar_Wed_Jun_21_16__40__1_2017_L_0.024154589372_I_0.227294117647.png",
+      "label": "labels/solar_Wed_Jun_21_16__40__1_2017_L_0.024154589372_I_0.227294117647_label_ground-truth.png",
+      "imageSha256": "f5b17610db9e5f540e32bf1c4d58e0485451514a26a22389d4f02b561e4a9b8b",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_17__31__3_2017_L_0.0028150511401_I_0.0835843137255",
+      "image": "images/solar_Wed_Jun_21_17__31__3_2017_L_0.0028150511401_I_0.0835843137255.png",
+      "label": "labels/solar_Wed_Jun_21_17__31__3_2017_L_0.0028150511401_I_0.0835843137255_label_ground-truth.png",
+      "imageSha256": "bbffaf18af2d2052c02c8210b10fced751c7707a862e633dd1262f138a9ccf17",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    },
+    {
+      "id": "solar_Wed_Jun_21_6__19__58_2017_L_0.153178452898_I_0.0153607843137",
+      "image": "images/solar_Wed_Jun_21_6__19__58_2017_L_0.153178452898_I_0.0153607843137.png",
+      "label": "labels/solar_Wed_Jun_21_6__19__58_2017_L_0.153178452898_I_0.0153607843137_label_ground-truth.png",
+      "imageSha256": "a290e9901afc115fe94251196713518aa63c171576e3fd1ee1ca3a7e265a2b9c",
+      "labelSha256": "3f5aa0b38d32b74ffef19265b7e4c5c4fafb32db8c1f2ba8d34dc9afbdb47de1"
+    },
+    {
+      "id": "solar_Wed_Jun_21_6__46__24_2017_L_0.279822154952_I_0.0414549019608",
+      "image": "images/solar_Wed_Jun_21_6__46__24_2017_L_0.279822154952_I_0.0414549019608.png",
+      "label": "labels/solar_Wed_Jun_21_6__46__24_2017_L_0.279822154952_I_0.0414549019608_label_ground-truth.png",
+      "imageSha256": "ab2a506f9f31bc2010be1639169d2f578f4457172257014bb45e061b60483981",
+      "labelSha256": "a9f96b17f0bd9df1982102f23362eddfa7e98f091ba8660b435ddc2847817e33"
+    },
+    {
+      "id": "solar_Wed_Jun_21_7__19__20_2017_L_0.3581409633_I_0.153231372549",
+      "image": "images/solar_Wed_Jun_21_7__19__20_2017_L_0.3581409633_I_0.153231372549.png",
+      "label": "labels/solar_Wed_Jun_21_7__19__20_2017_L_0.3581409633_I_0.153231372549_label_ground-truth.png",
+      "imageSha256": "17915d9bf34e6648afd403b825b92fe90d136c472b02d831a5a25698e3114047",
+      "labelSha256": "ae443dd47976f4866b8e193eded3629e592472090c9511964e491ff824488c5c"
+    },
+    {
+      "id": "solar_Wed_Jun_21_7__42__50_2017_L_0.411062126052_I_0.174345098039",
+      "image": "images/solar_Wed_Jun_21_7__42__50_2017_L_0.411062126052_I_0.174345098039.png",
+      "label": "labels/solar_Wed_Jun_21_7__42__50_2017_L_0.411062126052_I_0.174345098039_label_ground-truth.png",
+      "imageSha256": "af877d9133a0eded07426ff7ca393f59413b2f58203c8eb20a539d63273fc7be",
+      "labelSha256": "0bf5bc9b572a8c84429a3db7864f3d7cdbc5e7c3e03e1de45307ec448f080688"
+    },
+    {
+      "id": "solar_Wed_Jun_21_8__12__34_2017_L_0.358771344081_I_0.164439215686",
+      "image": "images/solar_Wed_Jun_21_8__12__34_2017_L_0.358771344081_I_0.164439215686.png",
+      "label": "labels/solar_Wed_Jun_21_8__12__34_2017_L_0.358771344081_I_0.164439215686_label_ground-truth.png",
+      "imageSha256": "9b18e8a3217a0ca9d5abe5c08fc0fd11111d8466597eb3b04fcc7801635e3848",
+      "labelSha256": "4c2dee2705348202d4868ee7f4ab8746be7d8995091e32b1251461225fb8df34"
+    },
+    {
+      "id": "solar_Wed_Jun_21_8__36__44_2017_L_0.364417239476_I_0.390803921569",
+      "image": "images/solar_Wed_Jun_21_8__36__44_2017_L_0.364417239476_I_0.390803921569.png",
+      "label": "labels/solar_Wed_Jun_21_8__36__44_2017_L_0.364417239476_I_0.390803921569_label_ground-truth.png",
+      "imageSha256": "5c49a0f75a3957f93baa16fb326a87b50176a625c9f416561bf18dcd44c74cb4",
+      "labelSha256": "adc44da05924571ab721401a6220d41228aac7b532f9214c4bc8bbebf3556137"
+    },
+    {
+      "id": "solar_Wed_Jun_21_8__7__11_2017_L_0.337597892806_I_0.166749019608",
+      "image": "images/solar_Wed_Jun_21_8__7__11_2017_L_0.337597892806_I_0.166749019608.png",
+      "label": "labels/solar_Wed_Jun_21_8__7__11_2017_L_0.337597892806_I_0.166749019608_label_ground-truth.png",
+      "imageSha256": "3d855c1c001b550536261e7f52f7c658c74fbec713b4f7a2c59cda32054a8046",
+      "labelSha256": "9e3b397dcb7244fd8f195b2b3eb4211a27f0663b7596c795bde676255926d63a"
+    },
+    {
+      "id": "solar_Wed_Jun_21_9__34__31_2017_L_0.161228982504_I_0.575384313725",
+      "image": "images/solar_Wed_Jun_21_9__34__31_2017_L_0.161228982504_I_0.575384313725.png",
+      "label": "labels/solar_Wed_Jun_21_9__34__31_2017_L_0.161228982504_I_0.575384313725_label_ground-truth.png",
+      "imageSha256": "b07dd711064fcb1d756b67c9f9dc4dc14bf5dda7bf1b44066f815e5c6dfcf510",
+      "labelSha256": "b4de53970ef53cf9f4faef74b527ef2ac790de91e9e21d482689d3763aab659f"
+    },
+    {
+      "id": "solar_Wed_Jun_21_9__7__49_2017_L_0.225645316916_I_0.459266666667",
+      "image": "images/solar_Wed_Jun_21_9__7__49_2017_L_0.225645316916_I_0.459266666667.png",
+      "label": "labels/solar_Wed_Jun_21_9__7__49_2017_L_0.225645316916_I_0.459266666667_label_ground-truth.png",
+      "imageSha256": "34d3095cd771d70eb1938e9d107a3fe34e14fa8cf2f1155bcd971eb2cb6fd704",
+      "labelSha256": "e9dd6fea0a9017e4c780440d02c73fdae2f750f602804518ff1dd769efb55d1c"
+    },
+    {
+      "id": "solar_Wed_Jun_28_11__20__19_2017_L_0.635154192842_I_0.397643137255",
+      "image": "images/solar_Wed_Jun_28_11__20__19_2017_L_0.635154192842_I_0.397643137255.png",
+      "label": "labels/solar_Wed_Jun_28_11__20__19_2017_L_0.635154192842_I_0.397643137255_label_ground-truth.png",
+      "imageSha256": "c0b0f60ab7c73121415672215156884f815d785dc3ae8d817a4d3aa9ae4dedd0",
+      "labelSha256": "311e4bf0270f2b2b0ff652fcb05231552d523a816ac116eb6f53fa9aeee30e8f"
+    },
+    {
+      "id": "solar_Wed_Jun_28_11__56__55_2017_L_0.637704813618_I_0.492556862745",
+      "image": "images/solar_Wed_Jun_28_11__56__55_2017_L_0.637704813618_I_0.492556862745.png",
+      "label": "labels/solar_Wed_Jun_28_11__56__55_2017_L_0.637704813618_I_0.492556862745_label_ground-truth.png",
+      "imageSha256": "bdb3209ef7c9c71993dda4e291bc45599fc2860fe22a834d8e66ddf2fd73c12b",
+      "labelSha256": "0c2cb59ee6bb34e941379ef4651bd99d17f08c9fe1be03b6b904e89cd01a0fd6"
+    },
+    {
+      "id": "solar_Wed_Jun_28_13__10__6_2017_L_0.618813730039_I_0.69302745098",
+      "image": "images/solar_Wed_Jun_28_13__10__6_2017_L_0.618813730039_I_0.69302745098.png",
+      "label": "labels/solar_Wed_Jun_28_13__10__6_2017_L_0.618813730039_I_0.69302745098_label_ground-truth.png",
+      "imageSha256": "6ff8830351f78df88074770f9ea5ab3004609f9ff4b2d65c20b2a177b878304f",
+      "labelSha256": "b5c891be2a389e581d20d99e90a6c9e184ba216fb1a5ef00d5f4bd62f5d20b22"
+    },
+    {
+      "id": "solar_Wed_Jun_28_13__46__52_2017_L_0.652475642272_I_0.314752941176",
+      "image": "images/solar_Wed_Jun_28_13__46__52_2017_L_0.652475642272_I_0.314752941176.png",
+      "label": "labels/solar_Wed_Jun_28_13__46__52_2017_L_0.652475642272_I_0.314752941176_label_ground-truth.png",
+      "imageSha256": "366e70686c24152309f618fe8c115907f393e840a72e649e74aeaca78bca0637",
+      "labelSha256": "f0a706b00b537228643af6240c0e5e0fd8ca3afec31678dd845762ddd348d9c3"
+    },
+    {
+      "id": "solar_Wed_Jun_28_14__25__37_2017_L_0.618899902326_I_0.433615686275",
+      "image": "images/solar_Wed_Jun_28_14__25__37_2017_L_0.618899902326_I_0.433615686275.png",
+      "label": "labels/solar_Wed_Jun_28_14__25__37_2017_L_0.618899902326_I_0.433615686275_label_ground-truth.png",
+      "imageSha256": "f26190d5607824bdc35fe0281c77fb347f5bf98dba8b15f52295fbe25a5c8dcb",
+      "labelSha256": "15c40fedf9f0842cb46ad839fd79a26bfcb78030d0001d59629e65265d2806a7"
+    },
+    {
+      "id": "solar_Wed_Jun_28_14__53__57_2017_L_0.64371191744_I_0.57151372549",
+      "image": "images/solar_Wed_Jun_28_14__53__57_2017_L_0.64371191744_I_0.57151372549.png",
+      "label": "labels/solar_Wed_Jun_28_14__53__57_2017_L_0.64371191744_I_0.57151372549_label_ground-truth.png",
+      "imageSha256": "de8ae85a6521ab732b50de2ad65769e5f0b592fecb1418a9ed26f615ad27db68",
+      "labelSha256": "d7ca1ed80519f423366d384d637fe4fae29826842790f186290b2bd3e0276f8b"
+    },
+    {
+      "id": "solar_Wed_Jun_28_15__31__28_2017_L_0.659894213752_I_0.392207843137",
+      "image": "images/solar_Wed_Jun_28_15__31__28_2017_L_0.659894213752_I_0.392207843137.png",
+      "label": "labels/solar_Wed_Jun_28_15__31__28_2017_L_0.659894213752_I_0.392207843137_label_ground-truth.png",
+      "imageSha256": "024214b2b60222ee6169cbf4dcc21d8e00606efe3efebdccf50221e739390a75",
+      "labelSha256": "bc2383ffc88882232ad61293d63cd22083c412daea82e7643001f99b8807fc5b"
+    },
+    {
+      "id": "solar_Wed_Jun_28_16__23__8_2017_L_0.673707242044_I_0.362047058824",
+      "image": "images/solar_Wed_Jun_28_16__23__8_2017_L_0.673707242044_I_0.362047058824.png",
+      "label": "labels/solar_Wed_Jun_28_16__23__8_2017_L_0.673707242044_I_0.362047058824_label_ground-truth.png",
+      "imageSha256": "ff14ee07c1385322f60387399a1de22ccf9c6290b9bdc66b8433b0a37456abed",
+      "labelSha256": "81c5dcaa265d6a2dcc6aeed5dfedc52abdb8bffe522b466aab88e1b9bb8deccd"
+    },
+    {
+      "id": "solar_Wed_Jun_28_16__6__49_2017_L_0.669319581006_I_0.219760784314",
+      "image": "images/solar_Wed_Jun_28_16__6__49_2017_L_0.669319581006_I_0.219760784314.png",
+      "label": "labels/solar_Wed_Jun_28_16__6__49_2017_L_0.669319581006_I_0.219760784314_label_ground-truth.png",
+      "imageSha256": "0aaa1a4ddecec2da478ef21a313871021254a81fbe5b13e4c47abc22b008d6e0",
+      "labelSha256": "d6b36c37dfee3f1ca1db5da9773413f2876ed8d5c3604d5d6f07d1c092577bd7"
+    },
+    {
+      "id": "solar_Wed_Jun_28_7__9__49_2017_L_0.0067850003029_I_0.0647333333333",
+      "image": "images/solar_Wed_Jun_28_7__9__49_2017_L_0.0067850003029_I_0.0647333333333.png",
+      "label": "labels/solar_Wed_Jun_28_7__9__49_2017_L_0.0067850003029_I_0.0647333333333_label_ground-truth.png",
+      "imageSha256": "876428dd5d856e3bfbb47111c8bf07f0d3683a6822e24117f031b39741bc67a1",
+      "labelSha256": "e48ca7c6077e7fb3dfb418bfc074a6973464900d02c8ea3e144204c95f46091d"
+    }
+  ]
+}

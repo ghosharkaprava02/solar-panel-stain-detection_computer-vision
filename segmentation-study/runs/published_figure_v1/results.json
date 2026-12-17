@@ -1,0 +1,494 @@
+{
+  "status": "complete",
+  "manifestFingerprint": "0b36f7c37e02174e943a337e034a9d37ab070ce5964e30dae5bacf17820dd0ee",
+  "protocol": {
+    "source": "https://doi.org/10.3390/electronics13244859",
+    "figure": 16,
+    "registeredBeforeInference": "2026-12-11, after inspecting figure layout but before running any model on its extracted photographs.",
+    "reference": "Use only published (a) real-photo and (b) existing ground-truth columns. Do not use author model predictions in rows (c)-(f) as truth.",
+    "extract": "Automatic long content bands and white column separators; expect six bands and seven photograph columns. First two bands form seven pairs. Align binary references to photograph size by nearest neighbour; record native raster fraction and border/threshold sensitivity. No stain mask is redrawn.",
+    "systems": [
+      "unet_resnet34",
+      "segformer_b0",
+      "upernet_convnextv2_atto",
+      "upernet_mobilenetv4",
+      "deployed_balanced",
+      "deployed_sensitive"
+    ],
+    "thresholds": "All architecture/threshold/profile choices already locked using earlier validation. No fitting, calibration, winner selection or promotion using these seven outcomes.",
+    "overlap": "Compare exact decoded and close perceptual signatures with all 84 source candidates and 1,695 included publisher images. Exclude detected duplicates from the aggregate. No claim that these checks establish unseen-site independence.",
+    "metrics": [
+      "approximate raster-reference Dice and IoU",
+      "image-fraction coverage MAE pp",
+      "signed bias pp",
+      "per-image reference-threshold/border sensitivity"
+    ],
+    "limits": "Seven author-selected published examples, not a random field sample or the complete 100-image test set. Figure reproduction/resizing can affect boundaries. Real physical soiling is described by the paper; this is a limited external diagnostic, not broad real-panel area validation or statistically independent sites."
+  },
+  "included": 7,
+  "excludedDuplicateIds": [],
+  "results": {
+    "unet_resnet34": {
+      "n": 7,
+      "meanDice": 0.8477501531020158,
+      "meanIoU": 0.7407921068731058,
+      "coverageMAE_PP": 13.711670489227371,
+      "signedBiasPP": -13.711670489227371,
+      "perImage": [
+        {
+          "id": "figure16-01",
+          "coveragePct": 41.04382332643202,
+          "referenceCoveragePct": 63.96480331262941,
+          "absoluteErrorPP": 22.920979986197388,
+          "signedErrorPP": -22.920979986197388,
+          "dice": 0.7529533542546375,
+          "iou": 0.6037892462351283
+        },
+        {
+          "id": "figure16-02",
+          "coveragePct": 70.00690131124914,
+          "referenceCoveragePct": 95.83937198067632,
+          "absoluteErrorPP": 25.83247066942718,
+          "signedErrorPP": -25.83247066942718,
+          "dice": 0.840202029659452,
+          "iou": 0.7244382652374759
+        },
+        {
+          "id": "figure16-03",
+          "coveragePct": 88.58674213189263,
+          "referenceCoveragePct": 96.29963124946403,
+          "absoluteErrorPP": 7.712889117571393,
+          "signedErrorPP": -7.712889117571393,
+          "dice": 0.9521605224586727,
+          "iou": 0.9086893010490903
+        },
+        {
+          "id": "figure16-04",
+          "coveragePct": 38.41011042097999,
+          "referenceCoveragePct": 42.121290545203586,
+          "absoluteErrorPP": 3.7111801242235956,
+          "signedErrorPP": -3.7111801242235956,
+          "dice": 0.7868497729025623,
+          "iou": 0.6486004415011037
+        },
+        {
+          "id": "figure16-05",
+          "coveragePct": 80.76635272868018,
+          "referenceCoveragePct": 99.34374059261171,
+          "absoluteErrorPP": 18.577387863931534,
+          "signedErrorPP": -18.577387863931534,
+          "dice": 0.8953272366944438,
+          "iou": 0.8104909131780533
+        },
+        {
+          "id": "figure16-06",
+          "coveragePct": 26.605417529330573,
+          "referenceCoveragePct": 36.62784679089027,
+          "absoluteErrorPP": 10.022429261559694,
+          "signedErrorPP": -10.022429261559694,
+          "dice": 0.8337244201909959,
+          "iou": 0.7148605652255288
+        },
+        {
+          "id": "figure16-07",
+          "coveragePct": 48.59789040391047,
+          "referenceCoveragePct": 55.80224680559128,
+          "absoluteErrorPP": 7.204356401680812,
+          "signedErrorPP": -7.204356401680812,
+          "dice": 0.8730337355533468,
+          "iou": 0.7746760156853598
+        }
+      ]
+    },
+    "segformer_b0": {
+      "n": 7,
+      "meanDice": 0.8995914391182137,
+      "meanIoU": 0.8264956458675602,
+      "coverageMAE_PP": 6.440220941098883,
+      "signedBiasPP": -2.622809918718917,
+      "perImage": [
+        {
+          "id": "figure16-01",
+          "coveragePct": 51.22153209109731,
+          "referenceCoveragePct": 63.96480331262941,
+          "absoluteErrorPP": 12.743271221532098,
+          "signedErrorPP": -12.743271221532098,
+          "dice": 0.8452413049339444,
+          "iou": 0.7319635769320569
+        },
+        {
+          "id": "figure16-02",
+          "coveragePct": 88.37819185645273,
+          "referenceCoveragePct": 95.83937198067632,
+          "absoluteErrorPP": 7.4611801242235885,
+          "signedErrorPP": -7.4611801242235885,
+          "dice": 0.9507316958954787,
+          "iou": 0.906090169860666
+        },
+        {
+          "id": "figure16-03",
+          "coveragePct": 95.56984821198868,
+          "referenceCoveragePct": 96.29963124946403,
+          "absoluteErrorPP": 0.7297830374753431,
+          "signedErrorPP": -0.7297830374753431,
+          "dice": 0.9872485351235144,
+          "iou": 0.974818175398955
+        },
+        {
+          "id": "figure16-04",
+          "coveragePct": 55.482229123533465,
+          "referenceCoveragePct": 42.121290545203586,
+          "absoluteErrorPP": 13.360938578329879,
+          "signedErrorPP": 13.360938578329879,
+          "dice": 0.7464602004560641,
+          "iou": 0.5954818512564515
+        },
+        {
+          "id": "figure16-05",
+          "coveragePct": 96.36864060551326,
+          "referenceCoveragePct": 99.34374059261171,
+          "absoluteErrorPP": 2.975099987098446,
+          "signedErrorPP": -2.975099987098446,
+          "dice": 0.981449823111912,
+          "iou": 0.963575330290034
+        },
+        {
+          "id": "figure16-06",
+          "coveragePct": 30.725500345065566,
+          "referenceCoveragePct": 36.62784679089027,
+          "absoluteErrorPP": 5.902346445824701,
+          "signedErrorPP": -5.902346445824701,
+          "dice": 0.9003022695834828,
+          "iou": 0.8186815746564174
+        },
+        {
+          "id": "figure16-07",
+          "coveragePct": 53.89331961238316,
+          "referenceCoveragePct": 55.80224680559128,
+          "absoluteErrorPP": 1.9089271932081218,
+          "signedErrorPP": -1.9089271932081218,
+          "dice": 0.8857062447230996,
+          "iou": 0.794858842678341
+        }
+      ]
+    },
+    "upernet_convnextv2_atto": {
+      "n": 7,
+      "meanDice": 0.8981045520154988,
+      "meanIoU": 0.8237023912504815,
+      "coverageMAE_PP": 6.5575127004226585,
+      "signedBiasPP": -3.1427199760264886,
+      "perImage": [
+        {
+          "id": "figure16-01",
+          "coveragePct": 51.95048309178743,
+          "referenceCoveragePct": 63.96480331262941,
+          "absoluteErrorPP": 12.014320220841974,
+          "signedErrorPP": -12.014320220841974,
+          "dice": 0.8438851223124382,
+          "iou": 0.7299318939657281
+        },
+        {
+          "id": "figure16-02",
+          "coveragePct": 85.32608695652173,
+          "referenceCoveragePct": 95.83937198067632,
+          "absoluteErrorPP": 10.513285024154584,
+          "signedErrorPP": -10.513285024154584,
+          "dice": 0.9358164251667802,
+          "iou": 0.8793749944068084
+        },
+        {
+          "id": "figure16-03",
+          "coveragePct": 93.08035331446702,
+          "referenceCoveragePct": 96.29963124946403,
+          "absoluteErrorPP": 3.2192779349970095,
+          "signedErrorPP": -3.2192779349970095,
+          "dice": 0.9774402724193519,
+          "iou": 0.9558759709146304
+        },
+        {
+          "id": "figure16-04",
+          "coveragePct": 54.000172532781235,
+          "referenceCoveragePct": 42.121290545203586,
+          "absoluteErrorPP": 11.87888198757765,
+          "signedErrorPP": 11.87888198757765,
+          "dice": 0.746643452039058,
+          "iou": 0.595715124522033
+        },
+        {
+          "id": "figure16-05",
+          "coveragePct": 97.89360512622028,
+          "referenceCoveragePct": 99.34374059261171,
+          "absoluteErrorPP": 1.4501354663914299,
+          "signedErrorPP": -1.4501354663914299,
+          "dice": 0.9890108931701829,
+          "iou": 0.9782606820279678
+        },
+        {
+          "id": "figure16-06",
+          "coveragePct": 29.874051069703246,
+          "referenceCoveragePct": 36.62784679089027,
+          "absoluteErrorPP": 6.753795721187021,
+          "signedErrorPP": -6.753795721187021,
+          "dice": 0.8855219291987184,
+          "iou": 0.7945620038643294
+        },
+        {
+          "id": "figure16-07",
+          "coveragePct": 55.87513935340023,
+          "referenceCoveragePct": 55.80224680559128,
+          "absoluteErrorPP": 0.07289254780894794,
+          "signedErrorPP": 0.07289254780894794,
+          "dice": 0.9084137698019612,
+          "iou": 0.8321960690518733
+        }
+      ]
+    },
+    "upernet_mobilenetv4": {
+      "n": 7,
+      "meanDice": 0.8343953146052818,
+      "meanIoU": 0.7224208034183546,
+      "coverageMAE_PP": 14.729609555629878,
+      "signedBiasPP": -12.127815214705103,
+      "perImage": [
+        {
+          "id": "figure16-01",
+          "coveragePct": 43.96048999309869,
+          "referenceCoveragePct": 63.96480331262941,
+          "absoluteErrorPP": 20.004313319530716,
+          "signedErrorPP": -20.004313319530716,
+          "dice": 0.7730342826540482,
+          "iou": 0.6300373936495941
+        },
+        {
+          "id": "figure16-02",
+          "coveragePct": 68.60593512767426,
+          "referenceCoveragePct": 95.83937198067632,
+          "absoluteErrorPP": 27.23343685300206,
+          "signedErrorPP": -27.23343685300206,
+          "dice": 0.8308354098360655,
+          "iou": 0.7106231379446498
+        },
+        {
+          "id": "figure16-03",
+          "coveragePct": 90.22125032158476,
+          "referenceCoveragePct": 96.29963124946403,
+          "absoluteErrorPP": 6.078380927879266,
+          "signedErrorPP": -6.078380927879266,
+          "dice": 0.9631451664812277,
+          "iou": 0.9289103308826789
+        },
+        {
+          "id": "figure16-04",
+          "coveragePct": 51.227570738440306,
+          "referenceCoveragePct": 42.121290545203586,
+          "absoluteErrorPP": 9.10628019323672,
+          "signedErrorPP": 9.10628019323672,
+          "dice": 0.7493022825986507,
+          "iou": 0.5991074199411843
+        },
+        {
+          "id": "figure16-05",
+          "coveragePct": 79.05302541607534,
+          "referenceCoveragePct": 99.34374059261171,
+          "absoluteErrorPP": 20.290715176536366,
+          "signedErrorPP": -20.290715176536366,
+          "dice": 0.8832329699681312,
+          "iou": 0.7908838157076742
+        },
+        {
+          "id": "figure16-06",
+          "coveragePct": 23.351449275362317,
+          "referenceCoveragePct": 36.62784679089027,
+          "absoluteErrorPP": 13.27639751552795,
+          "signedErrorPP": -13.27639751552795,
+          "dice": 0.771861696007364,
+          "iou": 0.6284810867783113
+        },
+        {
+          "id": "figure16-07",
+          "coveragePct": 48.684503901895205,
+          "referenceCoveragePct": 55.80224680559128,
+          "absoluteErrorPP": 7.117742903696076,
+          "signedErrorPP": -7.117742903696076,
+          "dice": 0.8693553946914857,
+          "iou": 0.7689024390243903
+        }
+      ]
+    },
+    "deployed_balanced": {
+      "n": 7,
+      "meanDice": 0.7286466645033022,
+      "meanIoU": 0.6386691689837445,
+      "coverageMAE_PP": 17.51244442198888,
+      "signedBiasPP": -17.51244442198888,
+      "perImage": [
+        {
+          "id": "figure16-01",
+          "coveragePct": 41.04382332643202,
+          "referenceCoveragePct": 63.96480331262941,
+          "absoluteErrorPP": 22.920979986197388,
+          "signedErrorPP": -22.920979986197388,
+          "dice": 0.7529533542546375,
+          "iou": 0.6037892462351283
+        },
+        {
+          "id": "figure16-02",
+          "coveragePct": 70.00690131124914,
+          "referenceCoveragePct": 95.83937198067632,
+          "absoluteErrorPP": 25.83247066942718,
+          "signedErrorPP": -25.83247066942718,
+          "dice": 0.840202029659452,
+          "iou": 0.7244382652374759
+        },
+        {
+          "id": "figure16-03",
+          "coveragePct": 88.58674213189263,
+          "referenceCoveragePct": 96.29963124946403,
+          "absoluteErrorPP": 7.712889117571393,
+          "signedErrorPP": -7.712889117571393,
+          "dice": 0.9521605224586727,
+          "iou": 0.9086893010490903
+        },
+        {
+          "id": "figure16-04",
+          "coveragePct": 38.41011042097999,
+          "referenceCoveragePct": 42.121290545203586,
+          "absoluteErrorPP": 3.7111801242235956,
+          "signedErrorPP": -3.7111801242235956,
+          "dice": 0.7868497729025623,
+          "iou": 0.6486004415011037
+        },
+        {
+          "id": "figure16-05",
+          "coveragePct": 80.76635272868018,
+          "referenceCoveragePct": 99.34374059261171,
+          "absoluteErrorPP": 18.577387863931534,
+          "signedErrorPP": -18.577387863931534,
+          "dice": 0.8953272366944438,
+          "iou": 0.8104909131780533
+        },
+        {
+          "id": "figure16-06",
+          "coveragePct": 0.0,
+          "referenceCoveragePct": 36.62784679089027,
+          "absoluteErrorPP": 36.62784679089027,
+          "signedErrorPP": -36.62784679089027,
+          "dice": 0.0,
+          "iou": 0.0
+        },
+        {
+          "id": "figure16-07",
+          "coveragePct": 48.59789040391047,
+          "referenceCoveragePct": 55.80224680559128,
+          "absoluteErrorPP": 7.204356401680812,
+          "signedErrorPP": -7.204356401680812,
+          "dice": 0.8730337355533468,
+          "iou": 0.7746760156853598
+        }
+      ]
+    },
+    "deployed_sensitive": {
+      "n": 7,
+      "meanDice": 0.7551043669796131,
+      "meanIoU": 0.6829253134257731,
+      "coverageMAE_PP": 12.574038972401613,
+      "signedBiasPP": -6.306621620416651,
+      "perImage": [
+        {
+          "id": "figure16-01",
+          "coveragePct": 55.16476880607315,
+          "referenceCoveragePct": 63.96480331262941,
+          "absoluteErrorPP": 8.800034506556258,
+          "signedErrorPP": -8.800034506556258,
+          "dice": 0.8003475868061841,
+          "iou": 0.6671495659942294
+        },
+        {
+          "id": "figure16-02",
+          "coveragePct": 81.5795376121463,
+          "referenceCoveragePct": 95.83937198067632,
+          "absoluteErrorPP": 14.259834368530022,
+          "signedErrorPP": -14.259834368530022,
+          "dice": 0.906634121674187,
+          "iou": 0.8292138429108892
+        },
+        {
+          "id": "figure16-03",
+          "coveragePct": 92.14818626189863,
+          "referenceCoveragePct": 96.29963124946403,
+          "absoluteErrorPP": 4.151444987565398,
+          "signedErrorPP": -4.151444987565398,
+          "dice": 0.9664844891216797,
+          "iou": 0.9351427036642391
+        },
+        {
+          "id": "figure16-04",
+          "coveragePct": 58.429089026915115,
+          "referenceCoveragePct": 42.121290545203586,
+          "absoluteErrorPP": 16.30779848171153,
+          "signedErrorPP": 16.30779848171153,
+          "dice": 0.7589697832838587,
+          "iou": 0.6115643060586787
+        },
+        {
+          "id": "figure16-05",
+          "coveragePct": 97.10058917128973,
+          "referenceCoveragePct": 99.34374059261171,
+          "absoluteErrorPP": 2.2431514213219828,
+          "signedErrorPP": -2.2431514213219828,
+          "dice": 0.9842554160318044,
+          "iou": 0.9689989309976206
+        },
+        {
+          "id": "figure16-06",
+          "coveragePct": 0.0,
+          "referenceCoveragePct": 36.62784679089027,
+          "absoluteErrorPP": 36.62784679089027,
+          "signedErrorPP": -36.62784679089027,
+          "dice": 0.0,
+          "iou": 0.0
+        },
+        {
+          "id": "figure16-07",
+          "coveragePct": 61.43040905582712,
+          "referenceCoveragePct": 55.80224680559128,
+          "absoluteErrorPP": 5.628162250235839,
+          "signedErrorPP": 5.628162250235839,
+          "dice": 0.8690391719395779,
+          "iou": 0.7684078443547553
+        }
+      ]
+    }
+  },
+  "frozenSystems": {
+    "unet_resnet34": {
+      "threshold": 0.4,
+      "checkpointSha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b"
+    },
+    "segformer_b0": {
+      "threshold": 0.3,
+      "checkpointSha256": "2f4b3dbfda255a8b1b24f5d15c9e18541588d7073ef431cf97586e816675f717"
+    },
+    "upernet_convnextv2_atto": {
+      "threshold": 0.2,
+      "checkpointSha256": "885c6d273bf480ddb9b8e255742eec66593453fbcd9c1eb22c87cb279dce1884"
+    },
+    "upernet_mobilenetv4": {
+      "threshold": 0.1,
+      "checkpointSha256": "c60e845368cb88c8d079a8701851613f16f9ea9bf6e90454187d40bc9f371a49"
+    },
+    "deployed_balanced": {
+      "profile": "screening_assisted",
+      "threshold": 0.4,
+      "checkpointSha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b"
+    },
+    "deployed_sensitive": {
+      "profile": "screening_assisted_hybrid",
+      "threshold": 0.25,
+      "checkpointSha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b"
+    }
+  },
+  "modelSelection": "No model or setting is selected from this diagnostic. Existing validation selection remains unchanged.",
+  "limits": "Seven author-selected figure examples are a small, potentially correlated and publication-selected real-panel diagnostic. Cropping, figure reproduction and reference resampling limit pixel precision. No general field accuracy, full 100-image score or calibrated physical area is inferred."
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "Photometric pixel classifier and hybrid candidates, registered before inspecting the new 60-image test results",
+  "reason": "Dust changes colour and local texture over broad regions. A spatial CNN trained on tiny crops may miss these regions; increasing its input size has failed source validation.",
+  "seed": 45,
+  "features": "RGB, HSV, Lab, colour differences/ratios, local means/standard deviations and image gradients, computed at max side 512 without upscaling",
+  "training": "Sample author-mask training pixels, public clean-image weak negative pixels and procedurally rendered translucent-dust pixels on low-stain source training crops. No dirty image-class label is used as a positive pixel mask.",
+  "classifier": "HistGradientBoostingClassifier, 100 iterations, learning rate .08, 15 leaves, min leaf 40, L2 2, max bins 128; no internal random-pixel validation or early stopping",
+  "candidates": ["photometric", "0.25 photometric + 0.75 original U-Net", "0.50 photometric + 0.50 original U-Net", "0.75 photometric + 0.25 original U-Net"],
+  "thresholds": [0.25,0.35,0.4,0.5,0.6,0.7,0.8],
+  "selection": "Original pixel-validation Dice must remain >= baseline minus .03, coverage MAE <= baseline plus .5 pp. Maximize existing image-validation balanced accuracy, then source validation Dice. Require balanced accuracy gain >=.05 to replace the original profile. Thresholds and blend weights use validation only.",
+  "test": "Same previously reserved improvement_v2 fresh 60-image cohort after selection; original source pixel test is a repeated paired diagnostic. No new test label/prediction chooses a candidate.",
+  "limitations": "Photometric features can confuse reflections/coloured structures with soil. Good classification does not prove real stain-area accuracy. All simulation and clean-label assumptions remain explicit."
+}

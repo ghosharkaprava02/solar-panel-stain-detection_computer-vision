@@ -1,0 +1,94 @@
+{
+  "unet_resnet34": [
+    {
+      "lowerPct": 0,
+      "upperPct": 1,
+      "count": 3,
+      "meanDice": 0.5641578211636602,
+      "coverageMAE_PP": 0.27048145699344833
+    },
+    {
+      "lowerPct": 1,
+      "upperPct": 10,
+      "count": 9,
+      "meanDice": 0.8307128304768399,
+      "coverageMAE_PP": 0.6444805086387102
+    },
+    {
+      "lowerPct": 10,
+      "upperPct": 100,
+      "count": 9,
+      "meanDice": 0.9395912887126633,
+      "coverageMAE_PP": 0.9169655319802583
+    }
+  ],
+  "segformer_b0": [
+    {
+      "lowerPct": 0,
+      "upperPct": 1,
+      "count": 3,
+      "meanDice": 0.550736477540955,
+      "coverageMAE_PP": 0.18032097132896555
+    },
+    {
+      "lowerPct": 1,
+      "upperPct": 10,
+      "count": 9,
+      "meanDice": 0.8170052509573947,
+      "coverageMAE_PP": 0.689894679195635
+    },
+    {
+      "lowerPct": 10,
+      "upperPct": 100,
+      "count": 9,
+      "meanDice": 0.9359582288059991,
+      "coverageMAE_PP": 1.306993114410318
+    }
+  ],
+  "upernet_convnextv2_atto": [
+    {
+      "lowerPct": 0,
+      "upperPct": 1,
+      "count": 3,
+      "meanDice": 0.6336012209541053,
+      "coverageMAE_PP": 0.19033880306946363
+    },
+    {
+      "lowerPct": 1,
+      "upperPct": 10,
+      "count": 9,
+      "meanDice": 0.8271497173587294,
+      "coverageMAE_PP": 0.5369557812906973
+    },
+    {
+      "lowerPct": 10,
+      "upperPct": 100,
+      "count": 9,
+      "meanDice": 0.9445205682522305,
+      "coverageMAE_PP": 0.9396726172587209
+    }
+  ],
+  "upernet_mobilenetv4": [
+    {
+      "lowerPct": 0,
+      "upperPct": 1,
+      "count": 3,
+      "meanDice": 0.2825283243887895,
+      "coverageMAE_PP": 0.1682995732403679
+    },
+    {
+      "lowerPct": 1,
+      "upperPct": 10,
+      "count": 9,
+      "meanDice": 0.7786566120316994,
+      "coverageMAE_PP": 0.9183012428789914
+    },
+    {
+      "lowerPct": 10,
+      "upperPct": 100,
+      "count": 9,
+      "meanDice": 0.9241191708800172,
+      "coverageMAE_PP": 1.938784369511063
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+\chapter{Results and Error Analysis}
+\section{Initial four-system comparison}
+Table~\ref{tab:source} compares the same 21 source-photo candidates. U-Net has the highest validation Dice, 0.735, and is selected. ConvNeXt V2 has the highest descriptive test Dice, 0.850, and lowest test MAE, 0.660 pp. U-Net scores 0.839 and 0.708 pp. The changed test ordering does not justify retrospective selection. SegFormer test Dice is 0.830, while the configured MobileNetV4 segmentation system reaches 0.770.
+
+\begin{table}[t]
+\caption[Initial four-system source comparison]{Initial source-domain comparison, 14 validation and 21 test families. MAE describes the supplied crop fraction. An asterisk marks validation selection rather than the best descriptive test row.}
+\label{tab:source}\centering\small\fitTable{tables/source}
+\end{table}
+
+These differences remain conditional on one short training budget and a limited source release. They do not establish a decoder-only advantage or real-UAV accuracy. The large errors of the unadapted models on De-Solar make the transfer limitation concrete.
+
+\section{UAV selection and matched test}
+SegFormer with area loss has the lowest eligible validation MAE$_{CG}$, 0.504 pp, with Dice$_{CG}=0.816$, at epoch six and threshold 0.6 (Table~\ref{tab:selection}). U-Net with area loss selects epoch four. Figure~\ref{fig:validation} shows the validation trajectories.
+
+\begin{table}[t]
+\caption[UAV validation-selected checkpoints and thresholds]{Target-validation checkpoint choices. All candidates complete six training epochs before final test scoring. An asterisk marks the validation-selected system.}
+\label{tab:selection}\centering\footnotesize\fitTable{tables/selection}
+\end{table}
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{images/validation.pdf}
+\caption[UAV validation trajectories]{Validation trajectories for the four target runs, with category/component weighting. Checkpoint and threshold choices use validation, not the target test scores.}
+\label{fig:validation}
+\end{figure}
+
+On the same 628 native crops, the selected system achieves MAE$_{CG}=\UAVMAE{}$ pp and Dice$_{CG}=\UAVDice{}$ (Table~\ref{tab:uav}). Earlier complete Balanced has \OldMAE{} pp and Dice 0.167. Raw earlier U-Net and SegFormer errors are 22.639 and 29.203 pp. The adaptation recipe therefore gives a large gain within this assessed release.
+
+\begin{table}[t]
+\caption[Matched seven-system UAV test comparison]{Matched De-Solar test: 628 crops, 159 approximate groups. CG weights categories and then groups equally; F weights frames equally. An asterisk marks validation selection. Rows use frozen thresholds and identical native reference regions. Earlier Balanced counts forced-rule masks across all cases, although the current interface would withhold 578 disputed percentages.}
+\label{tab:uav}\centering\small\fitTable{tables/uav}
+\end{table}
+
+The earlier Balanced row counts masks including suppressed zeros, rather than scoring a selected reportable subset. Screening and raw segmentation disagree substantially in 578 cases, so the current interface would withhold their percentages. The comparison does not establish selective prediction accuracy or cleaning benefit. Raw-model rows expose transfer failure independently of screening.
+
+Selected-model frame-weighted MAE is \FrameMAE{} pp and mean frame Dice is 0.832. Signed frame bias is \FrameBias{} pp, with 90th-percentile absolute error \FramePninety{} pp, indicating underestimation on average. All four adapted candidates predict zero foreground on the 24 reference-clean assessed crops. This small, category-concentrated subset is not a comprehensive clean-negative evaluation. On 604 reference-positive crops, the selected model has MAE 1.004 pp and mean Dice 0.825.
+
+The descriptive 95\% percentile component-bootstrap range for selected MAE$_{CG}$ is 0.614--0.897 pp. It describes resampling approximate components in this release, without covering seed variability or resolving missing session provenance.
+
+\section{Coverage range and individual errors}
+Reference coverage in the 628 assessed crops ranges from 0 to 19.66\%, with median 4.82\%. There are 147 crops with at least 10\% reference coverage, but none at 20\% or above. An interface that displays a 0--100\% percentage does not imply that this entire range has been validated. Large, near-total deposits remain outside the observed target-test range.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{images/scatter.pdf}
+\caption[Matched coverage estimates with explicit axis scales]{Matched coverage estimates for earlier Balanced and the selected UAV system. Each panel uses the lexicographically first crop identifier from every test similarity group: 159 points, chosen independently of predictions. The dashed line is equality. Both horizontal axes span 0--25\%; the earlier vertical axis spans 0--100\% and the selected-model vertical axis 0--25\%, explicitly showing both overestimation and target detail. This descriptive subset is not the category/group-weighted metric and does not add independent observations.}
+\label{fig:scatter}
+\end{figure}
+
+Figure~\ref{fig:scatter} reduces visual repetition by showing one fixed crop per group, while the reported metrics continue to use every crop under the stated weighting. Selected-model absolute error exceeds 1 pp on 117 of 628 frames and 5 pp on 34 frames. These are frame counts, not estimates of independent deployment failure probabilities. Together with the 3.929 pp frame-error 90th percentile, they show why the aggregate MAE is not an error bound for an upload. The 24 clean references comprise 23 Paper crops and one Leaves crop, giving no direct clean-crop evidence within Dirt, Droppings or Branch.
+
+\section{Area-loss ablation}
+The ablation is mixed. Standard SegFormer has test MAE$_{CG}=0.728$ pp and Dice$_{CG}=0.841$, slightly better than the validation-selected area variant. Standard U-Net has the strongest Dice$_{CG}$, 0.846, with MAE$_{CG}=0.734$ pp. Its area variant is worse at 1.562 pp and 0.801. Validation choices remain fixed. One seed and different selected epochs limit claims of an objective or architecture advantage.
+
+The area term averages soft probabilities during training, whereas evaluation counts thresholded native pixels. Improved soft-area agreement need not improve the final binary area. Loss weight, probability calibration, checkpoint selection and the source/target mixture are possible factors, but their causes are not isolated here. They were not retuned using the test outcomes. The result supports neither consistent benefit from area loss nor a statistically established transformer advantage.
+
+\section{Category behaviour}
+Dirt is the weakest selected-model subset (Table~\ref{tab:category}), with group-balanced MAE \DustMAE{} pp and Dice 0.731. Its frame-weighted MAE is 4.037 pp and pooled foreground recall is 0.661. Thus, the five-category mean is smaller than the error on the category most directly associated with diffuse dirt. Giving only Dirt and Droppings equal category weight yields 1.386 pp.
+
+\begin{table}[t]
+\caption[Selected-model results by obstruction category]{Selected-model category results. $n/G$ gives crops/groups. MAE is in pp and averages groups within the category.}
+\label{tab:category}\centering\small\fitTable{tables/category}
+\end{table}
+
+Leaves and Paper have group Dice of 0.906 and 0.927. Branch and Droppings are near 0.804. These are results on source categories, not a deployed five-class material classifier. Droppings has only five test groups, limiting the scope of its low error.
+
+\begin{figure}[p]
+\centering\includegraphics[width=\textwidth]{images/qualitative-a.png}
+\caption[Dirt, Droppings and Branch examples]{Fixed median-reference examples for Dirt, Droppings and Branch. Each column shows the photo, supplied reference and selected-system overlay. Selection ignores prediction quality. De-Solar images/masks: SolarFormer++ authors~\cite{duran}; crops and overlays: this project.}
+\label{fig:qualitative}
+\end{figure}
+\begin{figure}[p]
+\centering\includegraphics[width=0.667\textwidth]{images/qualitative-b.png}
+\caption[Leaves and Paper examples]{Fixed median-reference examples for Leaves and Paper, at the same per-column scale as Figure~\ref{fig:qualitative}. Existing references and predictions remain separate. De-Solar images/masks: SolarFormer++ authors~\cite{duran}.}
+\label{fig:qualitative-extra}
+\end{figure}
+
+\begin{samepage}
+Figures~\ref{fig:qualitative} and~\ref{fig:qualitative-extra} use examples fixed by reference coverage. In the Dirt demonstration, reference coverage is 18.94\% and prediction is 14.84\%, an error of 4.10 pp. Earlier complete Balanced predicts 66.49\% on the same crop. This illustrates both improvement and remaining undercoverage. It does not imply that each upload falls within the aggregate mean error.\par
+\end{samepage}
+
+\section{Controlled-camera study}
+SoilingNet validation selects SegFormer, seed 42, epoch 11 and threshold 0.7. On the 27-image full-photo test it achieves MAE \SoilMAE{} pp and Dice \SoilDice{}, against earlier complete Balanced at 35.322 pp (Table~\ref{tab:soil}). SegFormer seed 2026 has a stronger descriptive test result, but does not replace the validation choice.
+
+\begin{table}[t]
+\caption[Separate SoilingNet original-photo test]{Separate SoilingNet full-photo test, 27 images from three dates. It shares the DeepSolarEye setup with earlier data. The selected row is marked; scores are not pooled with UAV crop results.}
+\label{tab:soil}\centering\footnotesize\fitTable{tables/soil}
+\end{table}
+
+The selected source-camera Dice is substantially below its UAV counterpart, despite area MAE below one pp. A small affected fraction can make the total area error look favourable while boundaries remain inaccurate. Differences between seeds reinforce the need to report more than a single selected score. This model also fails global promotion safeguards and remains supporting research evidence.

@@ -1,0 +1,16 @@
+{
+  "model": "YOLO11n, COCO pretrained, real-box fine-tuning",
+  "pretrained_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "split_fingerprint": "b3364ec8f5177af7218f3f6a7f8d877a4924024336ba26e3f92ad4fe6fcea043",
+  "torch": "2.6.0+cpu",
+  "ultralytics": "8.3.228",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "device": "cpu",
+  "seed": 42,
+  "epochs_requested": 20,
+  "image_size": 640,
+  "label_source": "Public author-supplied dust/bird bounding boxes only",
+  "limits": "Exploratory automated similarity-group holdout. Physical-panel/site independence is not established. Earlier qualitative inspection of some source images is documented; this is not an untouched external-site test.",
+  "test_used_during_training": false
+}

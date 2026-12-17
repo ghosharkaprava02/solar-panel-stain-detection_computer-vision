@@ -1,0 +1,17 @@
+{
+  "targetTrain": 1180,
+  "targetGroups": 482,
+  "auxiliary": [
+    {
+      "folder": "data/soilingnet_v1",
+      "n": 121
+    },
+    {
+      "folder": "data/prepared_v2",
+      "n": 49
+    }
+  ],
+  "totalAvailablePairs": 1350,
+  "groupBalancedSamplesPerEpoch": 652,
+  "validationDiceFloor": 0.6
+}

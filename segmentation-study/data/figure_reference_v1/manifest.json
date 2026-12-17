@@ -1,0 +1,334 @@
+{
+  "source": {
+    "doi": "10.3390/electronics13244859",
+    "article": "https://www.mdpi.com/2079-9292/13/24/4859",
+    "figure": 16,
+    "url": "https://mdpi-res.com/electronics/electronics-13-04859/article_deploy/html/images/electronics-13-04859-g016.png",
+    "sha256": "b3617d62ee612982ccc948e11528622cbda66df13aa3e5b6e3af3d618b9031a4",
+    "licence": "Article CC BY 4.0; this attribution applies to the published figure, not the separately hosted dataset archive.",
+    "scope": "Author-selected figure examples only; image and ground-truth columns, not the full 100-image external test set. Extraction/resampling introduces measurement uncertainty. Never use for training or threshold selection."
+  },
+  "protocol": {
+    "source": "https://doi.org/10.3390/electronics13244859",
+    "figure": 16,
+    "registeredBeforeInference": "2026-12-11, after inspecting figure layout but before running any model on its extracted photographs.",
+    "reference": "Use only published (a) real-photo and (b) existing ground-truth columns. Do not use author model predictions in rows (c)-(f) as truth.",
+    "extract": "Automatic long content bands and white column separators; expect six bands and seven photograph columns. First two bands form seven pairs. Align binary references to photograph size by nearest neighbour; record native raster fraction and border/threshold sensitivity. No stain mask is redrawn.",
+    "systems": [
+      "unet_resnet34",
+      "segformer_b0",
+      "upernet_convnextv2_atto",
+      "upernet_mobilenetv4",
+      "deployed_balanced",
+      "deployed_sensitive"
+    ],
+    "thresholds": "All architecture/threshold/profile choices already locked using earlier validation. No fitting, calibration, winner selection or promotion using these seven outcomes.",
+    "overlap": "Compare exact decoded and close perceptual signatures with all 84 source candidates and 1,695 included publisher images. Exclude detected duplicates from the aggregate. No claim that these checks establish unseen-site independence.",
+    "metrics": [
+      "approximate raster-reference Dice and IoU",
+      "image-fraction coverage MAE pp",
+      "signed bias pp",
+      "per-image reference-threshold/border sensitivity"
+    ],
+    "limits": "Seven author-selected published examples, not a random field sample or the complete 100-image test set. Figure reproduction/resizing can affect boundaries. Real physical soiling is described by the paper; this is a limited external diagnostic, not broad real-panel area validation or statistically independent sites."
+  },
+  "bands": [
+    [
+      21,
+      366
+    ],
+    [
+      495,
+      836
+    ],
+    [
+      974,
+      1315
+    ],
+    [
+      1444,
+      1790
+    ],
+    [
+      1919,
+      2265
+    ],
+    [
+      2394,
+      2739
+    ]
+  ],
+  "columns": [
+    [
+      30,
+      366
+    ],
+    [
+      369,
+      705
+    ],
+    [
+      710,
+      1048
+    ],
+    [
+      1050,
+      1386
+    ],
+    [
+      1390,
+      1727
+    ],
+    [
+      1731,
+      2067
+    ],
+    [
+      2072,
+      2410
+    ]
+  ],
+  "records": [
+    {
+      "id": "figure16-01",
+      "image": "figure16-01.png",
+      "mask": "figure16-01-mask.png",
+      "nativeSize": [
+        336,
+        345
+      ],
+      "referenceRasterSize": [
+        336,
+        341
+      ],
+      "photoBox": [
+        30,
+        21,
+        366,
+        366
+      ],
+      "referenceBox": [
+        30,
+        495,
+        366,
+        836
+      ],
+      "referenceCoveragePct": 63.96480331262941,
+      "nativeRasterCoveragePct": 64.09021086440441,
+      "referenceRasterSensitivityPct": [
+        60.968503092488646,
+        66.7810012568077
+      ],
+      "minimumPhashHamming": 18,
+      "detectedPriorMatches": [],
+      "included": true
+    },
+    {
+      "id": "figure16-02",
+      "image": "figure16-02.png",
+      "mask": "figure16-02-mask.png",
+      "nativeSize": [
+        336,
+        345
+      ],
+      "referenceRasterSize": [
+        336,
+        341
+      ],
+      "photoBox": [
+        369,
+        21,
+        705,
+        366
+      ],
+      "referenceBox": [
+        369,
+        495,
+        705,
+        836
+      ],
+      "referenceCoveragePct": 95.83937198067632,
+      "nativeRasterCoveragePct": 95.80016757436113,
+      "referenceRasterSensitivityPct": [
+        94.89072755201788,
+        96.68778801843318
+      ],
+      "minimumPhashHamming": 16,
+      "detectedPriorMatches": [],
+      "included": true
+    },
+    {
+      "id": "figure16-03",
+      "image": "figure16-03.png",
+      "mask": "figure16-03-mask.png",
+      "nativeSize": [
+        338,
+        345
+      ],
+      "referenceRasterSize": [
+        338,
+        341
+      ],
+      "photoBox": [
+        710,
+        21,
+        1048,
+        366
+      ],
+      "referenceBox": [
+        710,
+        495,
+        1048,
+        836
+      ],
+      "referenceCoveragePct": 96.29963124946403,
+      "nativeRasterCoveragePct": 96.26229849554912,
+      "referenceRasterSensitivityPct": [
+        95.60331507234162,
+        96.78981068559233
+      ],
+      "minimumPhashHamming": 18,
+      "detectedPriorMatches": [],
+      "included": true
+    },
+    {
+      "id": "figure16-04",
+      "image": "figure16-04.png",
+      "mask": "figure16-04-mask.png",
+      "nativeSize": [
+        336,
+        345
+      ],
+      "referenceRasterSize": [
+        336,
+        341
+      ],
+      "photoBox": [
+        1050,
+        21,
+        1386,
+        366
+      ],
+      "referenceBox": [
+        1050,
+        495,
+        1386,
+        836
+      ],
+      "referenceCoveragePct": 42.121290545203586,
+      "nativeRasterCoveragePct": 42.11702276218405,
+      "referenceRasterSensitivityPct": [
+        34.23277680454756,
+        48.79992319508449
+      ],
+      "minimumPhashHamming": 14,
+      "detectedPriorMatches": [],
+      "included": true
+    },
+    {
+      "id": "figure16-05",
+      "image": "figure16-05.png",
+      "mask": "figure16-05-mask.png",
+      "nativeSize": [
+        337,
+        345
+      ],
+      "referenceRasterSize": [
+        337,
+        341
+      ],
+      "photoBox": [
+        1390,
+        21,
+        1727,
+        366
+      ],
+      "referenceBox": [
+        1390,
+        495,
+        1727,
+        836
+      ],
+      "referenceCoveragePct": 99.34374059261171,
+      "nativeRasterCoveragePct": 99.33604253504703,
+      "referenceRasterSensitivityPct": [
+        99.16026349452214,
+        99.49267732363359
+      ],
+      "minimumPhashHamming": 20,
+      "detectedPriorMatches": [],
+      "included": true
+    },
+    {
+      "id": "figure16-06",
+      "image": "figure16-06.png",
+      "mask": "figure16-06-mask.png",
+      "nativeSize": [
+        336,
+        345
+      ],
+      "referenceRasterSize": [
+        336,
+        341
+      ],
+      "photoBox": [
+        1731,
+        21,
+        2067,
+        366
+      ],
+      "referenceBox": [
+        1731,
+        495,
+        2067,
+        836
+      ],
+      "referenceCoveragePct": 36.62784679089027,
+      "nativeRasterCoveragePct": 36.57746823069404,
+      "referenceRasterSensitivityPct": [
+        34.49733652711737,
+        38.078655215751986
+      ],
+      "minimumPhashHamming": 20,
+      "detectedPriorMatches": [],
+      "included": true
+    },
+    {
+      "id": "figure16-07",
+      "image": "figure16-07.png",
+      "mask": "figure16-07-mask.png",
+      "nativeSize": [
+        338,
+        345
+      ],
+      "referenceRasterSize": [
+        338,
+        341
+      ],
+      "photoBox": [
+        2072,
+        21,
+        2410,
+        366
+      ],
+      "referenceBox": [
+        2072,
+        495,
+        2410,
+        836
+      ],
+      "referenceCoveragePct": 55.80224680559128,
+      "nativeRasterCoveragePct": 55.8763816828333,
+      "referenceRasterSensitivityPct": [
+        52.86030341340076,
+        58.523486439119196
+      ],
+      "minimumPhashHamming": 18,
+      "detectedPriorMatches": [],
+      "included": true
+    }
+  ],
+  "overlapCompared": 1779,
+  "scope": "Author-selected published real-panel figure pairs; not full raw-camera data or a representative external test set.",
+  "fingerprint": "0b36f7c37e02174e943a337e034a9d37ab070ce5964e30dae5bacf17820dd0ee"
+}

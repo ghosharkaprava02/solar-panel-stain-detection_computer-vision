@@ -1,0 +1,15 @@
+{
+  "stage": "Image-classification-assisted segmentation, registered before the new screening system is tested",
+  "seed": 46,
+  "revision": "adb5be58b27d58f3631496df187817380b0b75de",
+  "imageEncoder": "Frozen ImageNet MobileNetV4-Conv-Small, existing public revision-pinned weights; 224x224 RGB, ImageNet normalization, global embedding",
+  "imageHead": "StandardScaler + class-balanced LogisticRegression, C in [0.1,1,10], max_iter 1500",
+  "training": "Use all available publisher train images plus the 49 author-mask source training photos with positive stain references. No publisher validation/test image is used for fitting.",
+  "validation": "Publisher validation images, plus the original 14 source mask-validation images. Exact/close duplicates across publisher splits are excluded and logged.",
+  "screeningThresholds": [0.1,0.25,0.5,0.75],
+  "maskThresholds": [0.3,0.4,0.5],
+  "system": "Original selected U-Net produces the mask. Only when the learned image-level soiling score is below the validation-selected screening cutoff is its mask suppressed. Suppression is a model prediction, not proof of clean glass. Raw mask remains available.",
+  "selection": "Maximize publisher validation balanced accuracy of the COMPLETE gated mask-area rule, requiring source-validation Dice >= original minus .03 and coverage MAE <= original plus .5 pp. Tie by source Dice then closeness to the original .4 mask cutoff. Require >=.05 validation balanced-accuracy gain to activate.",
+  "test": "Fixed publisher test split; report all included cases and separately the subset never used in previous diagnostic/test cohorts. Prior test history is disclosed. Final screening/segmentation thresholds are locked before its test scoring.",
+  "limits": "Screening improvement is image-level agreement. Real stain-boundary/area accuracy is still unverified without independent masks. The public corpus includes watermarks and varied views; site independence and source rights need verification before operational use."
+}

@@ -1,0 +1,8 @@
+{
+  "source": "test/city_0015_0.jpg",
+  "split": "test",
+  "label": 0,
+  "image": "data\\adaptation_v1\\837f37d4cd0d10c8c0706dc3702b48cb94d1464a0ce2f9637d160345f54302b8.jpg",
+  "sha256": "837f37d4cd0d10c8c0706dc3702b48cb94d1464a0ce2f9637d160345f54302b8",
+  "previouslyEvaluated": true
+}

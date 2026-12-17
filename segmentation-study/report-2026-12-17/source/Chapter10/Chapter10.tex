@@ -1,0 +1,20 @@
+\chapter{Conclusions and Future Work}
+This study treats visible soiling and obstruction coverage as a segmentation-based measurement task. U-Net wins initial source validation among four systems. A second experiment adapts U-Net and SegFormer to audited De-Solar crops and selects SegFormer with an area penalty. Its MAE$_{CG}$ of \UAVMAE{} pp and Dice$_{CG}$ of \UAVDice{} improve substantially over earlier complete Balanced on matched crops, while the standard-loss alternatives prevent a claim of consistent area-loss benefit.
+
+The contribution combines public-mask auditing, explicit geometry, repeated-frame handling and matched area/overlap evaluation in a working tool. Author-assisted crops, residual dependence, reference quality and limited repetition bound the result. It supports a reproducible research prototype and identifies the independent-site and geometric validation needed before operational cleaning decisions.
+
+\section{Next validation experiments}
+The first priority is an independent final evaluation cohort with verified panel or capture-session identities. Existing masks should be preferred where available; any newly obtained unlabelled photograph can demonstrate inference but cannot establish percentage error. Further model tuning should use new development data, with a separate final holdout kept outside those choices.
+
+Repeated seeds would quantify training variability. A target-only versus auxiliary-data comparison would test the contribution of the mixed training set. A fixed-checkpoint or tightly controlled loss comparison would help separate area-objective effects from checkpoint selection. Higher-resolution experiments are useful only where native imagery contains additional detail. All of these are proposed work and were not completed in the reported study.
+
+\section{Extension to general 3D surfaces}
+General 3D inspection needs additional geometry. A future workflow would register cameras to a reconstructed or supplied mesh, project predictions with visibility checks, and fuse repeated observations without double-counting faces. Stained triangle area divided by assessed surface area would replace image fraction. Unobserved faces would stay unknown and metric area would require scale. No 3D measurement is implemented or validated here.
+
+For a future mesh with observed faces $\mathcal V$, face area $A_t$ and estimated covered fraction $q_t$, the measured observed-surface fraction would be
+\begin{equation}
+C_{\rm observed}=100\frac{\sum_{t\in\mathcal V}A_t q_t}{\sum_{t\in\mathcal V}A_t}.
+\end{equation}
+Here, $q_t$ must represent the covered part of a face rather than marking an entire coarse triangle from a single positive pixel. Image-to-mesh registration, view visibility and overlap handling would be required. Uniform mesh scale cancels in a percentage, while physical square metres require calibrated scale. Unobserved surface area must be reported separately rather than assigned a clean label.
+
+A future portal could display the registered mesh, observed-area coverage and local high/low coverage regions, with links back to the contributing images. RGB photographs alone do not guarantee a recoverable metric surface, and single-view planar homography does not solve general curved geometry. This extension is a research plan, not a result or working 3D feature in the submitted prototype.

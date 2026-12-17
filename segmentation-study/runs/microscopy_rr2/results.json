@@ -1,0 +1,674 @@
+{
+  "status": "complete",
+  "protocol": {
+    "source": "https://data.mendeley.com/datasets/sss2jf7t9g/1",
+    "doi": "10.17632/sss2jf7t9g.1",
+    "images": 8,
+    "unit": "fractional particle area on real naturally soiled solar glass, measured in dark-field micrographs",
+    "reference": "Published manual-threshold expert area measurements; median per image, with operator count and full observed range. These are uncertain measurement references, not infallible pixel truth.",
+    "primaryMethod": "Fixed Otsu threshold on native grayscale, foreground brighter than background. No fitted threshold or training on these eight measurements.",
+    "secondaryMethods": [
+      "Triangle",
+      "IsoData"
+    ],
+    "metrics": [
+      "coverage absolute error in percentage points versus expert median",
+      "signed bias",
+      "agreement with observed operator range"
+    ],
+    "noClaims": [
+      "No Dice without published independent pixel masks",
+      "No drone/RGB model validation from microscopy",
+      "No model or threshold chosen using all eight reference outcomes"
+    ]
+  },
+  "dataFingerprint": "6fd8c726c207d2cdf257ff17c24ddfe3f18395137b8a8f26de76334ce402a844",
+  "summary": {
+    "Otsu": {
+      "n": 8,
+      "coverageMAE_PP": 5.795151882243724,
+      "signedBiasPP": -5.795151882243724,
+      "withinOperatorRange": 3
+    },
+    "Triangle": {
+      "n": 8,
+      "coverageMAE_PP": 6.075958085143634,
+      "signedBiasPP": -1.27086403032619,
+      "withinOperatorRange": 5
+    },
+    "IsoData": {
+      "n": 8,
+      "coverageMAE_PP": 5.786812891443458,
+      "signedBiasPP": -5.786812891443458,
+      "withinOperatorRange": 3
+    }
+  },
+  "perImage": [
+    {
+      "id": "01",
+      "location": "Alice Springs, Australia",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.03352312155176236
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.02690745937012858
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.009992221053657727
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.05000567258306363
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.06919111843992463
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.0343882353008446
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.032876712636643754
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.03041326276499668
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.025353316580536467
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.02717108204055642
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 3.1644987700820217,
+      "referenceMinPct": 0.9992221053657726,
+      "referenceMaxPct": 6.9191118439924635,
+      "referenceIQR_PP": 0.7198591825838507,
+      "methods": {
+        "Otsu": {
+          "threshold": 98.0,
+          "coveragePct": 0.7264187541565063,
+          "absoluteErrorPP": 2.4380800159255154,
+          "signedErrorPP": -2.4380800159255154,
+          "withinObservedOperatorRange": false
+        },
+        "Triangle": {
+          "threshold": 27.0,
+          "coveragePct": 5.764727887386389,
+          "absoluteErrorPP": 2.6002291173043672,
+          "signedErrorPP": 2.6002291173043672,
+          "withinObservedOperatorRange": true
+        },
+        "IsoData": {
+          "threshold": 97.68723541334259,
+          "coveragePct": 0.7382647971624917,
+          "absoluteErrorPP": 2.42623397291953,
+          "signedErrorPP": -2.42623397291953,
+          "withinObservedOperatorRange": false
+        }
+      }
+    },
+    {
+      "id": "02",
+      "location": "Doha, Qatar",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.08480970250767016
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.08955974749868102
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.05644947563648859
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.13775009033346264
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.09155567181726891
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.11015197627499004
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.12553644497450675
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.10920076805100865
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.039089668177588126
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.049363355387663496
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 9.055770965797496,
+      "referenceMinPct": 3.9089668177588126,
+      "referenceMaxPct": 13.775009033346263,
+      "referenceIQR_PP": 4.637464186471072,
+      "methods": {
+        "Otsu": {
+          "threshold": 111.0,
+          "coveragePct": 2.2354383728663265,
+          "absoluteErrorPP": 6.82033259293117,
+          "signedErrorPP": -6.82033259293117,
+          "withinObservedOperatorRange": false
+        },
+        "Triangle": {
+          "threshold": 39.0,
+          "coveragePct": 9.155536466415429,
+          "absoluteErrorPP": 0.09976550061793255,
+          "signedErrorPP": 0.09976550061793255,
+          "withinObservedOperatorRange": true
+        },
+        "IsoData": {
+          "threshold": 111.61447807764796,
+          "coveragePct": 2.2354383728663265,
+          "absoluteErrorPP": 6.82033259293117,
+          "signedErrorPP": -6.82033259293117,
+          "withinObservedOperatorRange": false
+        }
+      }
+    },
+    {
+      "id": "03",
+      "location": "Riverside, USA",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.043371801213677674
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.04409714650919974
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.022979318739968967
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.06502807307773222
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.05374157828682111
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.04472965461732876
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.052601023490356905
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.08111988902603637
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.025691887412148083
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.034747608352704504
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 4.441340056326425,
+      "referenceMinPct": 2.297931873996897,
+      "referenceMaxPct": 8.111988902603636,
+      "referenceIQR_PP": 1.6552783019757258,
+      "methods": {
+        "Otsu": {
+          "threshold": 108.0,
+          "coveragePct": 1.5647860784748395,
+          "absoluteErrorPP": 2.876553977851585,
+          "signedErrorPP": -2.876553977851585,
+          "withinObservedOperatorRange": false
+        },
+        "Triangle": {
+          "threshold": 25.0,
+          "coveragePct": 10.212120372422966,
+          "absoluteErrorPP": 5.770780316096541,
+          "signedErrorPP": 5.770780316096541,
+          "withinObservedOperatorRange": false
+        },
+        "IsoData": {
+          "threshold": 108.65630730414418,
+          "coveragePct": 1.5647860784748395,
+          "absoluteErrorPP": 2.876553977851585,
+          "signedErrorPP": -2.876553977851585,
+          "withinObservedOperatorRange": false
+        }
+      }
+    },
+    {
+      "id": "04",
+      "location": "Adrar, Algeria",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.07535306893506984
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.07513341327652406
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.03849898393101309
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.08905791498029263
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.059517133819884736
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.09272784670611395
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.08523611076258036
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.08557557859851475
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.03279880436119486
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.03855512260155177
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 7.524324110579695,
+      "referenceMinPct": 3.2798804361194858,
+      "referenceMaxPct": 9.272784670611395,
+      "referenceIQR_PP": 4.169508623339614,
+      "methods": {
+        "Otsu": {
+          "threshold": 118.0,
+          "coveragePct": 1.5083268676568389,
+          "absoluteErrorPP": 6.015997242922856,
+          "signedErrorPP": -6.015997242922856,
+          "withinObservedOperatorRange": false
+        },
+        "Triangle": {
+          "threshold": 35.0,
+          "coveragePct": 7.507966637109289,
+          "absoluteErrorPP": 0.01635747347040617,
+          "signedErrorPP": -0.01635747347040617,
+          "withinObservedOperatorRange": true
+        },
+        "IsoData": {
+          "threshold": 118.76363638928476,
+          "coveragePct": 1.5083268676568389,
+          "absoluteErrorPP": 6.015997242922856,
+          "signedErrorPP": -6.015997242922856,
+          "withinObservedOperatorRange": false
+        }
+      }
+    },
+    {
+      "id": "05",
+      "location": "Atacama Desert, Chile",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.09799475524794947
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.0960059931638772
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.0859032818777544
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.15039723718151185
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.20566949124483486
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.177374798129468
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.17428517990024386
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.20566949124483486
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.1226120176813567
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.1608665817344824
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 15.563190945799711,
+      "referenceMinPct": 8.59032818777544,
+      "referenceMaxPct": 20.566949124483486,
+      "referenceIQR_PP": 7.245332271586069,
+      "methods": {
+        "Otsu": {
+          "threshold": 121.0,
+          "coveragePct": 7.682539902460651,
+          "absoluteErrorPP": 7.88065104333906,
+          "signedErrorPP": -7.88065104333906,
+          "withinObservedOperatorRange": false
+        },
+        "Triangle": {
+          "threshold": 35.0,
+          "coveragePct": 22.72812292174684,
+          "absoluteErrorPP": 7.16493197594713,
+          "signedErrorPP": 7.16493197594713,
+          "withinObservedOperatorRange": false
+        },
+        "IsoData": {
+          "threshold": 120.82807212796209,
+          "coveragePct": 7.737405785856795,
+          "absoluteErrorPP": 7.8257851599429165,
+          "signedErrorPP": -7.8257851599429165,
+          "withinObservedOperatorRange": false
+        }
+      }
+    },
+    {
+      "id": "06",
+      "location": "Amman, Jordan",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.11722310551157171
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.3699715029350477
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.059623635833130136
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.47898142296633783
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.4572760090654623
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.5114235577087011
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.5953417690201729
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.4572760090654623
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.5219866599135004
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.49739866052111514
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 46.812871601590004,
+      "referenceMinPct": 5.962363583313014,
+      "referenceMaxPct": 59.534176902017286,
+      "referenceIQR_PP": 11.611970394415323,
+      "methods": {
+        "Otsu": {
+          "threshold": 159.0,
+          "coveragePct": 36.8335042119264,
+          "absoluteErrorPP": 9.9793673896636,
+          "signedErrorPP": -9.9793673896636,
+          "withinObservedOperatorRange": true
+        },
+        "Triangle": {
+          "threshold": 253.0,
+          "coveragePct": 28.889589337175792,
+          "absoluteErrorPP": 17.923282264414212,
+          "signedErrorPP": -17.923282264414212,
+          "withinObservedOperatorRange": true
+        },
+        "IsoData": {
+          "threshold": 159.70048744833832,
+          "coveragePct": 36.8335042119264,
+          "absoluteErrorPP": 9.9793673896636,
+          "signedErrorPP": -9.9793673896636,
+          "withinObservedOperatorRange": true
+        }
+      }
+    },
+    {
+      "id": "07",
+      "location": "Calhau, Cape Verde",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.2767688345807139
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.296308086542607
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.2711716656073154
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.393770373124529
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.3454327283798826
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.3373892367973753
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.3637587129949014
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.33268422694339395
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.4083040028637553
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.3518643597746509
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 34.1410982588629,
+      "referenceMinPct": 27.117166560731544,
+      "referenceMaxPct": 40.83040028637553,
+      "referenceIQR_PP": 5.538300304703512,
+      "methods": {
+        "Otsu": {
+          "threshold": 116.0,
+          "coveragePct": 29.207977721126138,
+          "absoluteErrorPP": 4.933120537736759,
+          "signedErrorPP": -4.933120537736759,
+          "withinObservedOperatorRange": true
+        },
+        "Triangle": {
+          "threshold": 90.0,
+          "coveragePct": 37.7257675681667,
+          "absoluteErrorPP": 3.5846693093038056,
+          "signedErrorPP": 3.5846693093038056,
+          "withinObservedOperatorRange": true
+        },
+        "IsoData": {
+          "threshold": 116.44791516463513,
+          "coveragePct": 29.207977721126138,
+          "absoluteErrorPP": 4.933120537736759,
+          "signedErrorPP": -4.933120537736759,
+          "withinObservedOperatorRange": true
+        }
+      }
+    },
+    {
+      "id": "08",
+      "location": "Ben Guerir, Morocco",
+      "nativeSize": [
+        1388,
+        1040
+      ],
+      "expertMeasurements": [
+        {
+          "operator": "O1",
+          "fractionalArea": 0.1627626556718799
+        },
+        {
+          "operator": "O2",
+          "fractionalArea": 0.16274410838249836
+        },
+        {
+          "operator": "O3",
+          "fractionalArea": 0.11719130325831303
+        },
+        {
+          "operator": "O4",
+          "fractionalArea": 0.18238724724503436
+        },
+        {
+          "operator": "O5",
+          "fractionalArea": 0.18290441163730883
+        },
+        {
+          "operator": "O7",
+          "fractionalArea": 0.14935235065608402
+        },
+        {
+          "operator": "O8",
+          "fractionalArea": 0.19917359984039018
+        },
+        {
+          "operator": "O9",
+          "fractionalArea": 0.1710334426297495
+        },
+        {
+          "operator": "O10",
+          "fractionalArea": 0.29652861850537576
+        },
+        {
+          "operator": "O11",
+          "fractionalArea": 0.17347456399379294
+        }
+      ],
+      "operatorCount": 10,
+      "referenceMedianPct": 17.22540033117712,
+      "referenceMinPct": 11.719130325831303,
+      "referenceMaxPct": 29.652861850537576,
+      "referenceIQR_PP": 2.0026375334396462,
+      "methods": {
+        "Otsu": {
+          "threshold": 139.0,
+          "coveragePct": 11.808288073597872,
+          "absoluteErrorPP": 5.417112257579248,
+          "signedErrorPP": -5.417112257579248,
+          "withinObservedOperatorRange": true
+        },
+        "Triangle": {
+          "threshold": 253.0,
+          "coveragePct": 5.777751607182443,
+          "absoluteErrorPP": 11.447648723994677,
+          "signedErrorPP": -11.447648723994677,
+          "withinObservedOperatorRange": false
+        },
+        "IsoData": {
+          "threshold": 139.63720460062422,
+          "coveragePct": 11.808288073597872,
+          "absoluteErrorPP": 5.417112257579248,
+          "signedErrorPP": -5.417112257579248,
+          "withinObservedOperatorRange": true
+        }
+      }
+    }
+  ],
+  "primaryMethod": "Otsu",
+  "limits": "Eight dark-field micrographs from real naturally soiled solar glass. Measures agreement with uncertain published expert area values. Does not validate RGB/drone U-Net masks or natural full-panel percentages. Operator range is observed disagreement, not a statistical confidence interval."
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect visible solar panel stains and calculate surface coverage.">
+  <title>Solar Surface | Stain Inspector</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Solar Surface home"><span class="brand-icon">☀</span> SOLAR SURFACE<span class="brand-sub">WCTE / COMPUTER VISION</span></a>
+    <div class="mode"><span class="live-dot"></span>2D inspection <span class="divider">/</span> <span class="muted">3D mapping · planned</span></div>
+  </header>
+  <main>
+    <div class="intro"><div><div class="eyebrow">SURFACE INTELLIGENCE</div><h1>See the stain.<br>Measure the surface.</h1><p>Turn a panel photo into a visible stain percentage<br class="desktop-break"> and a clear view of where cleaning is needed.</p></div>
+      <aside class="model-note"><span class="pill">WORKING PROTOTYPE</span><p>Runs your existing segmentation model.<br>Trained on generated panels.<br>Real-image accuracy awaits validation.</p></aside></div>
+
+    <section class="workspace" aria-label="Panel inspection workspace">
+      <div class="toolbar"><div class="step-label"><span class="step">01</span><h2>Choose your surface</h2></div><label class="upload-button" for="upload">↑ &nbsp; Upload a photo</label><input id="upload" type="file" accept="image/jpeg,image/png,image/webp" hidden></div>
+      <div class="sample-row"><span class="muted small">TRY A GENERATED SAMPLE</span><button class="sample active" id="sample-dust">Dust accumulation</button><button class="sample" id="sample-clean">Clean panel</button><span id="image-name" class="image-name">Loading sample…</span></div>
+
+      <div class="inspection-grid">
+        <section class="source-pane"><div class="pane-heading"><h3>Source image</h3><span id="image-size" class="small muted">—</span></div>
+          <div class="canvas-wrap"><canvas id="source" width="512" height="512" tabindex="0" aria-label="Panel image. Click four glass corners clockwise from top left."></canvas><span class="image-chip" id="source-chip">GENERATED SAMPLE</span></div>
+          <div class="corner-controls"><span id="corner-hint">Select glass inside the frame.</span><button id="reset" class="text-button">Reset corners ↺</button></div>
+          <p class="help">Mark top-left → top-right → bottom-right → bottom-left. Drag a point to adjust. Use a fully visible, unobstructed flat surface.</p>
+        </section>
+        <section class="result-pane"><div class="pane-heading"><h3>Inspection view</h3><div class="tabs" role="group" aria-label="Inspection view"><button data-view="overlay" class="active">Overlay</button><button data-view="mask">Mask</button><button data-view="rectified">Rectified</button></div></div>
+          <div class="result-stage"><img id="result-image" alt="Stain segmentation overlay on the rectified panel" hidden><div id="result-placeholder"><div class="scan-symbol">⌗</div><strong>Your surface, measured.</strong><p>Mark the panel corners and run an inspection.</p></div><div id="loading" hidden><div class="spinner"></div><strong>Inspecting the surface</strong><span>Rectifying image and predicting stains…</span></div><span id="result-chip" class="image-chip" hidden>AMBER / DETECTED STAIN</span></div>
+          <div class="view-caption"><span id="view-caption">A uniform surface grid makes the pixel count comparable.</span><span class="small muted">512 × 512</span></div>
+          <p class="help">Coverage is measured inside your selected glass boundary. Shadows, glare and low image detail can affect predictions.</p>
+        </section>
+      </div>
+
+      <div class="settings-row"><label class="setting"><span>Cleaning threshold <output id="cleaning-value">10%</output></span><input id="cleaning-threshold" type="range" min="1" max="50" step="1" value="10"><small>Operator-selected demonstration policy</small></label><label class="setting"><span>Stain detection threshold <output id="mask-value">0.50</output></span><input id="mask-threshold" type="range" min="0.1" max="0.9" step="0.05" value="0.5"><small>Probability cutoff for the stain mask</small></label><button id="inspect" class="primary" disabled>Inspect surface <span>↗</span></button></div>
+      <p id="error" role="alert" hidden></p>
+    </section>
+
+    <section class="measurements" aria-label="Inspection measurements" aria-live="polite">
+      <article class="metric coverage"><div class="eyebrow">VISIBLE STAIN COVERAGE</div><div class="big-number"><span id="coverage">—</span><span class="unit">%</span></div><div class="small muted">Estimated area affected on the selected glass</div></article>
+      <article class="metric"><div class="eyebrow">PIXEL CALCULATION</div><div class="pixel-count"><span id="stained-pixels">—</span><span class="muted"> / </span><span id="glass-pixels">—</span></div><p class="small muted">Stained pixels / total glass pixels × 100</p><div id="calculation" class="formula">A result will appear after inspection.</div></article>
+      <article class="metric decision"><div class="eyebrow">CLEANING ASSESSMENT</div><div id="decision" class="decision-title">Awaiting inspection</div><p id="decision-detail" class="small muted">The configured policy will be applied to the measured percentage.</p><div class="downloads"><button id="download-overlay" disabled>↓ Overlay</button><button id="download-report" disabled>↓ Report JSON</button></div></article>
+    </section>
+
+    <footer><span>WCTE · Solar panel inspection project</span><span>2D measurement → multi-view validation → 3D surface mapping</span></footer>
+  </main>
+</body>
+</html>

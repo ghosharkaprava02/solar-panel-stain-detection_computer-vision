@@ -1,0 +1,18 @@
+\chapter{Inspection Application}
+The browser interface accepts an upload or a fixed held-out example. It shows the assessed image, binary mask, overlay and numerical coverage, and saves counts and settings in downloadable JSON. An existing-reference percentage appears only when a supplied mask exists; ordinary uploads do not receive an invented reference value.
+
+Entire-image mode includes every uploaded pixel in the denominator, including background. Optional four-corner mode selects one flat rectangular panel and applies a homography before counting. This is framing assistance rather than stain annotation. For an ideal planar rectangle with correct corners, choosing a different output aspect ratio applies a constant affine stretch and does not change its area fraction. The implementation estimates output dimensions from image edges; it does not recover metric dimensions. Corner errors, non-planarity, lens distortion, resampling and the segmenter's response to image stretching can still affect coverage. These geometric effects are not measured by the native-crop benchmark.
+
+Identity, horizontal flip, vertical flip and 180-degree rotation provide a sensitivity check. Large percentage changes, unstable screening or moving masks trigger review. These are not calibrated confidence intervals. The fixed Dirt case spans 14.02--14.84\% under those orientations, yet its reference is 18.94\%. Consistency does not establish correctness.
+
+A configurable threshold can flag an image for cleaning review; 10\% is an illustrative policy. No experiment validates an electrical-loss or economic threshold. The new UAV profile is labelled research and the earlier default stays available. Target-area and overlap guards pass, but source-validation Dice falls from 0.735 to 0.695, beyond the 0.03 tolerance. Publisher-validation balanced accuracy falls from 0.853 to 0.482 when the dense decision replaces screening assistance. Source area error remains within tolerance. These failures explain why a good target score does not justify unrestricted default replacement.
+
+\section{Inspection workflow}
+The operator first chooses an uploaded image or a fixed held-out demonstration. The assessed region must then be understood: whole-image mode includes background, whereas four corners define one selected planar region. The selected profile supplies the frozen model and threshold. The interface presents the output mask and overlay so that a numerical estimate can be compared with its visible spatial support.
+
+The saved JSON accompanies the displayed result. It records the assessed size, positive count, threshold, profile and model identity, geometry where used, and whether the percentage is reportable. A fixed held-out demonstration can also restore its existing author reference. Ordinary uploads have no reference, so the interface cannot announce their true error.
+
+\section{Interpreting an inspection result}
+A high percentage can motivate closer inspection, but it does not establish an economically justified cleaning action. A low value can also be wrong if deposits are faint or missed. The Dirt example demonstrates this directly: a stable orientation range still lies below the reference. Reviewing the overlay and measurement scope is therefore part of using the prototype, not a substitute for independent validation.
+
+Optional corner selection is human geometry input. It avoids stain brushing and does not train the model on an upload. The study's promise of no new student labelling refers to foreground annotation for training and scoring, not to a claim that every real-world inspection can be performed without framing decisions or review.

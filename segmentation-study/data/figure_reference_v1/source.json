@@ -1,0 +1,9 @@
+{
+  "doi": "10.3390/electronics13244859",
+  "article": "https://www.mdpi.com/2079-9292/13/24/4859",
+  "figure": 16,
+  "url": "https://mdpi-res.com/electronics/electronics-13-04859/article_deploy/html/images/electronics-13-04859-g016.png",
+  "sha256": "b3617d62ee612982ccc948e11528622cbda66df13aa3e5b6e3af3d618b9031a4",
+  "licence": "Article CC BY 4.0; this attribution applies to the published figure, not the separately hosted dataset archive.",
+  "scope": "Author-selected figure examples only; image and ground-truth columns, not the full 100-image external test set. Extraction/resampling introduces measurement uncertainty. Never use for training or threshold selection."
+}

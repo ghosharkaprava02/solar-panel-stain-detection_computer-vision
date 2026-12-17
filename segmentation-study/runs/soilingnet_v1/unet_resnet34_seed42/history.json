@@ -1,0 +1,590 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.6800772759540021,
+    "bestEligibleValidation": {
+      "threshold": 0.7,
+      "coverageMAE_PP": 2.1766945167824074,
+      "meanDice": 0.23084591460053458,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 6.647180627893518,
+        "meanDice": 0.2030319056295206,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 4.938271604938271,
+        "meanDice": 0.2130315931614299,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 3.95944854359568,
+        "meanDice": 0.2194489444284142,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 3.227855541087963,
+        "meanDice": 0.2238149626667782,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 2.624059606481482,
+        "meanDice": 0.2277660948381273,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 2.1766945167824074,
+        "meanDice": 0.23084591460053458,
+        "eligible": true
+      }
+    ],
+    "seconds": 62.015228271484375
+  },
+  {
+    "epoch": 2,
+    "loss": 0.47423378002545064,
+    "bestEligibleValidation": {
+      "threshold": 0.7,
+      "coverageMAE_PP": 4.837751977237655,
+      "meanDice": 0.24979535204453196,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 6.202754267939815,
+        "meanDice": 0.25769208393723475,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 5.623749156057099,
+        "meanDice": 0.26500715195877633,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 5.3009409963348775,
+        "meanDice": 0.26562235456253436,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 5.10766300154321,
+        "meanDice": 0.2655600338822672,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 4.96117862654321,
+        "meanDice": 0.2595540802813624,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 4.837751977237655,
+        "meanDice": 0.24979535204453196,
+        "eligible": true
+      }
+    ],
+    "seconds": 119.52302718162537
+  },
+  {
+    "epoch": 3,
+    "loss": 0.4377972306298816,
+    "bestEligibleValidation": {
+      "threshold": 0.3,
+      "coverageMAE_PP": 0.9379822530864197,
+      "meanDice": 0.3768281615963076,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 0.9636019483024693,
+        "meanDice": 0.3733217954589474,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 0.9379822530864197,
+        "meanDice": 0.3768281615963076,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 0.9824399594907409,
+        "meanDice": 0.39967901477224177,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 1.0427215952932098,
+        "meanDice": 0.41847823405823115,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 1.1545440297067902,
+        "meanDice": 0.4037917725168894,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 1.2797791280864197,
+        "meanDice": 0.49568861466210357,
+        "eligible": true
+      }
+    ],
+    "seconds": 195.48610734939575
+  },
+  {
+    "epoch": 4,
+    "loss": 0.40852686220949347,
+    "bestEligibleValidation": {
+      "threshold": 0.4,
+      "coverageMAE_PP": 0.8167408130787037,
+      "meanDice": 0.3956296557580978,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 0.9614167390046295,
+        "meanDice": 0.3858031748533196,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 0.8401752989969136,
+        "meanDice": 0.3930288294941316,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 0.8167408130787037,
+        "meanDice": 0.3956296557580978,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.8410041714891975,
+        "meanDice": 0.42261003005140874,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 0.9089717158564814,
+        "meanDice": 0.4198297830444745,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 0.977165316358025,
+        "meanDice": 0.4981186584092441,
+        "eligible": true
+      }
+    ],
+    "seconds": 278.7969481945038
+  },
+  {
+    "epoch": 5,
+    "loss": 0.40355641733516345,
+    "bestEligibleValidation": {
+      "threshold": 0.7,
+      "coverageMAE_PP": 0.8964632764274693,
+      "meanDice": 0.4181087809545615,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 1.7321174527391976,
+        "meanDice": 0.35358074729516575,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 1.2659897038966048,
+        "meanDice": 0.36945419152574627,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 1.0109230324074074,
+        "meanDice": 0.37823807079403493,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.9234393084490738,
+        "meanDice": 0.3858139504437183,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 0.897292148919753,
+        "meanDice": 0.38843332004368586,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 0.8964632764274693,
+        "meanDice": 0.4181087809545615,
+        "eligible": true
+      }
+    ],
+    "seconds": 350.9781491756439
+  },
+  {
+    "epoch": 6,
+    "loss": 0.38812141526829114,
+    "bestEligibleValidation": {
+      "threshold": 0.6,
+      "coverageMAE_PP": 0.9244188850308641,
+      "meanDice": 0.4395461548473847,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 1.617356288580247,
+        "meanDice": 0.37696542425409846,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 1.2604890046296295,
+        "meanDice": 0.4197849395762441,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 1.0894398630401234,
+        "meanDice": 0.4279331245871474,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.9615674430941357,
+        "meanDice": 0.4363393122556401,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 0.9244188850308641,
+        "meanDice": 0.4395461548473847,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 0.9474766107253088,
+        "meanDice": 0.4711736313396848,
+        "eligible": true
+      }
+    ],
+    "seconds": 415.01689624786377
+  },
+  {
+    "epoch": 7,
+    "loss": 0.3591585137134741,
+    "bestEligibleValidation": {
+      "threshold": 0.4,
+      "coverageMAE_PP": 0.7470401716820988,
+      "meanDice": 0.6016623212548446,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 0.909423828125,
+        "meanDice": 0.563907313622197,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 0.7738654996141976,
+        "meanDice": 0.5708402181107013,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 0.7470401716820988,
+        "meanDice": 0.6016623212548446,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.7666317033179013,
+        "meanDice": 0.6311961393100535,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 0.7872781635802472,
+        "meanDice": 0.6864663504168043,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 0.8165901089891976,
+        "meanDice": 0.6841799136347405,
+        "eligible": true
+      }
+    ],
+    "seconds": 489.1589276790619
+  },
+  {
+    "epoch": 8,
+    "loss": 0.36242445835397263,
+    "bestEligibleValidation": {
+      "threshold": 0.7,
+      "coverageMAE_PP": 0.7780852141203705,
+      "meanDice": 0.6862187810588574,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 1.420988859953704,
+        "meanDice": 0.5906891839596285,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 1.0852201485339505,
+        "meanDice": 0.6556851239031024,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 0.8927710262345678,
+        "meanDice": 0.6602428650862043,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.8336950231481481,
+        "meanDice": 0.6623051611280574,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 0.8071711033950618,
+        "meanDice": 0.6894637746276335,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 0.7780852141203705,
+        "meanDice": 0.6862187810588574,
+        "eligible": true
+      }
+    ],
+    "seconds": 597.513739824295
+  },
+  {
+    "epoch": 9,
+    "loss": 0.3556774480283753,
+    "bestEligibleValidation": {
+      "threshold": 0.3,
+      "coverageMAE_PP": 0.8391203703703705,
+      "meanDice": 0.6458858513585672,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 0.846730926890432,
+        "meanDice": 0.5629663361194202,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 0.8391203703703705,
+        "meanDice": 0.6458858513585672,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 0.8755154079861112,
+        "meanDice": 0.6725946355734364,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.9535047743055558,
+        "meanDice": 0.6712090163361599,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 1.0257673852237654,
+        "meanDice": 0.6671825301240875,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 1.1143813898533954,
+        "meanDice": 0.661862087630082,
+        "eligible": true
+      }
+    ],
+    "seconds": 664.2520003318787
+  },
+  {
+    "epoch": 10,
+    "loss": 0.3408005887811834,
+    "bestEligibleValidation": {
+      "threshold": 0.7,
+      "coverageMAE_PP": 1.0990849247685186,
+      "meanDice": 0.6425873008289751,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 2.9203438464506175,
+        "meanDice": 0.5683616913289359,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 2.3114239728009256,
+        "meanDice": 0.6337000920294094,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 1.9219292534722219,
+        "meanDice": 0.6381547304370798,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 1.6188633294753085,
+        "meanDice": 0.6407712209880299,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 1.347972728587963,
+        "meanDice": 0.6424769532859324,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 1.0990849247685186,
+        "meanDice": 0.6425873008289751,
+        "eligible": true
+      }
+    ],
+    "seconds": 740.8694429397583
+  },
+  {
+    "epoch": 11,
+    "loss": 0.34614238118337204,
+    "bestEligibleValidation": {
+      "threshold": 0.3,
+      "coverageMAE_PP": 0.9176372010030863,
+      "meanDice": 0.6105912821934596,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 0.9567449122299385,
+        "meanDice": 0.5830800537731926,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 0.9176372010030863,
+        "meanDice": 0.6105912821934596,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 1.0065526138117284,
+        "meanDice": 0.6403007130391567,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 1.1061680169753088,
+        "meanDice": 0.6689391021567279,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 1.248658733603395,
+        "meanDice": 0.6662528415033591,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 1.3860255111882716,
+        "meanDice": 0.6626341244352969,
+        "eligible": true
+      }
+    ],
+    "seconds": 835.8203129768372
+  },
+  {
+    "epoch": 12,
+    "loss": 0.3426926441429075,
+    "bestEligibleValidation": {
+      "threshold": 0.7,
+      "coverageMAE_PP": 0.7511091820987654,
+      "meanDice": 0.6848324376279281,
+      "eligible": true
+    },
+    "thresholds": [
+      {
+        "threshold": 0.2,
+        "coverageMAE_PP": 1.5394422743055558,
+        "meanDice": 0.678392744836086,
+        "eligible": true
+      },
+      {
+        "threshold": 0.3,
+        "coverageMAE_PP": 1.1712721836419755,
+        "meanDice": 0.6839114733536982,
+        "eligible": true
+      },
+      {
+        "threshold": 0.4,
+        "coverageMAE_PP": 0.9603618103780863,
+        "meanDice": 0.6857208384512221,
+        "eligible": true
+      },
+      {
+        "threshold": 0.5,
+        "coverageMAE_PP": 0.8269133391203703,
+        "meanDice": 0.6871408513163845,
+        "eligible": true
+      },
+      {
+        "threshold": 0.6,
+        "coverageMAE_PP": 0.7547260802469137,
+        "meanDice": 0.6869893445721569,
+        "eligible": true
+      },
+      {
+        "threshold": 0.7,
+        "coverageMAE_PP": 0.7511091820987654,
+        "meanDice": 0.6848324376279281,
+        "eligible": true
+      }
+    ],
+    "seconds": 887.4211597442627
+  }
+]

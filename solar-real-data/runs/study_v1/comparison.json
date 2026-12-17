@@ -1,0 +1,98 @@
+{
+  "splitFingerprint": "b3364ec8f5177af7218f3f6a7f8d877a4924024336ba26e3f92ad4fe6fcea043",
+  "results": {
+    "legacy_real_v1": {
+      "confidence": 0.8500000000000001,
+      "thresholdSelection": "Maximum class-agnostic validation F1 at box IoU .5 over .05,.10,...,.95; ties prefer precision, then higher confidence. Test labels are not used.",
+      "validation": {
+        "groundTruthBoxes": 88,
+        "predictions": 74,
+        "tp": 4,
+        "fp": 70,
+        "fn": 84,
+        "precision": 0.05405405405405406,
+        "recall": 0.045454545454545456,
+        "f1": 0.04938271604938272,
+        "ap": 0.005727830652314626,
+        "iou": 0.5,
+        "confidence": 0.8500000000000001,
+        "AP50": 0.006133608935060933,
+        "AP50_95": 0.002486398076158984,
+        "task": "Class-agnostic bounding-box localisation, not pixel segmentation or physical coverage",
+        "apMethod": "101-point interpolated precision; confidence-sorted greedy matching per image at each IoU threshold."
+      },
+      "test": {
+        "groundTruthBoxes": 87,
+        "predictions": 86,
+        "tp": 2,
+        "fp": 84,
+        "fn": 85,
+        "precision": 0.023255813953488372,
+        "recall": 0.022988505747126436,
+        "f1": 0.023121387283236993,
+        "ap": 0.0009900990099009901,
+        "iou": 0.5,
+        "confidence": 0.8500000000000001,
+        "AP50": 0.0012871287128712872,
+        "AP50_95": 0.0005148514851485149,
+        "task": "Class-agnostic bounding-box localisation, not pixel segmentation or physical coverage",
+        "apMethod": "101-point interpolated precision; confidence-sorted greedy matching per image at each IoU threshold."
+      }
+    },
+    "yolo11n_real_v1": {
+      "confidence": 0.1,
+      "thresholdSelection": "Maximum class-agnostic validation F1 at box IoU .5 over .05,.10,...,.95; ties prefer precision, then higher confidence. Test labels are not used.",
+      "validation": {
+        "groundTruthBoxes": 88,
+        "predictions": 119,
+        "tp": 35,
+        "fp": 84,
+        "fn": 53,
+        "precision": 0.29411764705882354,
+        "recall": 0.3977272727272727,
+        "f1": 0.3381642512077294,
+        "ap": 0.2295894858631208,
+        "iou": 0.5,
+        "confidence": 0.1,
+        "AP50": 0.27647846941136794,
+        "AP50_95": 0.09602794961302522,
+        "task": "Class-agnostic bounding-box localisation, not pixel segmentation or physical coverage",
+        "apMethod": "101-point interpolated precision; confidence-sorted greedy matching per image at each IoU threshold."
+      },
+      "test": {
+        "groundTruthBoxes": 87,
+        "predictions": 106,
+        "tp": 35,
+        "fp": 71,
+        "fn": 52,
+        "precision": 0.330188679245283,
+        "recall": 0.40229885057471265,
+        "f1": 0.36269430051813467,
+        "ap": 0.31775240894105045,
+        "iou": 0.5,
+        "confidence": 0.1,
+        "AP50": 0.3446706339892973,
+        "AP50_95": 0.15038778043204218,
+        "task": "Class-agnostic bounding-box localisation, not pixel segmentation or physical coverage",
+        "apMethod": "101-point interpolated precision; confidence-sorted greedy matching per image at each IoU threshold."
+      }
+    }
+  },
+  "pairedBootstrap": {
+    "metric": "Difference in class-agnostic AP50: new detector minus legacy component boxes",
+    "draws": 200,
+    "seed": 42,
+    "method": "Paired bootstrap over automated similarity groups, not verified physical panels",
+    "percentile95": [
+      0.23434931733315142,
+      0.5257742907853408
+    ]
+  },
+  "limits": [
+    "Small same-source evaluation; physical-panel/site independence remains unverified.",
+    "Some images were inspected qualitatively before the new experiment.",
+    "No clean-panel-only negative evaluation set. No validated real-pixel stain percentage, power loss, or cleaning threshold.",
+    "Legacy segmentation is converted to component boxes; the comparison evaluates localisation, not mask quality.",
+    "Only supplied public author box labels are references; no machine-generated drafts used as truth."
+  ]
+}

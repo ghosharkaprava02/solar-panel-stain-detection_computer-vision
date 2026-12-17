@@ -1,0 +1,23 @@
+{
+  "stage": "Weak-positive and synthetic diffuse-dust improvement, after known diagnostic failures",
+  "seed": 44,
+  "revision": "adb5be58b27d58f3631496df187817380b0b75de",
+  "realDirtyTrainingImages": 128,
+  "freshTestPerClass": 30,
+  "epochs": 4,
+  "stepsPerEpoch": 96,
+  "trainInputSize": 128,
+  "validationInferenceSizes": [128, 256],
+  "learningRate": 0.00001,
+  "trainable": "Decoder and segmentation head only. Encoder frozen; all BatchNorm running statistics frozen.",
+  "batch": {"authorMask":2,"syntheticDiffuseDust":2,"realClean":2,"weakRealDirty":2},
+  "lossWeights": {"authorMaskBceDice":0.55,"syntheticBceDice":0.20,"realCleanBce":0.15,"realImageMil":0.10},
+  "mil": "Mean top 1% stain logits; binary image loss on real clean and dirty photos. No positive pixel mask is inferred from a dirty image label.",
+  "augmentation": "Paired flips, brightness, simulated broad translucent dust on existing low-stain author-mask panel crops, and generated text/banner distractors. The synthetic target is the union of existing author stain and rendered dust support. Avoid labelling unknown sky/roofs in wide-view clean photos as simulated panel dirt. These are training simulations, never independent real mask references.",
+  "pixelThreshold": 0.4,
+  "dirtyFrameFraction": 0.005,
+  "selection": "Baseline and trained checkpoints at each declared inference size. Eligible if original source validation Dice >= original baseline minus 0.03 and coverage MAE <= baseline plus 0.5 pp. Maximize real image-validation balanced accuracy, then source validation Dice, then smaller inference size. Require balanced accuracy improvement of at least 0.05 over original baseline to activate a new profile.",
+  "evaluation": "Reuse existing 14 source pixel-validation and 50 real image-validation examples for development. Freeze a NEW 60-image publisher test cohort before training, excluding all previous diagnostic/test cohorts, and audit train/validation/test overlap. Existing 21 source pixel-test images are paired diagnostic re-evaluation, not a new independent real-pixel test.",
+  "qualitativePhoto": "general_1225_1.jpg remains a known diagnostic only; never used for training, validation selection, or as a pixel reference.",
+  "scope": "Improvement is established only for measured endpoints. Better classification or synthetic-mask performance cannot establish real stain-area accuracy. No guaranteed real-pixel improvement or cleaning economics claim."
+}

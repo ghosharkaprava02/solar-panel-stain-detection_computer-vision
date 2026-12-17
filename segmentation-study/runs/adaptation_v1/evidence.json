@@ -1,0 +1,7 @@
+{
+  "cohortFingerprint": "124347b55d433a12d666f7c39cf4c9a314dc77d5049f3f6b0043601a3cb5d33c",
+  "checkpointSha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b",
+  "selectedEpoch": 0,
+  "selection": "Validation only",
+  "referenceTypes": "Author masks for source test; publisher image classes for fresh test; weak zero masks only for clean training."
+}

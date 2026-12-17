@@ -1,0 +1,36 @@
+{
+  "registered": "2026-12-13",
+  "stage": "Existing original real-camera mask extension; frozen before new model predictions or training",
+  "dataset": "ThomasGust/SoilingNet at 87c4ed6b15db011f61a3b61f53236a4f973888fd",
+  "originalPhotographs": 184,
+  "excludeUpstreamAugmentedSplits": true,
+  "scope": "DeepSolarEye real-camera controlled deposition at one camera/setup. Material names describe appearance, not verified biological bird droppings or naturally accumulated field snow. This shares an original source with Translucent, not an independent multi-site dataset.",
+  "labels": "Published RGB PNG class IDs, channels verified identical: 0 background, 1 clean panel, 2..7 soiling classes. Binary stain is class >=2. Full-image fraction is primary; known-panel fraction using author ROI is a separate oracle-denominator diagnostic, never an automatic field-panel estimate.",
+  "splits": "Retain every old Translucent capture-day assignment. Previously absent dates are training only. Group connected cross-split exact or very-close full-frame image duplicates conservatively: remove lower-priority members train before val before test; identical empty masks alone are not duplicates. No upstream augmented copy is fitted. Keep an audit of perceptual similarity, time groups and original-source overlap; dates are not independent sites.",
+  "baseline": "Evaluate unchanged deployed Balanced, raw U-Net and raw SegFormer at their already frozen settings. Legacy forced-rule scores and refusal availability stay separate.",
+  "models": [
+    "unet_resnet34",
+    "segformer_b0"
+  ],
+  "seeds": [
+    42,
+    2026
+  ],
+  "initialization": "Fine tune original architecture checkpoint only. Its source training dates are disjoint from this new test and validation dates by the retained assignment. Preserve all old weights and document previous validation/test observations. These are additional labels and framing from the same original study, not a wholly unseen source.",
+  "inputSize": 192,
+  "epochs": 12,
+  "batchSize": 8,
+  "optimizer": "AdamW lr=0.0001 weight_decay=0.0001; gradient clipping norm 1; no test-driven extension",
+  "loss": "0.5 binary cross entropy + 0.5 soft Dice, same visible-stain label definition",
+  "augmentation": "Training only flips and 90-degree rotation with jointly transformed masks; modest 0.9..1.1 brightness. No augmentation before split. Validation/test unchanged native 192 pixels.",
+  "selection": "Choose checkpoint and threshold among 0.2,0.3,0.4,0.5,0.6,0.7 by lowest validation full-image coverage MAE, provided validation Dice is no worse than the raw original U-Net minus 0.02. Tie: higher Dice then threshold closer to 0.5 then deterministic candidate order. Complete all selections before test predictions. Report both seeds, not just a lucky one.",
+  "promotion": "At least 15% lower new-validation coverage MAE than previous deployed Balanced, pass the new Dice guard, and pass old source-validation Dice >= baseline-0.03, source-validation MAE <= baseline+0.5 pp, publisher-validation balanced accuracy >= baseline-0.01. Promotion is decided using validation only, before test scoring. Failed guards mean retain existing default; a new research checkpoint can still be documented with restricted scope.",
+  "test": "One final native-mask pass after selection; report per-image and per-day Dice/IoU, full-image coverage MAE, signed bias, error percentiles and paired changes. Cluster intervals by capture day; three or fewer test days are too few for a precise inferential field claim. No retuning from test outcomes.",
+  "previousDiagnostics": "Seven Figure 16 examples and previous 136 rendered test composites are already observed developmental diagnostics; if rescored, label them as such. Never promote on their outcomes.",
+  "rights": "Local academic analysis. No explicit SoilingNet annotation licence was identified; do not package original masks/images or silently grant redistribution rights. Acquisition script and pinned manifests support local reproduction.",
+  "preInferenceAmendment": {
+    "reason": "Global perceptual hashes conflated different small dirt masks on a shared fixed-camera background. Initial phash-only audit retained separately; no model predictions or training had been run. Refined duplicates require RGB and mask agreement.",
+    "rule": "exact decoded OR (DCT hamming<=4 AND RGB64 MAE<=4/255 AND supplied stain-mask IoU>=0.95)",
+    "oldAuditRetained": "data/soilingnet_v1/manifest-perceptual-only-audit.json"
+  }
+}

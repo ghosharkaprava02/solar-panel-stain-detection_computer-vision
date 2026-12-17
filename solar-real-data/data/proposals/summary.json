@@ -1,0 +1,246 @@
+{
+  "method": "box_colour_v1",
+  "status": "unreviewed_training_pilot_only",
+  "images": [
+    {
+      "id": "ROI_75",
+      "proposalId": "271649689d5f408ffaa0c327b519ca2feab6e932359737c8eb8627c6e4edc9ef",
+      "proposedStainPixels": 1183,
+      "proposedCleanPixels": 351546,
+      "uncertainInsidePixels": 5992,
+      "surfaceRegionPixels": 358721
+    },
+    {
+      "id": "ROI_84",
+      "proposalId": "f3a4533a259a17e163e3f4e95687e4fdfa778f62ba0522dc5b4f758d6c4fcd8f",
+      "proposedStainPixels": 6757,
+      "proposedCleanPixels": 320475,
+      "uncertainInsidePixels": 8439,
+      "surfaceRegionPixels": 335671
+    },
+    {
+      "id": "ROI_18",
+      "proposalId": "9e5e5f710f7f524b2b13295e83ebb741bbaf66906d3e35d70c579180abe21d6c",
+      "proposedStainPixels": 20842,
+      "proposedCleanPixels": 325123,
+      "uncertainInsidePixels": 17891,
+      "surfaceRegionPixels": 363856
+    },
+    {
+      "id": "ROI_51",
+      "proposalId": "6386bd30b36fb56856c98385d403091ac724eb062e5d1cbd5e0ee9cf070dc352",
+      "proposedStainPixels": 9562,
+      "proposedCleanPixels": 310850,
+      "uncertainInsidePixels": 16554,
+      "surfaceRegionPixels": 336966
+    },
+    {
+      "id": "ROI_96",
+      "proposalId": "524bc4c9161c94079485a3947b02ec11972c62b555f96b84bfe14b04c8b29660",
+      "proposedStainPixels": 20875,
+      "proposedCleanPixels": 227259,
+      "uncertainInsidePixels": 18732,
+      "surfaceRegionPixels": 266866
+    },
+    {
+      "id": "ROI_38",
+      "proposalId": "486fedbd6487e69904c28930661a9dc8e69d3ea683e93526a94585d6b67459fb",
+      "proposedStainPixels": 66556,
+      "proposedCleanPixels": 261207,
+      "uncertainInsidePixels": 45558,
+      "surfaceRegionPixels": 373321
+    },
+    {
+      "id": "ROI_125",
+      "proposalId": "7171704f476c9be40578f3c2c79742400194d8a3a24110efb14ace3c2e7831b7",
+      "proposedStainPixels": 50573,
+      "proposedCleanPixels": 211524,
+      "uncertainInsidePixels": 44254,
+      "surfaceRegionPixels": 306351
+    },
+    {
+      "id": "ROI_155",
+      "proposalId": "4c33f4e3136e407df5ee6fe59dac6b2306c34d6ef7d30c84549f5aacb870f3e6",
+      "proposedStainPixels": 10717,
+      "proposedCleanPixels": 122971,
+      "uncertainInsidePixels": 17238,
+      "surfaceRegionPixels": 150926
+    },
+    {
+      "id": "ROI_101",
+      "proposalId": "d8e0b4a5f18f9a1956ef3a58f0739c1bbfc71760956ce17092d898c45fa2a842",
+      "proposedStainPixels": 33154,
+      "proposedCleanPixels": 150599,
+      "uncertainInsidePixels": 27353,
+      "surfaceRegionPixels": 211106
+    },
+    {
+      "id": "ROI_86",
+      "proposalId": "b959990b182ddcafed6f1a4a36ced607a346ae62b43e0d5cab3768d54dd90f88",
+      "proposedStainPixels": 1359,
+      "proposedCleanPixels": 87297,
+      "uncertainInsidePixels": 1895,
+      "surfaceRegionPixels": 90551
+    },
+    {
+      "id": "ROI_95",
+      "proposalId": "58e8f3138f54adc588015846ccb355d3dbf1d8864c6cce1afd7b789802c86b60",
+      "proposedStainPixels": 40892,
+      "proposedCleanPixels": 703,
+      "uncertainInsidePixels": 16316,
+      "surfaceRegionPixels": 57911
+    },
+    {
+      "id": "ROI_128",
+      "proposalId": "49ba16dfd7df5ce3b243c6686063adc61c2438ab7b16c5c58d506b349ac581d0",
+      "proposedStainPixels": 90764,
+      "proposedCleanPixels": 15173,
+      "uncertainInsidePixels": 72839,
+      "surfaceRegionPixels": 178776
+    },
+    {
+      "id": "ROI_109",
+      "proposalId": "10cffabf0bd1e6483fc3ec86ad3fec0067bdb6876b7664404dd9f946fd36713c",
+      "proposedStainPixels": 3103,
+      "proposedCleanPixels": 92288,
+      "uncertainInsidePixels": 11540,
+      "surfaceRegionPixels": 106931
+    },
+    {
+      "id": "ROI_171",
+      "proposalId": "2a57625b58ae146370090323ec165d0c3c6b99e9f6ef4027f69dc8fed942ef32",
+      "proposedStainPixels": 23457,
+      "proposedCleanPixels": 202026,
+      "uncertainInsidePixels": 15868,
+      "surfaceRegionPixels": 241351
+    },
+    {
+      "id": "ROI_108",
+      "proposalId": "29782c44bf4fd7635fcff90cfaaa9991ce1be0dcacdce1416512323d722548fe",
+      "proposedStainPixels": 84805,
+      "proposedCleanPixels": 160245,
+      "uncertainInsidePixels": 128271,
+      "surfaceRegionPixels": 373321
+    },
+    {
+      "id": "ROI_146",
+      "proposalId": "d7b79e1e4d36c2c13fcd85b281ea90cb16e7fa8143ce4d8cdf24c7ebfb1daab5",
+      "proposedStainPixels": 5777,
+      "proposedCleanPixels": 127771,
+      "uncertainInsidePixels": 12198,
+      "surfaceRegionPixels": 145746
+    },
+    {
+      "id": "ROI_104",
+      "proposalId": "23c37faf7d6e6f9e32fbe299b1fc32acb70a9a64f6245c60deddd6bb0821f467",
+      "proposedStainPixels": 5972,
+      "proposedCleanPixels": 154551,
+      "uncertainInsidePixels": 15148,
+      "surfaceRegionPixels": 175671
+    },
+    {
+      "id": "ROI_22",
+      "proposalId": "c9cde061b14738f746dd2683d7391cc549ffe22532f93a72e150406f91d4dc89",
+      "proposedStainPixels": 26534,
+      "proposedCleanPixels": 322944,
+      "uncertainInsidePixels": 23843,
+      "surfaceRegionPixels": 373321
+    },
+    {
+      "id": "ROI_107",
+      "proposalId": "87f7cb7930087a29a614f84388f2729c3becf1be5a5f5ac76d59a39d68decc18",
+      "proposedStainPixels": 3657,
+      "proposedCleanPixels": 146311,
+      "uncertainInsidePixels": 10428,
+      "surfaceRegionPixels": 160396
+    },
+    {
+      "id": "ROI_100",
+      "proposalId": "5d66bc810ede41e505e02814eee4b41422958b7b41fe88dcb6e22d6f4cf7b6c3",
+      "proposedStainPixels": 13914,
+      "proposedCleanPixels": 206624,
+      "uncertainInsidePixels": 14708,
+      "surfaceRegionPixels": 235246
+    },
+    {
+      "id": "ROI_52",
+      "proposalId": "5c07e2c73156f32a87b6787c017b0e57972f2e4f7e7db135c66c9267b82e29e7",
+      "proposedStainPixels": 94752,
+      "proposedCleanPixels": 100850,
+      "uncertainInsidePixels": 160559,
+      "surfaceRegionPixels": 356161
+    },
+    {
+      "id": "ROI_174",
+      "proposalId": "9545c39385c3113446d97ae1fb19ceb9f95f08758c79e5b77dccb2a7100a801d",
+      "proposedStainPixels": 55472,
+      "proposedCleanPixels": 197770,
+      "uncertainInsidePixels": 63259,
+      "surfaceRegionPixels": 316501
+    },
+    {
+      "id": "ROI_152",
+      "proposalId": "9abd1de69335987405a0a8ef221a1424f25f74e2c1f9d78540680f31eab77313",
+      "proposedStainPixels": 34531,
+      "proposedCleanPixels": 183658,
+      "uncertainInsidePixels": 44547,
+      "surfaceRegionPixels": 262736
+    },
+    {
+      "id": "ROI_117",
+      "proposalId": "c3eb7cfc15789d481c6a152aa760562006f00077aee3578615327211f7c64689",
+      "proposedStainPixels": 29119,
+      "proposedCleanPixels": 206514,
+      "uncertainInsidePixels": 122113,
+      "surfaceRegionPixels": 357746
+    },
+    {
+      "id": "ROI_127",
+      "proposalId": "e20b0df893d61506128f1c89a791512d3d94cdd7f89e2be3f821a4aacdeb6eb6",
+      "proposedStainPixels": 41326,
+      "proposedCleanPixels": 159898,
+      "uncertainInsidePixels": 50822,
+      "surfaceRegionPixels": 252046
+    },
+    {
+      "id": "ROI_81",
+      "proposalId": "ed9ed37a074ef7141d587e4e563ca03beb698c318a8ba443de69a00bf1ecb161",
+      "proposedStainPixels": 31505,
+      "proposedCleanPixels": 289500,
+      "uncertainInsidePixels": 27051,
+      "surfaceRegionPixels": 348056
+    },
+    {
+      "id": "ROI_132",
+      "proposalId": "538d257ac645e958070b0a0e56dd7a6516ae6e2a763f9a60aae628a2efedc4c9",
+      "proposedStainPixels": 20125,
+      "proposedCleanPixels": 258319,
+      "uncertainInsidePixels": 22482,
+      "surfaceRegionPixels": 300926
+    },
+    {
+      "id": "ROI_17",
+      "proposalId": "48ed03fc9c235d20b9cd9132710927e5a80a15056710bf22b88ee29ec3db3fa1",
+      "proposedStainPixels": 14982,
+      "proposedCleanPixels": 333312,
+      "uncertainInsidePixels": 25027,
+      "surfaceRegionPixels": 373321
+    },
+    {
+      "id": "ROI_61",
+      "proposalId": "8b12138078fb23cf28b898efd83708ecf79de698aa76cf425e15966e3bf03ad2",
+      "proposedStainPixels": 13911,
+      "proposedCleanPixels": 320754,
+      "uncertainInsidePixels": 16546,
+      "surfaceRegionPixels": 351211
+    },
+    {
+      "id": "ROI_40",
+      "proposalId": "accef28c4314da699fc2a6be65744b4dccb25b1e903ac459a027cdb6ab0fe385",
+      "proposedStainPixels": 6595,
+      "proposedCleanPixels": 336064,
+      "uncertainInsidePixels": 5922,
+      "surfaceRegionPixels": 348581
+    }
+  ]
+}

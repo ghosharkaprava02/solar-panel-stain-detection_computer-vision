@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrr}
+\toprule
+Frozen system & MAE$_{CG}$ (pp) & Dice$_{CG}$ & MAE$_F$ (pp) & Dice$_F$ \\
+\midrule
+U-Net, standard & 0.734 & 0.846 & 0.860 & 0.854 \\
+U-Net + area & 1.562 & 0.801 & 1.816 & 0.785 \\
+SegFormer, standard & 0.728 & 0.841 & 0.908 & 0.843 \\
+SegFormer + area * & 0.753 & 0.834 & 0.966 & 0.832 \\
+Earlier complete Balanced & 7.301 & 0.167 & 7.454 & 0.070 \\
+Earlier raw U-Net & 22.639 & 0.262 & 21.599 & 0.306 \\
+Earlier raw SegFormer & 29.203 & 0.261 & 29.663 & 0.277 \\
+\bottomrule
+\end{tabular}

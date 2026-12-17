@@ -1,0 +1,54 @@
+[
+  {
+    "epoch": 0,
+    "loss": null,
+    "sourceValidationDice": 0.7347336402642276,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": true
+  },
+  {
+    "epoch": 1,
+    "loss": 0.4295600885525346,
+    "sourceValidationDice": 0.7217867138046987,
+    "imageValidationBalancedAccuracy": 0.42000000000000004,
+    "validationConfusion": {
+      "tp": 5,
+      "tn": 16,
+      "fp": 9,
+      "fn": 20
+    },
+    "eligible": true
+  },
+  {
+    "epoch": 2,
+    "loss": 0.8622821278113406,
+    "sourceValidationDice": 0.562761374504812,
+    "imageValidationBalancedAccuracy": 0.56,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 3,
+      "fp": 22,
+      "fn": 0
+    },
+    "eligible": false
+  },
+  {
+    "epoch": 3,
+    "loss": 0.3066958249837626,
+    "sourceValidationDice": 0.7203657471939182,
+    "imageValidationBalancedAccuracy": 0.48000000000000004,
+    "validationConfusion": {
+      "tp": 1,
+      "tn": 23,
+      "fp": 2,
+      "fn": 24
+    },
+    "eligible": true
+  }
+]

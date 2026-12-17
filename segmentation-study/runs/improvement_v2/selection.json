@@ -1,0 +1,10 @@
+{
+  "selected": {
+    "epoch": 0,
+    "inputSize": 128,
+    "activationEligible": false,
+    "reason": "No candidate improved validation balanced accuracy by >=0.05 while retaining source mask quality."
+  },
+  "accepted": false,
+  "selectionData": "Validation only; locked before fresh test scoring."
+}

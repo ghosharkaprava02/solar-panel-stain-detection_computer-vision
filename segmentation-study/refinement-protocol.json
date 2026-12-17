@@ -1,0 +1,10 @@
+{
+  "stage": "Recall-oriented mask refinement after fixing image-level clean false positives",
+  "reason": "User prioritizes missed dust. Keep the validation-selected screening head fixed and choose a dense-mask refinement using ONLY source pixel validation and publisher image validation.",
+  "photometricWeights": [0,0.25,0.5,0.75,1],
+  "pixelThresholds": [0.25,0.3,0.35,0.4,0.5,0.6,0.7,0.8],
+  "selection": "Eligible only if pixel validation Dice >= original minus .03, coverage MAE <= original plus .5 pp and image-validation balanced accuracy >= selected screening system minus .01. Maximize foreground pixel recall, then Dice, then lower coverage error. Activate only if validation recall gains >=.01 over the screened original. Otherwise retain the screened original.",
+  "data": "Original 14 source mask-validation cases and all included publisher validation images. No parameters are selected using the diagnostic random photo or final test scores.",
+  "evaluation": "Paired re-evaluation of the existing source pixel test and publisher image test. Prior test/development history is disclosed; this is not a new independent real-pixel test.",
+  "scope": "A declared precision/recall trade-off with coverage-error guards, not painting gaps to match one photo. Real stain-area accuracy remains unverified."
+}

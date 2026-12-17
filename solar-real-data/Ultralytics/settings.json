@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\datasets",
+  "weights_dir": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\weights",
+  "runs_dir": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\runs",
+  "uuid": "79ac1420cb8cf5274f2dd1889612680d3484b77f31be364e285af193c1c0611e",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": false
+}

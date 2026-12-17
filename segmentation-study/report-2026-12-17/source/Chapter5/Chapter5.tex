@@ -1,0 +1,28 @@
+\chapter{Evaluation Design}
+Per-image error $e_i=\hat C_i-C_i$ is in percentage points (pp): predicting 12\% against 10\% gives 2 pp error. Frame-weighted MAE averages $|e_i|$ over photographs. Foreground overlap is
+\begin{equation}
+D_i=\frac{2TP_i}{2TP_i+FP_i+FN_i},\qquad J_i=\frac{TP_i}{TP_i+FP_i+FN_i}.
+\end{equation}
+Both-empty masks receive Dice and IoU of 1. Overall pixel accuracy is unsuitable as the primary metric: a clean-only prediction can attain high accuracy while missing small deposits. Conversely, a misplaced mask can have the correct total area. Spatial and area metrics must be read together.
+
+The primary UAV measure weights the five categories equally, then groups equally within category, then frames equally within group:
+\begin{equation}
+{\rm MAE}_{CG}=\frac15\sum_c\frac1{G_c}\sum_g\frac1{n_{cg}}\sum_{i\in(c,g)}|e_i|.
+\end{equation}
+Dice$_{CG}$ applies the same averaging to $D_i$. Long sequences thus do not dominate the primary result. Ordinary frame-weighted scores remain separate. Signed bias, the 90th-percentile absolute frame error, and reference-positive/clean subsets diagnose errors hidden by a mean.
+
+Target selection minimises validation MAE$_{CG}$ subject to Dice$_{CG}\geq0.60$ and at least the earlier raw U-Net value minus 0.02; 0.60 is the active bound here. Thresholds are fixed at 0.2--0.7 in 0.1 steps. Ties prefer higher Dice and thresholds nearer 0.5. Every candidate completes its validation selection before test scoring. The test ranking never replaces the recorded winner.
+
+Global replacement requires at least 15\% lower target-validation MAE, the target overlap guard, source-validation Dice within 0.03, source-validation MAE within 0.5 pp, and publisher-validation balanced accuracy within 0.01 of earlier Balanced. For the new dense model, at least 0.5\% predicted foreground indicates a dirty image. This checks the consequence of removing screening, while preserving the distinction between image labels and area references.
+
+Two thousand bootstrap resamples draw approximate components within each category. The resulting range is descriptive and conditional on the recorded grouping. Residual dependence and one target training seed prevent independent-site or training-uncertainty interpretation. Further choices motivated by this now-inspected test set would require a fresh final evaluation set.
+
+Experiments use PyTorch 2.6.0+cpu, Segmentation Models PyTorch 0.5.0 and timm 1.0.22 on a Windows CPU environment with four intra-operation threads. Source revisions, crop coordinates, protocols, histories, model hashes and per-case scores are retained. Host interruptions inflate elapsed training times, so they are excluded from efficiency claims. Acquisition scripts restore omitted source imagery without changing frozen partitions.
+
+\section{Three decision layers}
+Pixel threshold, image screening and cleaning review are different decisions. The pixel threshold turns a foreground probability into a binary label. An image screen can suppress the earlier profile's entire mask. A cleaning-review threshold compares a reportable percentage with a configurable policy value. A screen score is not a reference area, and a cleaning flag is not a validated statement about power loss.
+
+The reported UAV selection uses area error subject to a Dice floor, while source selection uses validation Dice. The chosen architecture can therefore differ between the two experiments without inconsistency. Test scores describe the frozen systems after these choices. Replacing the validation winner with the best observed test row would change the role of that test set.
+
+\section{What the benchmark can establish}
+The strongest supported comparison uses the same target crops and references for old and adapted pipelines. Its before/after change includes resolution, training, thresholds and screening. The objective comparison is narrower because corresponding target runs use the same data schedule, but one seed and different selected checkpoints still limit causal interpretation. No cross-site uncertainty or statistical architecture advantage is inferred from a release-level average.

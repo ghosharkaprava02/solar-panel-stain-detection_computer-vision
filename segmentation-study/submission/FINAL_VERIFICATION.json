@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-09",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "status": "passed",
+  "checks": {
+    "protocol": {
+      "tests": 6,
+      "status": "passed",
+      "log": "final-protocol-tests.log"
+    },
+    "geometry": {
+      "tests": 3,
+      "status": "passed",
+      "log": "final-geometry-tests.log"
+    },
+    "api": {
+      "tests": 6,
+      "status": "passed",
+      "log": "final-api-tests.log"
+    },
+    "javascript": {
+      "tests": 8,
+      "status": "passed",
+      "log": "final-js-tests.log"
+    },
+    "smoke": {
+      "checks": 6,
+      "status": "passed",
+      "log": "final-smoke-tests.log"
+    },
+    "idleConnection": {
+      "status": "passed",
+      "log": "final-idle-test.log"
+    },
+    "portableCopy": {
+      "apiTests": 6,
+      "status": "passed",
+      "port": 4181,
+      "launcher": "start-solarsight.ps1 with explicit existing Python executable",
+      "dependencyInstallationOnCleanMachine": "not exercised; pinned setup instructions supplied"
+    },
+    "nativeDeployment": {
+      "photosPerProfile": 255,
+      "profiles": 2,
+      "classDifferences": 0,
+      "status": "passed",
+      "dataScope": "Same publisher test, including prior diagnostic history; not new independent test data."
+    },
+    "pdf": {
+      "pages": 14,
+      "renderedPagesInspected": 14,
+      "status": "passed",
+      "textMarginCheck": "passed",
+      "path": "output/pdf/SolarSight_Technical_Report.pdf"
+    },
+    "restoration": {
+      "publicImagePathsVerified": 2024,
+      "preparedPairsVerified": 1064,
+      "status": "passed",
+      "log": "restoration-verification.log"
+    }
+  },
+  "limits": "Functional checks do not verify true stain area on independent real photos. Course-specific dissertation formatting remains unconfirmed."
+}

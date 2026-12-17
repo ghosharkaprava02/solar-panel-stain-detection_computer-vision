@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-13",
+  "repository": "https://github.com/UARK-AICV/SolarFormerPlusPlus",
+  "commit": "96b6980f44d1875f65ff70d25c98e770e11b2148",
+  "sharedFolder": "https://uark.box.com/s/89l7w5g5geeuhg9578wsc7998pdogjlu",
+  "publicFileId": "1871848734970",
+  "file": "solarPV.zip",
+  "bytes": 766573515,
+  "sha256": "9713789620249a44ce915e2471b5089e9d91ec343a77173227332bbd1cd70be2",
+  "scope": "Author public UAV obstruction dataset. Counts, class definitions, source grouping and camera provenance must be audited before training.",
+  "rights": "No explicit dataset redistribution licence identified yet; local academic analysis with attribution. Do not bundle source data in a public package without clarifying terms."
+}

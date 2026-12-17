@@ -1,0 +1,2952 @@
+{
+  "repository": "https://github.com/ThomasGust/SoilingNet",
+  "commit": "87c4ed6b15db011f61a3b61f53236a4f973888fd",
+  "images": [
+    {
+      "path": "solar_Fri_Jun_16_10__0__11_2017_L_0.906153208302_I_0.321592156863.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "703996c815ef23a1495bd67cade6f8bbf18d904b",
+      "size": 8018,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/703996c815ef23a1495bd67cade6f8bbf18d904b"
+    },
+    {
+      "path": "solar_Fri_Jun_16_10__33__57_2017_L_0.856737696408_I_0.619458823529.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0da6f89534862488bdaebe9d6f95cdd2036021f4",
+      "size": 9303,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0da6f89534862488bdaebe9d6f95cdd2036021f4"
+    },
+    {
+      "path": "solar_Fri_Jun_16_10__57__53_2017_L_0.874960886163_I_0.250650980392.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f7aeba5893182c0a605007873b7c71e624da98e",
+      "size": 8377,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6f7aeba5893182c0a605007873b7c71e624da98e"
+    },
+    {
+      "path": "solar_Fri_Jun_16_11__27__21_2017_L_0.636187538114_I_0.655929411765.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6e6fddca1f80541dcd4bfab15c75b122b05b653",
+      "size": 9127,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b6e6fddca1f80541dcd4bfab15c75b122b05b653"
+    },
+    {
+      "path": "solar_Fri_Jun_16_11__50__26_2017_L_0.512844404605_I_0.66497254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b11aca719ac00432a680acbf919ad5ca95cff853",
+      "size": 9385,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b11aca719ac00432a680acbf919ad5ca95cff853"
+    },
+    {
+      "path": "solar_Fri_Jun_16_12__1__49_2017_L_0.546425802005_I_0.273090196078.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c976aa42afa98dea3b80ff6901995f5adeee0ec5",
+      "size": 8457,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c976aa42afa98dea3b80ff6901995f5adeee0ec5"
+    },
+    {
+      "path": "solar_Fri_Jun_16_12__43__15_2017_L_0.364883933265_I_0.425211764706.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e431de54be7200af7a3952fbfdc8528c4499377",
+      "size": 9594,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3e431de54be7200af7a3952fbfdc8528c4499377"
+    },
+    {
+      "path": "solar_Fri_Jun_16_13__12__3_2017_L_0.553443921186_I_0.53877254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccac2ce88ffeb2151e5668b5a1816ec949c0b523",
+      "size": 8584,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ccac2ce88ffeb2151e5668b5a1816ec949c0b523"
+    },
+    {
+      "path": "solar_Fri_Jun_16_13__36__9_2017_L_0.509375141192_I_0.347184313725.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5367daad958fbbe91ca16a83414039e90fce353",
+      "size": 8547,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a5367daad958fbbe91ca16a83414039e90fce353"
+    },
+    {
+      "path": "solar_Fri_Jun_16_13__5__9_2017_L_0.504762671698_I_0.34088627451.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94fccc1811b80d1494c6f1e9d807fd13d38aa453",
+      "size": 8464,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/94fccc1811b80d1494c6f1e9d807fd13d38aa453"
+    },
+    {
+      "path": "solar_Fri_Jun_16_14__48__29_2017_L_0.079337401918_I_0.0359843137255.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17c8dcb258fbe71e8711433a94b9204ac9a8e656",
+      "size": 9003,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/17c8dcb258fbe71e8711433a94b9204ac9a8e656"
+    },
+    {
+      "path": "solar_Fri_Jun_16_6__0__25_2017_L_0.0901960784314_I_0.003.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e19d8707c887fbfc1ff4ca7c4865f767b1d227e9",
+      "size": 8283,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e19d8707c887fbfc1ff4ca7c4865f767b1d227e9"
+    },
+    {
+      "path": "solar_Fri_Jun_16_8__22__27_2017_L_0.00726054174811_I_0.112345098039.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1821bc01e240364d1784766deed7a1d78319015c",
+      "size": 8527,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1821bc01e240364d1784766deed7a1d78319015c"
+    },
+    {
+      "path": "solar_Fri_Jun_16_9__30__11_2017_L_0.002384170609_I_0.208894117647.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a83401e3bd08a91c5a9991994ab5c355536f650d",
+      "size": 8393,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a83401e3bd08a91c5a9991994ab5c355536f650d"
+    },
+    {
+      "path": "solar_Fri_Jun_23_10__0__40_2017_L_0.966138974122_I_0.288839215686.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2374cd6d2dbcc10411603ad4fd9433e639a9a78a",
+      "size": 7403,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2374cd6d2dbcc10411603ad4fd9433e639a9a78a"
+    },
+    {
+      "path": "solar_Fri_Jun_23_14__15__18_2017_L_0.843269097463_I_0.169717647059.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b9011ffa49f9cf89943704c686c14af4ee404ed",
+      "size": 8814,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0b9011ffa49f9cf89943704c686c14af4ee404ed"
+    },
+    {
+      "path": "solar_Fri_Jun_23_14__41__20_2017_L_0.815972469751_I_0.605109803922.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19870843cd8519d421c023014849329892e4c591",
+      "size": 9404,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/19870843cd8519d421c023014849329892e4c591"
+    },
+    {
+      "path": "solar_Fri_Jun_23_15__14__11_2017_L_0.817541472395_I_0.587917647059.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b05e64faab99ad24563bf0401dcc55fe24ffc7e6",
+      "size": 9142,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b05e64faab99ad24563bf0401dcc55fe24ffc7e6"
+    },
+    {
+      "path": "solar_Fri_Jun_23_15__38__11_2017_L_0.822215985281_I_0.503011764706.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1d8b0617fb23e49dd22a0bed5c6a331466f6722",
+      "size": 8936,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e1d8b0617fb23e49dd22a0bed5c6a331466f6722"
+    },
+    {
+      "path": "solar_Fri_Jun_23_16__24__16_2017_L_0.290303425471_I_0.336807843137.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14b9feea0be01aa21411a83dc520a4f715d2f28a",
+      "size": 8799,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/14b9feea0be01aa21411a83dc520a4f715d2f28a"
+    },
+    {
+      "path": "solar_Fri_Jun_23_16__50__3_2017_L_0.291980350109_I_0.257847058824.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2e9ef156c7d3d702a6084805c650e264650b6c0",
+      "size": 8468,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f2e9ef156c7d3d702a6084805c650e264650b6c0"
+    },
+    {
+      "path": "solar_Fri_Jun_23_17__23__20_2017_L_0.270772181697_I_0.134937254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4317e597d86c7e05d591adb3121c857348e1166c",
+      "size": 8374,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4317e597d86c7e05d591adb3121c857348e1166c"
+    },
+    {
+      "path": "solar_Fri_Jun_23_6__11__9_2017_L_0.447817836812_I_0.0062.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ff587b6379fd746b52e18ffb15b4f31958d3b73",
+      "size": 7832,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6ff587b6379fd746b52e18ffb15b4f31958d3b73"
+    },
+    {
+      "path": "solar_Fri_Jun_23_6__37__21_2017_L_0.568657478305_I_0.0307294117647.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d38edbf0a21e2f14821755714e66b2c5fac065d",
+      "size": 7881,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2d38edbf0a21e2f14821755714e66b2c5fac065d"
+    },
+    {
+      "path": "solar_Fri_Jun_23_7__0__40_2017_L_0.650279489752_I_0.0547215686275.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b73080326af21867f0b4895fba397cba6939e539",
+      "size": 7489,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b73080326af21867f0b4895fba397cba6939e539"
+    },
+    {
+      "path": "solar_Fri_Jun_23_9__36__50_2017_L_0.00939545785177_I_0.19408627451.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "344f3cd54893adb24c981719f1ad83a2f4395d99",
+      "size": 8606,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/344f3cd54893adb24c981719f1ad83a2f4395d99"
+    },
+    {
+      "path": "solar_Fri_Jun_30_10__37__46_2017_L_0.763547377372_I_0.433482352941.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8524e02fbd81134b5d22eae77b96267d52db0350",
+      "size": 8539,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8524e02fbd81134b5d22eae77b96267d52db0350"
+    },
+    {
+      "path": "solar_Fri_Jun_30_11__29__55_2017_L_0.794486215539_I_0.305117647059.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba5f23282ea8e5bb23007947125a210424ffa911",
+      "size": 8614,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ba5f23282ea8e5bb23007947125a210424ffa911"
+    },
+    {
+      "path": "solar_Fri_Jun_30_11__9__6_2017_L_0.764405500734_I_0.67042745098.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6de70161067353454821956f3cc220f7dae6dfc2",
+      "size": 8391,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6de70161067353454821956f3cc220f7dae6dfc2"
+    },
+    {
+      "path": "solar_Fri_Jun_30_13__14__57_2017_L_0.800267686981_I_0.269556862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc2954614dc16cbb65658967de574038a91a7233",
+      "size": 8332,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fc2954614dc16cbb65658967de574038a91a7233"
+    },
+    {
+      "path": "solar_Fri_Jun_30_15__14__17_2017_L_0.537256264385_I_0.451509803922.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a1aea71646b4e2d780ee7e5b30311f9371aa9c",
+      "size": 8446,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/98a1aea71646b4e2d780ee7e5b30311f9371aa9c"
+    },
+    {
+      "path": "solar_Fri_Jun_30_15__5__37_2017_L_0.535254435183_I_0.483654901961.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df6a364264c88f6081b7aa1b0e45654a95c4335d",
+      "size": 8550,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/df6a364264c88f6081b7aa1b0e45654a95c4335d"
+    },
+    {
+      "path": "solar_Mon_Jun_26_10__15__17_2017_L_0.0405418037691_I_0.41951372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7a637230d11d69d4b77ba0b79b6e34f70fdb35b",
+      "size": 8501,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f7a637230d11d69d4b77ba0b79b6e34f70fdb35b"
+    },
+    {
+      "path": "solar_Mon_Jun_26_10__57__59_2017_L_0.0265238678091_I_0.320392156863.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04bc0f4e8633ff71b4b2e4bf9895f15d69005fd5",
+      "size": 8595,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/04bc0f4e8633ff71b4b2e4bf9895f15d69005fd5"
+    },
+    {
+      "path": "solar_Mon_Jun_26_11__38__30_2017_L_0.178881819694_I_0.754447058824.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99258b17c6ab59fd1d3054308a45e230530773fd",
+      "size": 8681,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/99258b17c6ab59fd1d3054308a45e230530773fd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_12__31__28_2017_L_0.051738849208_I_0.569905882353.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c7097c766b1a8a5ccb7fddeed1fcf22367c6f38",
+      "size": 8651,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9c7097c766b1a8a5ccb7fddeed1fcf22367c6f38"
+    },
+    {
+      "path": "solar_Mon_Jun_26_13__24__37_2017_L_0.00833091605268_I_0.337980392157.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd3f54d4641912ef1c99177e49dd62d3fd392a06",
+      "size": 8687,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fd3f54d4641912ef1c99177e49dd62d3fd392a06"
+    },
+    {
+      "path": "solar_Mon_Jun_26_14__40__36_2017_L_0.0109802570672_I_0.182145098039.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac2c8c977405e70f3b53ce8d3afc4fe9ae805097",
+      "size": 8507,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ac2c8c977405e70f3b53ce8d3afc4fe9ae805097"
+    },
+    {
+      "path": "solar_Mon_Jun_26_15__33__35_2017_L_0.00219418540867_I_0.3646.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81134632dc3f0ad78ffe658b3e348248b19d203f",
+      "size": 8829,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/81134632dc3f0ad78ffe658b3e348248b19d203f"
+    },
+    {
+      "path": "solar_Mon_Jun_26_16__13__56_2017_L_0.003451428145_I_0.2102.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cef390296b626dc159aa4d80993b0db94f12f24",
+      "size": 8686,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3cef390296b626dc159aa4d80993b0db94f12f24"
+    },
+    {
+      "path": "solar_Mon_Jun_26_17__22__26_2017_L_0.0246955345061_I_0.0695529411765.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49619bb7ca46da872c1cb89fc96279677a0f38ff",
+      "size": 8315,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/49619bb7ca46da872c1cb89fc96279677a0f38ff"
+    },
+    {
+      "path": "solar_Mon_Jun_26_7__37__52_2017_L_0.00710880999343_I_0.0954352941176.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16942232b0ef9f20036efb7070984033976b762f",
+      "size": 8601,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/16942232b0ef9f20036efb7070984033976b762f"
+    },
+    {
+      "path": "solar_Mon_Jun_26_8__32__57_2017_L_0.000761126467171_I_0.195788235294.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f343792c1c1251638b595e0b0118267b677171e4",
+      "size": 8651,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f343792c1c1251638b595e0b0118267b677171e4"
+    },
+    {
+      "path": "solar_Mon_Jun_26_9__28__37_2017_L_0.00733870967742_I_0.291764705882.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e4b35eb5c15d065c4e5b3a4347d4fc023549933",
+      "size": 8354,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4e4b35eb5c15d065c4e5b3a4347d4fc023549933"
+    },
+    {
+      "path": "solar_Sat_Jun_24_10__15__53_2017_L_0.0942978827711_I_0.639941176471.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6c9e0d37ff0258ef4dc12f0d6ba03e3528e2585",
+      "size": 8448,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c6c9e0d37ff0258ef4dc12f0d6ba03e3528e2585"
+    },
+    {
+      "path": "solar_Sat_Jun_24_10__52__21_2017_L_0.0244561249817_I_0.161152941176.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8de1f89b8889b2a8751364434ee7305fe0a92be",
+      "size": 8608,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d8de1f89b8889b2a8751364434ee7305fe0a92be"
+    },
+    {
+      "path": "solar_Sat_Jun_24_11__36__24_2017_L_0.0455592716462_I_0.738705882353.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da659b836458d2d659986141ef59d3b9900efc03",
+      "size": 9745,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/da659b836458d2d659986141ef59d3b9900efc03"
+    },
+    {
+      "path": "solar_Sat_Jun_24_12__17__21_2017_L_0.0199545023018_I_0.218929411765.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "766c29235d72272dee64d3ea9e30b942139bbb92",
+      "size": 8162,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/766c29235d72272dee64d3ea9e30b942139bbb92"
+    },
+    {
+      "path": "solar_Sat_Jun_24_12__6__54_2017_L_0.0617864338482_I_0.367870588235.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3ffdba835d32a50fa5cc749ae452398999afacd",
+      "size": 8459,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b3ffdba835d32a50fa5cc749ae452398999afacd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_13__43__1_2017_L_0.0145283780313_I_0.213780392157.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fc59e3ef045a4510889deade6e34e4e27f053a2",
+      "size": 9168,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4fc59e3ef045a4510889deade6e34e4e27f053a2"
+    },
+    {
+      "path": "solar_Sat_Jun_24_14__2__48_2017_L_0.0354009339084_I_0.77011372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17023e1b90086be80867235b8cc8981ef427df36",
+      "size": 8957,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/17023e1b90086be80867235b8cc8981ef427df36"
+    },
+    {
+      "path": "solar_Sat_Jun_24_15__14__25_2017_L_0.0167067203289_I_0.541756862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90414a48baadcfd3e11c29ecc43accc5fbaf1f00",
+      "size": 9152,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/90414a48baadcfd3e11c29ecc43accc5fbaf1f00"
+    },
+    {
+      "path": "solar_Sat_Jun_24_15__47__56_2017_L_0.0156994039203_I_0.346709803922.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e4cc9f42f5334d84c60656a5bcd94d8c8f2c5d6",
+      "size": 8724,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5e4cc9f42f5334d84c60656a5bcd94d8c8f2c5d6"
+    },
+    {
+      "path": "solar_Sat_Jun_24_16__31__29_2017_L_0.000207143491256_I_0.132521568627.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "264a0deb9a98547f077565390acd258c8ed77f11",
+      "size": 8652,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/264a0deb9a98547f077565390acd258c8ed77f11"
+    },
+    {
+      "path": "solar_Sat_Jun_24_6__53__23_2017_L_0.0181908796412_I_0.0314745098039.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8de149cd09d0fff23580cdf17d92d82678f66df",
+      "size": 8441,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d8de149cd09d0fff23580cdf17d92d82678f66df"
+    },
+    {
+      "path": "solar_Sat_Jun_24_8__25__36_2017_L_0.0102368791828_I_0.178133333333.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f35ecf66aeba6e2e1710339ea6306609e7a8e574",
+      "size": 8492,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f35ecf66aeba6e2e1710339ea6306609e7a8e574"
+    },
+    {
+      "path": "solar_Sat_Jun_24_9__14__43_2017_L_0.0546883608183_I_0.320317647059.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9fbfe9b4ef110e451c9bc14d6379f275b85eb6f",
+      "size": 8739,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d9fbfe9b4ef110e451c9bc14d6379f275b85eb6f"
+    },
+    {
+      "path": "solar_Sat_Jun_24_9__6__23_2017_L_0.0253012835879_I_0.179949019608.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c34a6a02d3c1cf454be98cf2a93edce592a783de",
+      "size": 8471,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c34a6a02d3c1cf454be98cf2a93edce592a783de"
+    },
+    {
+      "path": "solar_Sun_Jun_25_10__36__16_2017_L_0.00705103969754_I_0.207450980392.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c37c4931c7b7ada3156776d6da0af60a35fda8a",
+      "size": 8798,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4c37c4931c7b7ada3156776d6da0af60a35fda8a"
+    },
+    {
+      "path": "solar_Sun_Jun_25_11__0__6_2017_L_0.00937879565745_I_0.313180392157.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22058ca21b86b97bf70e9433173f6477d7484ea3",
+      "size": 9157,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/22058ca21b86b97bf70e9433173f6477d7484ea3"
+    },
+    {
+      "path": "solar_Sun_Jun_25_11__39__47_2017_L_0.0162755827812_I_0.306003921569.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9844c45ef91646a75f0c6304470c50762b5dd0da",
+      "size": 8824,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9844c45ef91646a75f0c6304470c50762b5dd0da"
+    },
+    {
+      "path": "solar_Sun_Jun_25_12__17__41_2017_L_0.0171473995003_I_0.345333333333.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5174ddfd3b8f3f58cf7ab3733fd7aeeb1fffed8c",
+      "size": 8665,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5174ddfd3b8f3f58cf7ab3733fd7aeeb1fffed8c"
+    },
+    {
+      "path": "solar_Sun_Jun_25_7__52__20_2017_L_0.0759747102213_I_0.223294117647.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d30af9ee9232838ad57cacc40e535cf31493152d",
+      "size": 8978,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d30af9ee9232838ad57cacc40e535cf31493152d"
+    },
+    {
+      "path": "solar_Sun_Jun_25_8__52__4_2017_L_0.0149256498684_I_0.211505882353.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3aecb615ba3ef2acca72c009a29a5bbad9dd6ddc",
+      "size": 8774,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3aecb615ba3ef2acca72c009a29a5bbad9dd6ddc"
+    },
+    {
+      "path": "solar_Sun_Jun_25_9__37__54_2017_L_0.323315295384_I_0.524674509804.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aea8104844568c5b402181813627dc222d8ad73e",
+      "size": 8766,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/aea8104844568c5b402181813627dc222d8ad73e"
+    },
+    {
+      "path": "solar_Thu_Jun_15_10__14__44_2017_L_0.185477412274_I_0.264415686275.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ed6cb4b27e676d14d5f3bc024a36d74acb463f1",
+      "size": 7803,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4ed6cb4b27e676d14d5f3bc024a36d74acb463f1"
+    },
+    {
+      "path": "solar_Thu_Jun_15_10__41__52_2017_L_0.0825554486596_I_0.301639215686.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61921582c47f82d2c580ba60d23997f75488ee62",
+      "size": 8222,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/61921582c47f82d2c580ba60d23997f75488ee62"
+    },
+    {
+      "path": "solar_Thu_Jun_15_11__11__41_2017_L_0.0753465130986_I_0.378278431373.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51e0bd90f2c9349e4a84cdeed9cdce81d5ee726c",
+      "size": 8233,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/51e0bd90f2c9349e4a84cdeed9cdce81d5ee726c"
+    },
+    {
+      "path": "solar_Thu_Jun_15_11__4__22_2017_L_0.0795284030011_I_0.329294117647.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b32429e183166984f645dc54d9448b0c7a63cd5",
+      "size": 8302,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3b32429e183166984f645dc54d9448b0c7a63cd5"
+    },
+    {
+      "path": "solar_Thu_Jun_15_15__15__13_2017_L_0.396832322527_I_0.179756862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80f7ccdf4b81d7b319ea1b14da05b8c88f47e8ae",
+      "size": 8532,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/80f7ccdf4b81d7b319ea1b14da05b8c88f47e8ae"
+    },
+    {
+      "path": "solar_Thu_Jun_15_15__3__12_2017_L_0.415578958906_I_0.429337254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81591a7d2be6741210a8cbe4bfa03309bde34868",
+      "size": 8914,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/81591a7d2be6741210a8cbe4bfa03309bde34868"
+    },
+    {
+      "path": "solar_Thu_Jun_15_16__33__42_2017_L_0.400969140525_I_0.230647058824.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7c3ee4df2700c5fdcef456e4355f71e0e56ee75",
+      "size": 8598,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a7c3ee4df2700c5fdcef456e4355f71e0e56ee75"
+    },
+    {
+      "path": "solar_Thu_Jun_15_16__59__49_2017_L_0.405556603181_I_0.124776470588.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14faaec985026ba4769fb3ae270a9fac15b2dc88",
+      "size": 8475,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/14faaec985026ba4769fb3ae270a9fac15b2dc88"
+    },
+    {
+      "path": "solar_Thu_Jun_15_6__17__9_2017_L_0.19559003675_I_0.00960392156863.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08a363cf78c0956d339d8abe9baf4e84ebd618e7",
+      "size": 7888,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/08a363cf78c0956d339d8abe9baf4e84ebd618e7"
+    },
+    {
+      "path": "solar_Thu_Jun_15_6__48__35_2017_L_0.0602852852853_I_0.0522352941176.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a827668260c0d09805bba5ce532ace761348210f",
+      "size": 8003,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a827668260c0d09805bba5ce532ace761348210f"
+    },
+    {
+      "path": "solar_Thu_Jun_15_7__22__12_2017_L_0.101658734602_I_0.112062745098.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "769292ebbb7a0a76d5684a3a68aaa0cac5e4fcb0",
+      "size": 7943,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/769292ebbb7a0a76d5684a3a68aaa0cac5e4fcb0"
+    },
+    {
+      "path": "solar_Thu_Jun_15_7__45__43_2017_L_0.10414653006_I_0.243435294118.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "365e5d9e1390b90cfcc2af6053c736faaa26f94b",
+      "size": 8089,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/365e5d9e1390b90cfcc2af6053c736faaa26f94b"
+    },
+    {
+      "path": "solar_Thu_Jun_15_8__15__3_2017_L_0.096428669769_I_0.142419607843.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7a3543655752326511556ed9e9b167ebb63ffd6",
+      "size": 7625,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b7a3543655752326511556ed9e9b167ebb63ffd6"
+    },
+    {
+      "path": "solar_Thu_Jun_15_8__39__29_2017_L_0.129396054492_I_0.349466666667.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ac842f393e758791a3ca7dd4d21b4e3bcd6a548",
+      "size": 7848,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/7ac842f393e758791a3ca7dd4d21b4e3bcd6a548"
+    },
+    {
+      "path": "solar_Thu_Jun_15_8__9__9_2017_L_0.120397216585_I_0.162305882353.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d20aa692a5309f011769f9c3b8ac3dea1f897991",
+      "size": 7577,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d20aa692a5309f011769f9c3b8ac3dea1f897991"
+    },
+    {
+      "path": "solar_Thu_Jun_15_9__40__23_2017_L_0.523330912982_I_0.205231372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bffe2bdd2b1dfb477d5a389501c40de593b4c0b7",
+      "size": 7714,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/bffe2bdd2b1dfb477d5a389501c40de593b4c0b7"
+    },
+    {
+      "path": "solar_Thu_Jun_22_12__27__16_2017_L_0.77529716686_I_0.438784313725.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "841e0a39c11d40b05efc021d987486cc24b66664",
+      "size": 8785,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/841e0a39c11d40b05efc021d987486cc24b66664"
+    },
+    {
+      "path": "solar_Thu_Jun_22_12__57__10_2017_L_0.651427690286_I_0.584929411765.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65ea22c9fb5e3e35e9fb0e2543c77dfe2711f5da",
+      "size": 9482,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/65ea22c9fb5e3e35e9fb0e2543c77dfe2711f5da"
+    },
+    {
+      "path": "solar_Thu_Jun_22_14__15__21_2017_L_0.266204411268_I_0.243760784314.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd89e4b16da95a1e00a9ed3b962e20c720b433a",
+      "size": 8208,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0fd89e4b16da95a1e00a9ed3b962e20c720b433a"
+    },
+    {
+      "path": "solar_Thu_Jun_22_14__41__58_2017_L_0.0919079298115_I_0.338360784314.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "382ed3c23542f04ad5e52bb95a5b781fd565eecf",
+      "size": 8473,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/382ed3c23542f04ad5e52bb95a5b781fd565eecf"
+    },
+    {
+      "path": "solar_Thu_Jun_22_15__13__29_2017_L_0.0576172083396_I_0.183768627451.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb10969d1b8d8d2b30e28007b6f07b0300b903c4",
+      "size": 8054,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fb10969d1b8d8d2b30e28007b6f07b0300b903c4"
+    },
+    {
+      "path": "solar_Thu_Jun_22_15__38__19_2017_L_0.0156181258249_I_0.089137254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38a695efabde485c35a3bbd8809e104f08d1ed0d",
+      "size": 7946,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/38a695efabde485c35a3bbd8809e104f08d1ed0d"
+    },
+    {
+      "path": "solar_Thu_Jun_22_15__8__31_2017_L_0.0679285127684_I_0.200556862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31ec4fafd3008dbb2ed1aca68f0261f4bc0c86d8",
+      "size": 8224,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/31ec4fafd3008dbb2ed1aca68f0261f4bc0c86d8"
+    },
+    {
+      "path": "solar_Thu_Jun_22_16__32__39_2017_L_0.869925556493_I_0.213874509804.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4cb5e042ed7ef5cf21023e269087624d7bfbb5d",
+      "size": 8120,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a4cb5e042ed7ef5cf21023e269087624d7bfbb5d"
+    },
+    {
+      "path": "solar_Thu_Jun_22_16__57__55_2017_L_0.719467711429_I_0.174164705882.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3de8db2f1f839a5a63920fda634ce869b6071136",
+      "size": 8172,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3de8db2f1f839a5a63920fda634ce869b6071136"
+    },
+    {
+      "path": "solar_Thu_Jun_22_17__26__4_2017_L_0.711573030036_I_0.119988235294.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11f4c4befcafd86f107b77bce455ffd2b22bfaf9",
+      "size": 8197,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/11f4c4befcafd86f107b77bce455ffd2b22bfaf9"
+    },
+    {
+      "path": "solar_Thu_Jun_22_17__4__55_2017_L_0.710624843997_I_0.188533333333.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f78393433035009df08944d4a95d62c69e180a45",
+      "size": 8328,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f78393433035009df08944d4a95d62c69e180a45"
+    },
+    {
+      "path": "solar_Thu_Jun_22_7__11__30_2017_L_0.0216103171837_I_0.0675058823529.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2e3111a261b686dc21d8d96f4892d51301588f1",
+      "size": 8416,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a2e3111a261b686dc21d8d96f4892d51301588f1"
+    },
+    {
+      "path": "solar_Thu_Jun_29_10__22__59_2017_L_0.648981033523_I_0.732768627451.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b677d516001e46fb95cd178580e857897674ad2",
+      "size": 8166,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8b677d516001e46fb95cd178580e857897674ad2"
+    },
+    {
+      "path": "solar_Thu_Jun_29_11__19__28_2017_L_0.688192419825_I_0.18831372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63e715f7853f7c82d8387723f0c8d88e8e3ce024",
+      "size": 8576,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/63e715f7853f7c82d8387723f0c8d88e8e3ce024"
+    },
+    {
+      "path": "solar_Thu_Jun_29_11__4__18_2017_L_0.657554108252_I_0.335384313725.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aaa54ea7a1238fbb386bbbc2361fe4593b99caa",
+      "size": 8582,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0aaa54ea7a1238fbb386bbbc2361fe4593b99caa"
+    },
+    {
+      "path": "solar_Thu_Jun_29_12__8__43_2017_L_0.619878870507_I_0.747862745098.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19a5a0d11ad9fc2b17bfc334442c320d4f2254f9",
+      "size": 8968,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/19a5a0d11ad9fc2b17bfc334442c320d4f2254f9"
+    },
+    {
+      "path": "solar_Thu_Jun_29_13__58__48_2017_L_0.00272588258759_I_0.412890196078.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3eae44462c60153578240051f421ca39e48b415",
+      "size": 8423,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d3eae44462c60153578240051f421ca39e48b415"
+    },
+    {
+      "path": "solar_Thu_Jun_29_7__5__45_2017_L_0.654617339735_I_0.0416588235294.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d70d76f3472b0c2f6bee8c04f2b11e8ce2b026e6",
+      "size": 8451,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d70d76f3472b0c2f6bee8c04f2b11e8ce2b026e6"
+    },
+    {
+      "path": "solar_Thu_Jun_29_8__6__0_2017_L_0.67752110273_I_0.349364705882.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc4f1a97509ba27a4b1ff5614105248528d0e8cf",
+      "size": 8908,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fc4f1a97509ba27a4b1ff5614105248528d0e8cf"
+    },
+    {
+      "path": "solar_Thu_Jun_29_9__45__23_2017_L_0.636684340459_I_0.559152941176.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4eb8e213ea827e483b8b718905e4648b85c6de1c",
+      "size": 9376,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4eb8e213ea827e483b8b718905e4648b85c6de1c"
+    },
+    {
+      "path": "solar_Tue_Jun_13_10__21__56_2017_L_0.162955984199_I_0.237258823529.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39a53f0b552f31cdcbf4019a9ee235e47d7aea59",
+      "size": 8437,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/39a53f0b552f31cdcbf4019a9ee235e47d7aea59"
+    },
+    {
+      "path": "solar_Tue_Jun_13_10__46__52_2017_L_0.324694228242_I_0.581941176471.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0e32b875510cf3b4b5fbc42717dbf5811c7df91",
+      "size": 9333,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f0e32b875510cf3b4b5fbc42717dbf5811c7df91"
+    },
+    {
+      "path": "solar_Tue_Jun_13_11__1__47_2017_L_0.31522645816_I_0.427815686275.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a8a7473f5d7ad4e692f92240a22db6eeeafcda3",
+      "size": 8472,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6a8a7473f5d7ad4e692f92240a22db6eeeafcda3"
+    },
+    {
+      "path": "solar_Tue_Jun_13_11__4__39_2017_L_0.0597482805409_I_0.167631372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11413478fda87a663c5f4e9ea2cb68d8bc0eafc9",
+      "size": 8141,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/11413478fda87a663c5f4e9ea2cb68d8bc0eafc9"
+    },
+    {
+      "path": "solar_Tue_Jun_13_12__48__56_2017_L_0.0541791297477_I_0.277945098039.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43ffe813915ff31969c966f1e5964ad642f778fc",
+      "size": 8706,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/43ffe813915ff31969c966f1e5964ad642f778fc"
+    },
+    {
+      "path": "solar_Tue_Jun_13_13__25__25_2017_L_0.0654926200936_I_0.302623529412.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ad156fc3252578fb5bfa116e7f2f5ef65358236",
+      "size": 8811,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2ad156fc3252578fb5bfa116e7f2f5ef65358236"
+    },
+    {
+      "path": "solar_Tue_Jun_13_13__7__33_2017_L_0.0289166929205_I_0.174266666667.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b143102c099ba08da75b1429d75ecb88bc74a455",
+      "size": 8377,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b143102c099ba08da75b1429d75ecb88bc74a455"
+    },
+    {
+      "path": "solar_Tue_Jun_13_14__39__27_2017_L_0.412768558131_I_0.166831372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9d55f66b9284d3c4b09c74dcb759218cde52ed3",
+      "size": 8407,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e9d55f66b9284d3c4b09c74dcb759218cde52ed3"
+    },
+    {
+      "path": "solar_Tue_Jun_13_15__10__2_2017_L_0.104296291917_I_0.265345098039.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "237d2f783ab6dc8b7803a54cca63ce1a33b13483",
+      "size": 8423,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/237d2f783ab6dc8b7803a54cca63ce1a33b13483"
+    },
+    {
+      "path": "solar_Tue_Jun_13_15__35__59_2017_L_0.692730958587_I_0.582270588235.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59dce715461bdbf64229418fd1e9f840008c5b65",
+      "size": 8873,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/59dce715461bdbf64229418fd1e9f840008c5b65"
+    },
+    {
+      "path": "solar_Tue_Jun_13_15__9__57_2017_L_0.108171309233_I_0.266643137255.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6f7a92af7c0d64cd03869a3827b26819d61d26f",
+      "size": 8278,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c6f7a92af7c0d64cd03869a3827b26819d61d26f"
+    },
+    {
+      "path": "solar_Tue_Jun_13_16__35__51_2017_L_0.125002397622_I_0.204450980392.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c30d21ff61a1dfb030166639bc8b9001ee7ed431",
+      "size": 8154,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c30d21ff61a1dfb030166639bc8b9001ee7ed431"
+    },
+    {
+      "path": "solar_Tue_Jun_13_16__6__22_2017_L_0.118094622846_I_0.437070588235.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c8c9b11544fce62e7f16da6b829e5918ec5c237",
+      "size": 8457,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1c8c9b11544fce62e7f16da6b829e5918ec5c237"
+    },
+    {
+      "path": "solar_Tue_Jun_13_9__53__53_2017_L_0.103677814195_I_0.270407843137.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ca6b77e02726cad06570bc0eff0d70423d5ba8a",
+      "size": 9390,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8ca6b77e02726cad06570bc0eff0d70423d5ba8a"
+    },
+    {
+      "path": "solar_Tue_Jun_20_10__29__34_2017_L_0.486067768851_I_0.708752941176.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5fe3cf032d44539a769cbeaf7b064410ee8167e",
+      "size": 9904,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c5fe3cf032d44539a769cbeaf7b064410ee8167e"
+    },
+    {
+      "path": "solar_Tue_Jun_20_10__53__19_2017_L_0.0781212436894_I_0.782996078431.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58a5d33bacd89e90f64e1dbe83a8620647ab6a7e",
+      "size": 9033,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/58a5d33bacd89e90f64e1dbe83a8620647ab6a7e"
+    },
+    {
+      "path": "solar_Tue_Jun_20_11__24__34_2017_L_0.0307713782381_I_0.814737254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16165ddeb5c6927e9848a991a832d0eec25260df",
+      "size": 10124,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/16165ddeb5c6927e9848a991a832d0eec25260df"
+    },
+    {
+      "path": "solar_Tue_Jun_20_11__8__54_2017_L_0.0561081503999_I_0.611494117647.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ef8a56a9eed2b626c36d89f1158ac66f431c79d",
+      "size": 9993,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1ef8a56a9eed2b626c36d89f1158ac66f431c79d"
+    },
+    {
+      "path": "solar_Tue_Jun_20_9__43__29_2017_L_0.145476417638_I_0.47268627451.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aacb2dac04c062e912ebd890f875c00fe96a1ecd",
+      "size": 9028,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/aacb2dac04c062e912ebd890f875c00fe96a1ecd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_11__17__4_2017_L_0.833389010421_I_0.727819607843.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fbd6f632620b9d4620de711d388f6d7b3209f49",
+      "size": 9185,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5fbd6f632620b9d4620de711d388f6d7b3209f49"
+    },
+    {
+      "path": "solar_Tue_Jun_27_12__19__29_2017_L_0.404695089315_I_0.783964705882.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b41e9886510f74c208a460ecb878ebf8ae8ddfeb",
+      "size": 9848,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b41e9886510f74c208a460ecb878ebf8ae8ddfeb"
+    },
+    {
+      "path": "solar_Tue_Jun_27_12__47__52_2017_L_0.0342340873381_I_0.52911372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "667cee8887882d1796cb0b4d37c958977033a452",
+      "size": 9453,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/667cee8887882d1796cb0b4d37c958977033a452"
+    },
+    {
+      "path": "solar_Tue_Jun_27_13__26__19_2017_L_0.0252134729017_I_0.670976470588.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1dc8f86542ba3fb400463afbe1d5bcfd7921d10",
+      "size": 9386,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e1dc8f86542ba3fb400463afbe1d5bcfd7921d10"
+    },
+    {
+      "path": "solar_Tue_Jun_27_13__52__36_2017_L_0.0215941674632_I_0.352854901961.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c084c3465529333d3542b0ebbf106f9311c6b2e7",
+      "size": 8477,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c084c3465529333d3542b0ebbf106f9311c6b2e7"
+    },
+    {
+      "path": "solar_Tue_Jun_27_14__22__0_2017_L_0.0264621527833_I_0.49497254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34fa19e422edc92a8cac3182d6a6aa6ada2c9398",
+      "size": 8431,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/34fa19e422edc92a8cac3182d6a6aa6ada2c9398"
+    },
+    {
+      "path": "solar_Tue_Jun_27_14__46__26_2017_L_0.0182826252686_I_0.282921568627.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7caf93353c29438b3eac4077d49bffc96fcd678d",
+      "size": 8226,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/7caf93353c29438b3eac4077d49bffc96fcd678d"
+    },
+    {
+      "path": "solar_Tue_Jun_27_15__14__9_2017_L_0.0145060509628_I_0.337654901961.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2db8b7d5b58c5d83c9ba1c6fc4fb93a74c06f505",
+      "size": 8613,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2db8b7d5b58c5d83c9ba1c6fc4fb93a74c06f505"
+    },
+    {
+      "path": "solar_Tue_Jun_27_15__39__56_2017_L_0.024970377847_I_0.357443137255.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e057783662c95d79f34d7d69e54011111ffc0d3",
+      "size": 8591,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8e057783662c95d79f34d7d69e54011111ffc0d3"
+    },
+    {
+      "path": "solar_Tue_Jun_27_15__9__31_2017_L_0.012104674959_I_0.270192156863.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8ff31c25a246d38bf940a13c269ca1ddaafb2c4",
+      "size": 8447,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b8ff31c25a246d38bf940a13c269ca1ddaafb2c4"
+    },
+    {
+      "path": "solar_Tue_Jun_27_16__35__6_2017_L_0.096108612223_I_0.190062745098.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6213d9fc41634db0c7bd325796450a60b135fea1",
+      "size": 7867,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6213d9fc41634db0c7bd325796450a60b135fea1"
+    },
+    {
+      "path": "solar_Tue_Jun_27_17__10__30_2017_L_0.027027027027_I_0.119270588235.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48e8cf1d038365e037092a4e2f17fc525a3f5ae1",
+      "size": 8008,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/48e8cf1d038365e037092a4e2f17fc525a3f5ae1"
+    },
+    {
+      "path": "solar_Tue_Jun_27_17__45__7_2017_L_0.00912948437701_I_0.0914941176471.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a54548b19ed03707f50f6ef891332d451ca711",
+      "size": 8114,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/48a54548b19ed03707f50f6ef891332d451ca711"
+    },
+    {
+      "path": "solar_Tue_Jun_27_8__1__54_2017_L_0.0536074871381_I_0.223337254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d9cc05e4c6f737a05049786ce4d89504a211fa8",
+      "size": 8899,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2d9cc05e4c6f737a05049786ce4d89504a211fa8"
+    },
+    {
+      "path": "solar_Wed_Jun_14_10__39__14_2017_L_0.0680415184002_I_0.689890196078.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49c2981f99cbfa64a99cefdc03592515e724dab0",
+      "size": 9400,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/49c2981f99cbfa64a99cefdc03592515e724dab0"
+    },
+    {
+      "path": "solar_Wed_Jun_14_11__12__9_2017_L_0.0445936453042_I_0.290290196078.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ac06433eab507b384ca5aab3e59c2368f70e423",
+      "size": 8557,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8ac06433eab507b384ca5aab3e59c2368f70e423"
+    },
+    {
+      "path": "solar_Wed_Jun_14_11__3__59_2017_L_0.196521321997_I_0.474149019608.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5789cdc2fedebb5919ff756eb11285f767b6de3b",
+      "size": 8806,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5789cdc2fedebb5919ff756eb11285f767b6de3b"
+    },
+    {
+      "path": "solar_Wed_Jun_14_12__16__17_2017_L_0.27105056194_I_0.772882352941.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74f60dc95199c98378927d5333dea23eba718634",
+      "size": 9667,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/74f60dc95199c98378927d5333dea23eba718634"
+    },
+    {
+      "path": "solar_Wed_Jun_14_12__42__49_2017_L_0.143425039047_I_0.833584313725.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c516a2326ea388b5fa2a0a462338c17a001d64b8",
+      "size": 9056,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c516a2326ea388b5fa2a0a462338c17a001d64b8"
+    },
+    {
+      "path": "solar_Wed_Jun_14_13__12__58_2017_L_0.16850017988_I_0.414219607843.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "397fbacf023b6c9e05dbda506b4da1db3f99334c",
+      "size": 8273,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/397fbacf023b6c9e05dbda506b4da1db3f99334c"
+    },
+    {
+      "path": "solar_Wed_Jun_14_13__38__45_2017_L_0.161556967491_I_0.317862745098.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89b879096b412867eb4b0c2109177d47e70bb4ec",
+      "size": 8677,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/89b879096b412867eb4b0c2109177d47e70bb4ec"
+    },
+    {
+      "path": "solar_Wed_Jun_14_14__10__55_2017_L_0.103288327253_I_0.625623529412.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cadc721162c4bf0fc71b60e84c3261553bc766",
+      "size": 9017,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/56cadc721162c4bf0fc71b60e84c3261553bc766"
+    },
+    {
+      "path": "solar_Wed_Jun_14_14__3__15_2017_L_0.114580395139_I_0.639537254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baf62d4ef1457395a4bd7b50211edda295ddd562",
+      "size": 9308,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/baf62d4ef1457395a4bd7b50211edda295ddd562"
+    },
+    {
+      "path": "solar_Wed_Jun_14_15__12__51_2017_L_0.112998429701_I_0.559403921569.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e978ce5f6b982d9117e97bdb09ad9aed1881fec5",
+      "size": 8519,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e978ce5f6b982d9117e97bdb09ad9aed1881fec5"
+    },
+    {
+      "path": "solar_Wed_Jun_14_15__38__41_2017_L_0.11905199032_I_0.469921568627.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "592e5eadcbdcd60c63d6c1441954113fc403b5b3",
+      "size": 7813,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/592e5eadcbdcd60c63d6c1441954113fc403b5b3"
+    },
+    {
+      "path": "solar_Wed_Jun_14_16__0__35_2017_L_0.124715560168_I_0.41188627451.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8590628a56d0362f50ea78af2b3be9fe3bf48534",
+      "size": 8569,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8590628a56d0362f50ea78af2b3be9fe3bf48534"
+    },
+    {
+      "path": "solar_Wed_Jun_14_16__36__1_2017_L_0.152428790048_I_0.317756862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e257bb7a863cec6073004c09714e47a1036b848",
+      "size": 8733,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5e257bb7a863cec6073004c09714e47a1036b848"
+    },
+    {
+      "path": "solar_Wed_Jun_14_16__57__51_2017_L_0.153392721131_I_0.236839215686.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ca0e08bdc6bc4dee26a93529a37c1de853ffd4",
+      "size": 8388,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/47ca0e08bdc6bc4dee26a93529a37c1de853ffd4"
+    },
+    {
+      "path": "solar_Wed_Jun_14_17__8__28_2017_L_0.162131340936_I_0.199450980392.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67ed31781bee1f349ddcae4ef8a08b81849823f8",
+      "size": 8233,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/67ed31781bee1f349ddcae4ef8a08b81849823f8"
+    },
+    {
+      "path": "solar_Wed_Jun_14_7__21__39_2017_L_0.0266278872762_I_0.138878431373.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "249b098b8c9f9bb2960b233ab30f4efebb83b28c",
+      "size": 7933,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/249b098b8c9f9bb2960b233ab30f4efebb83b28c"
+    },
+    {
+      "path": "solar_Wed_Jun_14_7__58__37_2017_L_0.0910489080283_I_0.127490196078.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38b06f29699010dbda4b1023ba43f701d597fe8b",
+      "size": 8335,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/38b06f29699010dbda4b1023ba43f701d597fe8b"
+    },
+    {
+      "path": "solar_Wed_Jun_14_8__36__38_2017_L_0.045657616967_I_0.159756862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd35076a99537392618605d0607ee47abd2e292e",
+      "size": 8409,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/cd35076a99537392618605d0607ee47abd2e292e"
+    },
+    {
+      "path": "solar_Wed_Jun_14_9__12__46_2017_L_0.0732642057238_I_0.23637254902.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fabfd6e7a380dce8f7ca9a5fc7103144f3cd62d",
+      "size": 7639,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0fabfd6e7a380dce8f7ca9a5fc7103144f3cd62d"
+    },
+    {
+      "path": "solar_Wed_Jun_14_9__38__6_2017_L_0.215779667082_I_0.317807843137.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6b1fd56db34a51e18dd155cd6d9fa54943447b6",
+      "size": 8303,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c6b1fd56db34a51e18dd155cd6d9fa54943447b6"
+    },
+    {
+      "path": "solar_Wed_Jun_21_10__10__29_2017_L_0.0418221767397_I_0.260580392157.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60858f888cc24f25e1c0c2b4303e923b237324bf",
+      "size": 9367,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/60858f888cc24f25e1c0c2b4303e923b237324bf"
+    },
+    {
+      "path": "solar_Wed_Jun_21_10__40__39_2017_L_0.123754188049_I_0.369866666667.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c67072208abd09186f1c65c06766a31cdbf0de51",
+      "size": 9064,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c67072208abd09186f1c65c06766a31cdbf0de51"
+    },
+    {
+      "path": "solar_Wed_Jun_21_11__15__6_2017_L_0.034201729989_I_0.768450980392.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7379c0f742d0436985b486a8009666746a8d591b",
+      "size": 9808,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/7379c0f742d0436985b486a8009666746a8d591b"
+    },
+    {
+      "path": "solar_Wed_Jun_21_11__57__24_2017_L_0.0218498706181_I_0.337956862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a3e3a0a3ac35b91f068eb7b1e568a975d3f2607",
+      "size": 8824,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9a3e3a0a3ac35b91f068eb7b1e568a975d3f2607"
+    },
+    {
+      "path": "solar_Wed_Jun_21_12__39__5_2017_L_0.0201788652937_I_0.745878431373.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "430d7c39566db8a34f87441fdd6975f5fd0e485b",
+      "size": 10160,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/430d7c39566db8a34f87441fdd6975f5fd0e485b"
+    },
+    {
+      "path": "solar_Wed_Jun_21_13__1__50_2017_L_0.279282357178_I_0.849403921569.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56dfb62cb622a59543c58b63eae151852981a3ef",
+      "size": 9737,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/56dfb62cb622a59543c58b63eae151852981a3ef"
+    },
+    {
+      "path": "solar_Wed_Jun_21_14__15__12_2017_L_0.032425273918_I_0.379031372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64ae66e3c2b5548c4daf19136fabb1b604208dc6",
+      "size": 9560,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/64ae66e3c2b5548c4daf19136fabb1b604208dc6"
+    },
+    {
+      "path": "solar_Wed_Jun_21_14__57__9_2017_L_0.0489100331114_I_0.637184313725.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2688c7ff0fadb4f5345115f1e8d4df0268fb1faa",
+      "size": 9277,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2688c7ff0fadb4f5345115f1e8d4df0268fb1faa"
+    },
+    {
+      "path": "solar_Wed_Jun_21_15__48__2_2017_L_0.00192107995846_I_0.151058823529.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c39aa40551054f09201e7b3e45917d898a31f666",
+      "size": 9271,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c39aa40551054f09201e7b3e45917d898a31f666"
+    },
+    {
+      "path": "solar_Wed_Jun_21_16__40__1_2017_L_0.024154589372_I_0.227294117647.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db09d4bbb77ba167c594777ae0e102df5a3a59ef",
+      "size": 8905,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/db09d4bbb77ba167c594777ae0e102df5a3a59ef"
+    },
+    {
+      "path": "solar_Wed_Jun_21_17__31__3_2017_L_0.0028150511401_I_0.0835843137255.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5d1ca57800954dba359f7bd6e3661a32bedcaf3",
+      "size": 8431,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a5d1ca57800954dba359f7bd6e3661a32bedcaf3"
+    },
+    {
+      "path": "solar_Wed_Jun_21_6__19__58_2017_L_0.153178452898_I_0.0153607843137.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f4d4bbe5c227dfbe35687bbfdf5646b173b4891",
+      "size": 8308,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9f4d4bbe5c227dfbe35687bbfdf5646b173b4891"
+    },
+    {
+      "path": "solar_Wed_Jun_21_6__46__24_2017_L_0.279822154952_I_0.0414549019608.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac56ade075513bb5143c426dd7a992acb2c5282d",
+      "size": 7502,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ac56ade075513bb5143c426dd7a992acb2c5282d"
+    },
+    {
+      "path": "solar_Wed_Jun_21_7__19__20_2017_L_0.3581409633_I_0.153231372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b133e39a4ce3eabaf5066e37a68c5983b61e526f",
+      "size": 8721,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b133e39a4ce3eabaf5066e37a68c5983b61e526f"
+    },
+    {
+      "path": "solar_Wed_Jun_21_7__42__50_2017_L_0.411062126052_I_0.174345098039.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56c6e57b4076522f0730f76e0f1091ef84576a5a",
+      "size": 8170,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/56c6e57b4076522f0730f76e0f1091ef84576a5a"
+    },
+    {
+      "path": "solar_Wed_Jun_21_8__12__34_2017_L_0.358771344081_I_0.164439215686.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9590270d7693286eeb4ebc9e889f1b8fbd05a759",
+      "size": 8599,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9590270d7693286eeb4ebc9e889f1b8fbd05a759"
+    },
+    {
+      "path": "solar_Wed_Jun_21_8__36__44_2017_L_0.364417239476_I_0.390803921569.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "423b166937bf31dfa9d79243f372abb256cfce71",
+      "size": 8796,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/423b166937bf31dfa9d79243f372abb256cfce71"
+    },
+    {
+      "path": "solar_Wed_Jun_21_8__7__11_2017_L_0.337597892806_I_0.166749019608.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b6c85ebbc39f68707f2401f8d023fd1fd8c79cf",
+      "size": 8531,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2b6c85ebbc39f68707f2401f8d023fd1fd8c79cf"
+    },
+    {
+      "path": "solar_Wed_Jun_21_9__34__31_2017_L_0.161228982504_I_0.575384313725.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c5a600a2010462eafa3e2a7ba6964354a09e993",
+      "size": 9033,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4c5a600a2010462eafa3e2a7ba6964354a09e993"
+    },
+    {
+      "path": "solar_Wed_Jun_21_9__7__49_2017_L_0.225645316916_I_0.459266666667.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "707659c2f35b297b575afe774c451e944843d361",
+      "size": 8935,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/707659c2f35b297b575afe774c451e944843d361"
+    },
+    {
+      "path": "solar_Wed_Jun_28_11__20__19_2017_L_0.635154192842_I_0.397643137255.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fe2203bfb388cfef5a3e94bde76c60457d0772c",
+      "size": 8752,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3fe2203bfb388cfef5a3e94bde76c60457d0772c"
+    },
+    {
+      "path": "solar_Wed_Jun_28_11__56__55_2017_L_0.637704813618_I_0.492556862745.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b2c95383383d2453d7e804e91012ebbca8e7d81",
+      "size": 9199,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2b2c95383383d2453d7e804e91012ebbca8e7d81"
+    },
+    {
+      "path": "solar_Wed_Jun_28_13__10__6_2017_L_0.618813730039_I_0.69302745098.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb06f0a485cdbe818959aefa92b857f5fea828d8",
+      "size": 9836,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/eb06f0a485cdbe818959aefa92b857f5fea828d8"
+    },
+    {
+      "path": "solar_Wed_Jun_28_13__46__52_2017_L_0.652475642272_I_0.314752941176.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e8dffbd0818e463e2ae6e8a4724bfc1ae2c3b76",
+      "size": 9024,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9e8dffbd0818e463e2ae6e8a4724bfc1ae2c3b76"
+    },
+    {
+      "path": "solar_Wed_Jun_28_14__25__37_2017_L_0.618899902326_I_0.433615686275.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "247d5bc86160fb883685d3fde7f355c090c36efd",
+      "size": 9287,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/247d5bc86160fb883685d3fde7f355c090c36efd"
+    },
+    {
+      "path": "solar_Wed_Jun_28_14__53__57_2017_L_0.64371191744_I_0.57151372549.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "186e15bb28851e208e0d42107a8c5447e463ad9f",
+      "size": 9461,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/186e15bb28851e208e0d42107a8c5447e463ad9f"
+    },
+    {
+      "path": "solar_Wed_Jun_28_15__31__28_2017_L_0.659894213752_I_0.392207843137.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8339243829c5aabc45372201ff897eb088e523da",
+      "size": 9391,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8339243829c5aabc45372201ff897eb088e523da"
+    },
+    {
+      "path": "solar_Wed_Jun_28_16__23__8_2017_L_0.673707242044_I_0.362047058824.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f80212365413f603dd9920b7618a787478ba1fc2",
+      "size": 9017,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f80212365413f603dd9920b7618a787478ba1fc2"
+    },
+    {
+      "path": "solar_Wed_Jun_28_16__6__49_2017_L_0.669319581006_I_0.219760784314.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49cacdd25ea0f5c50e307d19e327af389c68eb18",
+      "size": 8919,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/49cacdd25ea0f5c50e307d19e327af389c68eb18"
+    },
+    {
+      "path": "solar_Wed_Jun_28_7__9__49_2017_L_0.0067850003029_I_0.0647333333333.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a750496624cb1c27053453fedca4f548a36ed9f",
+      "size": 8099,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8a750496624cb1c27053453fedca4f548a36ed9f"
+    }
+  ],
+  "labels": [
+    {
+      "path": "solar_Fri_Jun_16_10__0__11_2017_L_0.906153208302_I_0.321592156863_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75700d2e60922cc7cf495f506c80fbd93440e218",
+      "size": 1441,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/75700d2e60922cc7cf495f506c80fbd93440e218"
+    },
+    {
+      "path": "solar_Fri_Jun_16_10__33__57_2017_L_0.856737696408_I_0.619458823529_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "282caf646c5571b4412cccf40b49220838316ba3",
+      "size": 1425,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/282caf646c5571b4412cccf40b49220838316ba3"
+    },
+    {
+      "path": "solar_Fri_Jun_16_10__57__53_2017_L_0.874960886163_I_0.250650980392_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d487061fa842211d706b6c0273976e252c53a987",
+      "size": 1475,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d487061fa842211d706b6c0273976e252c53a987"
+    },
+    {
+      "path": "solar_Fri_Jun_16_11__27__21_2017_L_0.636187538114_I_0.655929411765_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e123e90999e145c3ba7d7b3eeb29d0c5535762ab",
+      "size": 1098,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e123e90999e145c3ba7d7b3eeb29d0c5535762ab"
+    },
+    {
+      "path": "solar_Fri_Jun_16_11__50__26_2017_L_0.512844404605_I_0.66497254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e00f9b803893c134c9fe634474f72201218899e5",
+      "size": 1102,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e00f9b803893c134c9fe634474f72201218899e5"
+    },
+    {
+      "path": "solar_Fri_Jun_16_12__1__49_2017_L_0.546425802005_I_0.273090196078_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "210b47d1e94b005738a17578762767e8543c92da",
+      "size": 1118,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/210b47d1e94b005738a17578762767e8543c92da"
+    },
+    {
+      "path": "solar_Fri_Jun_16_12__43__15_2017_L_0.364883933265_I_0.425211764706_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6cf8cdc99ac3db740882517fe5b98a2fbb204bc",
+      "size": 1110,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c6cf8cdc99ac3db740882517fe5b98a2fbb204bc"
+    },
+    {
+      "path": "solar_Fri_Jun_16_13__12__3_2017_L_0.553443921186_I_0.53877254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f9fce4bd9d703a73e0d2d28fa86c772aea01a8b",
+      "size": 1099,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9f9fce4bd9d703a73e0d2d28fa86c772aea01a8b"
+    },
+    {
+      "path": "solar_Fri_Jun_16_13__36__9_2017_L_0.509375141192_I_0.347184313725_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d40e28fd5792176b8b612b64326ec37e193a144",
+      "size": 1074,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1d40e28fd5792176b8b612b64326ec37e193a144"
+    },
+    {
+      "path": "solar_Fri_Jun_16_13__5__9_2017_L_0.504762671698_I_0.34088627451_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ab86224ae1af7b75a591887d116a9a174f60ec8",
+      "size": 1110,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1ab86224ae1af7b75a591887d116a9a174f60ec8"
+    },
+    {
+      "path": "solar_Fri_Jun_16_14__48__29_2017_L_0.079337401918_I_0.0359843137255_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Fri_Jun_16_6__0__25_2017_L_0.0901960784314_I_0.003_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Fri_Jun_16_8__22__27_2017_L_0.00726054174811_I_0.112345098039_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Fri_Jun_16_9__30__11_2017_L_0.002384170609_I_0.208894117647_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Fri_Jun_23_10__0__40_2017_L_0.966138974122_I_0.288839215686_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b730fd09fa33c6a686d7a266b13730a47cb440c2",
+      "size": 1945,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b730fd09fa33c6a686d7a266b13730a47cb440c2"
+    },
+    {
+      "path": "solar_Fri_Jun_23_14__15__18_2017_L_0.843269097463_I_0.169717647059_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3b75a80d7d5ccdaf6477cde7d8f35854903f60d",
+      "size": 2367,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3b75a80d7d5ccdaf6477cde7d8f35854903f60d"
+    },
+    {
+      "path": "solar_Fri_Jun_23_14__41__20_2017_L_0.815972469751_I_0.605109803922_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da4a3bf996f41294ca17331e00d7f8079430ee47",
+      "size": 2366,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/da4a3bf996f41294ca17331e00d7f8079430ee47"
+    },
+    {
+      "path": "solar_Fri_Jun_23_15__14__11_2017_L_0.817541472395_I_0.587917647059_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e59451f8ec3a22c832089e2309a1391e3357d1a",
+      "size": 2344,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6e59451f8ec3a22c832089e2309a1391e3357d1a"
+    },
+    {
+      "path": "solar_Fri_Jun_23_15__38__11_2017_L_0.822215985281_I_0.503011764706_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c6104c1cb1f60e8d032891301e111916ce81aa4",
+      "size": 2421,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6c6104c1cb1f60e8d032891301e111916ce81aa4"
+    },
+    {
+      "path": "solar_Fri_Jun_23_16__24__16_2017_L_0.290303425471_I_0.336807843137_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a653323af56f8ef4f9a6e7e2446dc3f6c3f3e70",
+      "size": 1840,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0a653323af56f8ef4f9a6e7e2446dc3f6c3f3e70"
+    },
+    {
+      "path": "solar_Fri_Jun_23_16__50__3_2017_L_0.291980350109_I_0.257847058824_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c91a57e028c013c7e6d79c9ca468332a1fa9de16",
+      "size": 1892,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c91a57e028c013c7e6d79c9ca468332a1fa9de16"
+    },
+    {
+      "path": "solar_Fri_Jun_23_17__23__20_2017_L_0.270772181697_I_0.134937254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a2811f70381bb177148bddb293907c1ae3ea5a8",
+      "size": 1807,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2a2811f70381bb177148bddb293907c1ae3ea5a8"
+    },
+    {
+      "path": "solar_Fri_Jun_23_6__11__9_2017_L_0.447817836812_I_0.0062_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "897207b999dc4524d70a232e5932679206253671",
+      "size": 1509,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/897207b999dc4524d70a232e5932679206253671"
+    },
+    {
+      "path": "solar_Fri_Jun_23_6__37__21_2017_L_0.568657478305_I_0.0307294117647_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5b3e15173ee9e6cb0674117b3095dea73d09e30",
+      "size": 1450,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e5b3e15173ee9e6cb0674117b3095dea73d09e30"
+    },
+    {
+      "path": "solar_Fri_Jun_23_7__0__40_2017_L_0.650279489752_I_0.0547215686275_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6bc3f5c86d64d600716f095f38626a7a4bc65ea",
+      "size": 1505,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d6bc3f5c86d64d600716f095f38626a7a4bc65ea"
+    },
+    {
+      "path": "solar_Fri_Jun_23_9__36__50_2017_L_0.00939545785177_I_0.19408627451_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed993984a21e14d8baf0ab58af90d905181c88c4",
+      "size": 1206,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ed993984a21e14d8baf0ab58af90d905181c88c4"
+    },
+    {
+      "path": "solar_Fri_Jun_30_10__37__46_2017_L_0.763547377372_I_0.433482352941_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b9f798b44a8637ceea2ca5377105fcd49e003ce",
+      "size": 2265,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1b9f798b44a8637ceea2ca5377105fcd49e003ce"
+    },
+    {
+      "path": "solar_Fri_Jun_30_11__29__55_2017_L_0.794486215539_I_0.305117647059_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4fa35a413a3453dd775fc694247a64596875a4f",
+      "size": 2254,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d4fa35a413a3453dd775fc694247a64596875a4f"
+    },
+    {
+      "path": "solar_Fri_Jun_30_11__9__6_2017_L_0.764405500734_I_0.67042745098_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4958b31c910cfb3713423c110fb9544e3533a4f9",
+      "size": 2168,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4958b31c910cfb3713423c110fb9544e3533a4f9"
+    },
+    {
+      "path": "solar_Fri_Jun_30_13__14__57_2017_L_0.800267686981_I_0.269556862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09e66e5a9752f247919661ea3b76852d43a25935",
+      "size": 1895,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/09e66e5a9752f247919661ea3b76852d43a25935"
+    },
+    {
+      "path": "solar_Fri_Jun_30_15__14__17_2017_L_0.537256264385_I_0.451509803922_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3753785d1f64306dee503cd954446c1598b31c62",
+      "size": 1748,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3753785d1f64306dee503cd954446c1598b31c62"
+    },
+    {
+      "path": "solar_Fri_Jun_30_15__5__37_2017_L_0.535254435183_I_0.483654901961_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33a19a5f885f7f8d0b60f955b113f7f29a05e87f",
+      "size": 1774,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/33a19a5f885f7f8d0b60f955b113f7f29a05e87f"
+    },
+    {
+      "path": "solar_Mon_Jun_26_10__15__17_2017_L_0.0405418037691_I_0.41951372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_10__57__59_2017_L_0.0265238678091_I_0.320392156863_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_11__38__30_2017_L_0.178881819694_I_0.754447058824_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_12__31__28_2017_L_0.051738849208_I_0.569905882353_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_13__24__37_2017_L_0.00833091605268_I_0.337980392157_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_14__40__36_2017_L_0.0109802570672_I_0.182145098039_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_15__33__35_2017_L_0.00219418540867_I_0.3646_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_16__13__56_2017_L_0.003451428145_I_0.2102_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_17__22__26_2017_L_0.0246955345061_I_0.0695529411765_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_7__37__52_2017_L_0.00710880999343_I_0.0954352941176_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_8__32__57_2017_L_0.000761126467171_I_0.195788235294_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Mon_Jun_26_9__28__37_2017_L_0.00733870967742_I_0.291764705882_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_10__15__53_2017_L_0.0942978827711_I_0.639941176471_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_10__52__21_2017_L_0.0244561249817_I_0.161152941176_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_11__36__24_2017_L_0.0455592716462_I_0.738705882353_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_12__17__21_2017_L_0.0199545023018_I_0.218929411765_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_12__6__54_2017_L_0.0617864338482_I_0.367870588235_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_13__43__1_2017_L_0.0145283780313_I_0.213780392157_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1976f8526bb602a03e610283a0d2751a10b2e170",
+      "size": 1033,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1976f8526bb602a03e610283a0d2751a10b2e170"
+    },
+    {
+      "path": "solar_Sat_Jun_24_14__2__48_2017_L_0.0354009339084_I_0.77011372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_15__14__25_2017_L_0.0167067203289_I_0.541756862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_15__47__56_2017_L_0.0156994039203_I_0.346709803922_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_16__31__29_2017_L_0.000207143491256_I_0.132521568627_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_6__53__23_2017_L_0.0181908796412_I_0.0314745098039_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_8__25__36_2017_L_0.0102368791828_I_0.178133333333_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_9__14__43_2017_L_0.0546883608183_I_0.320317647059_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sat_Jun_24_9__6__23_2017_L_0.0253012835879_I_0.179949019608_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_10__36__16_2017_L_0.00705103969754_I_0.207450980392_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_11__0__6_2017_L_0.00937879565745_I_0.313180392157_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_11__39__47_2017_L_0.0162755827812_I_0.306003921569_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_12__17__41_2017_L_0.0171473995003_I_0.345333333333_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_7__52__20_2017_L_0.0759747102213_I_0.223294117647_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_8__52__4_2017_L_0.0149256498684_I_0.211505882353_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Sun_Jun_25_9__37__54_2017_L_0.323315295384_I_0.524674509804_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Thu_Jun_15_10__14__44_2017_L_0.185477412274_I_0.264415686275_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e2155e917eca792c709b975bcb7568f909c693b",
+      "size": 1255,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0e2155e917eca792c709b975bcb7568f909c693b"
+    },
+    {
+      "path": "solar_Thu_Jun_15_10__41__52_2017_L_0.0825554486596_I_0.301639215686_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5707cf45d2dfef835a9d0185281477a54f39fd8b",
+      "size": 1189,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5707cf45d2dfef835a9d0185281477a54f39fd8b"
+    },
+    {
+      "path": "solar_Thu_Jun_15_11__11__41_2017_L_0.0753465130986_I_0.378278431373_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f2bcb6a675028fd1aa0758c53f89c8fc6fcbe73",
+      "size": 1190,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/7f2bcb6a675028fd1aa0758c53f89c8fc6fcbe73"
+    },
+    {
+      "path": "solar_Thu_Jun_15_11__4__22_2017_L_0.0795284030011_I_0.329294117647_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c862e1edd483c623f4a581879dd81664fcd561",
+      "size": 1144,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/19c862e1edd483c623f4a581879dd81664fcd561"
+    },
+    {
+      "path": "solar_Thu_Jun_15_15__15__13_2017_L_0.396832322527_I_0.179756862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "804db6bd190fc010f4e7496e5a5d2728d2594de0",
+      "size": 1350,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/804db6bd190fc010f4e7496e5a5d2728d2594de0"
+    },
+    {
+      "path": "solar_Thu_Jun_15_15__3__12_2017_L_0.415578958906_I_0.429337254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a6d629e18189d58f69200ce3def1be1158a6ad2",
+      "size": 1340,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1a6d629e18189d58f69200ce3def1be1158a6ad2"
+    },
+    {
+      "path": "solar_Thu_Jun_15_16__33__42_2017_L_0.400969140525_I_0.230647058824_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a11c11a6551748d2b7921e3495b2ff03c6e2e367",
+      "size": 1347,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a11c11a6551748d2b7921e3495b2ff03c6e2e367"
+    },
+    {
+      "path": "solar_Thu_Jun_15_16__59__49_2017_L_0.405556603181_I_0.124776470588_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "816fd0ac0548c1973e376922fd39dd550bd10e24",
+      "size": 1276,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/816fd0ac0548c1973e376922fd39dd550bd10e24"
+    },
+    {
+      "path": "solar_Thu_Jun_15_6__17__9_2017_L_0.19559003675_I_0.00960392156863_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c546e4c77ca9959a5b3269c80153b64d855cac46",
+      "size": 1849,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c546e4c77ca9959a5b3269c80153b64d855cac46"
+    },
+    {
+      "path": "solar_Thu_Jun_15_6__48__35_2017_L_0.0602852852853_I_0.0522352941176_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e13f415988c2bfb7d9ae9c298d09e0aa3c46f20",
+      "size": 1784,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/6e13f415988c2bfb7d9ae9c298d09e0aa3c46f20"
+    },
+    {
+      "path": "solar_Thu_Jun_15_7__22__12_2017_L_0.101658734602_I_0.112062745098_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71c808d3b014138bf3e21261ac6efb1884d2c83f",
+      "size": 1768,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/71c808d3b014138bf3e21261ac6efb1884d2c83f"
+    },
+    {
+      "path": "solar_Thu_Jun_15_7__45__43_2017_L_0.10414653006_I_0.243435294118_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1da4f9f50e5ddee6f1a4bae62c003fce51d7ddf3",
+      "size": 1675,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1da4f9f50e5ddee6f1a4bae62c003fce51d7ddf3"
+    },
+    {
+      "path": "solar_Thu_Jun_15_8__15__3_2017_L_0.096428669769_I_0.142419607843_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5581e2fed8a5c0de9e5282d1290bc44722717c45",
+      "size": 1776,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5581e2fed8a5c0de9e5282d1290bc44722717c45"
+    },
+    {
+      "path": "solar_Thu_Jun_15_8__39__29_2017_L_0.129396054492_I_0.349466666667_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bc18f756f1858eba66a977651d0dc8b2eee8ab9",
+      "size": 1747,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4bc18f756f1858eba66a977651d0dc8b2eee8ab9"
+    },
+    {
+      "path": "solar_Thu_Jun_15_8__9__9_2017_L_0.120397216585_I_0.162305882353_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "415f6035064d66204502d074e8fefcbf3efc133d",
+      "size": 1655,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/415f6035064d66204502d074e8fefcbf3efc133d"
+    },
+    {
+      "path": "solar_Thu_Jun_15_9__40__23_2017_L_0.523330912982_I_0.205231372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8221fcc7307a21b01697eb1268676f5b4d99df9",
+      "size": 1548,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a8221fcc7307a21b01697eb1268676f5b4d99df9"
+    },
+    {
+      "path": "solar_Thu_Jun_22_12__27__16_2017_L_0.77529716686_I_0.438784313725_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f8716f56822d33f1edfbe9bd10a9bd126021412",
+      "size": 1498,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4f8716f56822d33f1edfbe9bd10a9bd126021412"
+    },
+    {
+      "path": "solar_Thu_Jun_22_12__57__10_2017_L_0.651427690286_I_0.584929411765_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b802f69c87a8f977e9a17882aff1707cd7da1bf",
+      "size": 1475,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/7b802f69c87a8f977e9a17882aff1707cd7da1bf"
+    },
+    {
+      "path": "solar_Thu_Jun_22_14__15__21_2017_L_0.266204411268_I_0.243760784314_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88ceee710c3ca846caaf83d93dde6cb5c4798169",
+      "size": 1319,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/88ceee710c3ca846caaf83d93dde6cb5c4798169"
+    },
+    {
+      "path": "solar_Thu_Jun_22_14__41__58_2017_L_0.0919079298115_I_0.338360784314_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf3a62694557dc59dd54a607147d70bcb0f0a2fc",
+      "size": 1198,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/bf3a62694557dc59dd54a607147d70bcb0f0a2fc"
+    },
+    {
+      "path": "solar_Thu_Jun_22_15__13__29_2017_L_0.0576172083396_I_0.183768627451_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2dfe77afffef58d2664d9391ba64101d4003a03",
+      "size": 1177,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a2dfe77afffef58d2664d9391ba64101d4003a03"
+    },
+    {
+      "path": "solar_Thu_Jun_22_15__38__19_2017_L_0.0156181258249_I_0.089137254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35d131553ed3978366ddfdeba6d58f4992fae80e",
+      "size": 1128,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/35d131553ed3978366ddfdeba6d58f4992fae80e"
+    },
+    {
+      "path": "solar_Thu_Jun_22_15__8__31_2017_L_0.0679285127684_I_0.200556862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8106c7624418661933d5ceb94751c21365cf50a5",
+      "size": 1132,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8106c7624418661933d5ceb94751c21365cf50a5"
+    },
+    {
+      "path": "solar_Thu_Jun_22_16__32__39_2017_L_0.869925556493_I_0.213874509804_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "578d2d601148525d3a72f5900f0c618c7383cdb6",
+      "size": 1407,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/578d2d601148525d3a72f5900f0c618c7383cdb6"
+    },
+    {
+      "path": "solar_Thu_Jun_22_16__57__55_2017_L_0.719467711429_I_0.174164705882_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c50e9fb41e0d2a4792f251fd522f41fc7893668",
+      "size": 1870,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1c50e9fb41e0d2a4792f251fd522f41fc7893668"
+    },
+    {
+      "path": "solar_Thu_Jun_22_17__26__4_2017_L_0.711573030036_I_0.119988235294_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66da43aba6c6e9124a67004c6ef0dc1237460375",
+      "size": 1769,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/66da43aba6c6e9124a67004c6ef0dc1237460375"
+    },
+    {
+      "path": "solar_Thu_Jun_22_17__4__55_2017_L_0.710624843997_I_0.188533333333_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "939ff951303f48b77840c6dc2909296b7c9d2a71",
+      "size": 1738,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/939ff951303f48b77840c6dc2909296b7c9d2a71"
+    },
+    {
+      "path": "solar_Thu_Jun_22_7__11__30_2017_L_0.0216103171837_I_0.0675058823529_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Thu_Jun_29_10__22__59_2017_L_0.648981033523_I_0.732768627451_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f60ad90dea530f3bd65453bd012cf29f9cb97afd",
+      "size": 1793,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f60ad90dea530f3bd65453bd012cf29f9cb97afd"
+    },
+    {
+      "path": "solar_Thu_Jun_29_11__19__28_2017_L_0.688192419825_I_0.18831372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e7ff184e0509e05ad1827888eb108455eede45b",
+      "size": 1884,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3e7ff184e0509e05ad1827888eb108455eede45b"
+    },
+    {
+      "path": "solar_Thu_Jun_29_11__4__18_2017_L_0.657554108252_I_0.335384313725_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bfbb99ef652b410fa06e482c12ca9543125e921",
+      "size": 1889,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1bfbb99ef652b410fa06e482c12ca9543125e921"
+    },
+    {
+      "path": "solar_Thu_Jun_29_12__8__43_2017_L_0.619878870507_I_0.747862745098_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1ad99ab9004e4a74688418161e2d036a063d73c",
+      "size": 1921,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b1ad99ab9004e4a74688418161e2d036a063d73c"
+    },
+    {
+      "path": "solar_Thu_Jun_29_13__58__48_2017_L_0.00272588258759_I_0.412890196078_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Thu_Jun_29_7__5__45_2017_L_0.654617339735_I_0.0416588235294_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "305c8bf599646ec066627d9ecce80d11da42a50a",
+      "size": 1804,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/305c8bf599646ec066627d9ecce80d11da42a50a"
+    },
+    {
+      "path": "solar_Thu_Jun_29_8__6__0_2017_L_0.67752110273_I_0.349364705882_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46beceea5fa931285558639e2325c609ef1db2ca",
+      "size": 1788,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/46beceea5fa931285558639e2325c609ef1db2ca"
+    },
+    {
+      "path": "solar_Thu_Jun_29_9__45__23_2017_L_0.636684340459_I_0.559152941176_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b998c9208978c4349dc31100d129c681c4e6e622",
+      "size": 1898,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b998c9208978c4349dc31100d129c681c4e6e622"
+    },
+    {
+      "path": "solar_Tue_Jun_13_10__21__56_2017_L_0.162955984199_I_0.237258823529_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74fb55cefe46ba84a2acf9fd391215b980cb884b",
+      "size": 1874,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/74fb55cefe46ba84a2acf9fd391215b980cb884b"
+    },
+    {
+      "path": "solar_Tue_Jun_13_10__46__52_2017_L_0.324694228242_I_0.581941176471_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a959fb453879e7eb31e61fbb7c02cd0c995d3b4f",
+      "size": 1647,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a959fb453879e7eb31e61fbb7c02cd0c995d3b4f"
+    },
+    {
+      "path": "solar_Tue_Jun_13_11__1__47_2017_L_0.31522645816_I_0.427815686275_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4cb24cc6f9ab1dfc7a5831c86ca9a39a4659b08",
+      "size": 1512,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/b4cb24cc6f9ab1dfc7a5831c86ca9a39a4659b08"
+    },
+    {
+      "path": "solar_Tue_Jun_13_11__4__39_2017_L_0.0597482805409_I_0.167631372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f71e35c893cb4291ea0f77f74516bc94762f2a4e",
+      "size": 1471,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f71e35c893cb4291ea0f77f74516bc94762f2a4e"
+    },
+    {
+      "path": "solar_Tue_Jun_13_12__48__56_2017_L_0.0541791297477_I_0.277945098039_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a87339cea7dde74838a8912de284bc21db3dc571",
+      "size": 1420,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a87339cea7dde74838a8912de284bc21db3dc571"
+    },
+    {
+      "path": "solar_Tue_Jun_13_13__25__25_2017_L_0.0654926200936_I_0.302623529412_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "789c18ae460715e61e0201ed792622530c0e6d95",
+      "size": 1348,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/789c18ae460715e61e0201ed792622530c0e6d95"
+    },
+    {
+      "path": "solar_Tue_Jun_13_13__7__33_2017_L_0.0289166929205_I_0.174266666667_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f753fd8beeec6439ce6616136f68c8bf5291a46",
+      "size": 1464,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1f753fd8beeec6439ce6616136f68c8bf5291a46"
+    },
+    {
+      "path": "solar_Tue_Jun_13_14__39__27_2017_L_0.412768558131_I_0.166831372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7aade143eda43bdd393577248d010df3d9ebb74",
+      "size": 2054,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e7aade143eda43bdd393577248d010df3d9ebb74"
+    },
+    {
+      "path": "solar_Tue_Jun_13_15__10__2_2017_L_0.104296291917_I_0.265345098039_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62f58d35566250989af1be9c818e14a8a04f17a0",
+      "size": 1263,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/62f58d35566250989af1be9c818e14a8a04f17a0"
+    },
+    {
+      "path": "solar_Tue_Jun_13_15__35__59_2017_L_0.692730958587_I_0.582270588235_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c2777e560dd7822a0856d893e77f2a0d3800026",
+      "size": 1361,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5c2777e560dd7822a0856d893e77f2a0d3800026"
+    },
+    {
+      "path": "solar_Tue_Jun_13_15__9__57_2017_L_0.108171309233_I_0.266643137255_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc4287f0f7bf204496d47df5dc3d43b6514da6b3",
+      "size": 1312,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/bc4287f0f7bf204496d47df5dc3d43b6514da6b3"
+    },
+    {
+      "path": "solar_Tue_Jun_13_16__35__51_2017_L_0.125002397622_I_0.204450980392_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be3d781e806b6c2e26bba35e2894250d83f82385",
+      "size": 1306,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/be3d781e806b6c2e26bba35e2894250d83f82385"
+    },
+    {
+      "path": "solar_Tue_Jun_13_16__6__22_2017_L_0.118094622846_I_0.437070588235_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e465db9aeeb5714f2a91352ce70481363cdbdf8c",
+      "size": 1380,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/e465db9aeeb5714f2a91352ce70481363cdbdf8c"
+    },
+    {
+      "path": "solar_Tue_Jun_13_9__53__53_2017_L_0.103677814195_I_0.270407843137_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2a954ec020f3edcf65262dde67b29972d8e3b25",
+      "size": 2111,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d2a954ec020f3edcf65262dde67b29972d8e3b25"
+    },
+    {
+      "path": "solar_Tue_Jun_20_10__29__34_2017_L_0.486067768851_I_0.708752941176_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5933ead9c58bcca5baffec8c80e888d8d1c72ece",
+      "size": 1144,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/5933ead9c58bcca5baffec8c80e888d8d1c72ece"
+    },
+    {
+      "path": "solar_Tue_Jun_20_10__53__19_2017_L_0.0781212436894_I_0.782996078431_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "941c2ce11e34c538a7ed7ad6969104bb488396ea",
+      "size": 1049,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/941c2ce11e34c538a7ed7ad6969104bb488396ea"
+    },
+    {
+      "path": "solar_Tue_Jun_20_11__24__34_2017_L_0.0307713782381_I_0.814737254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_20_11__8__54_2017_L_0.0561081503999_I_0.611494117647_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a7f121590972415ad956b9439f95027495a5824",
+      "size": 1040,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/7a7f121590972415ad956b9439f95027495a5824"
+    },
+    {
+      "path": "solar_Tue_Jun_20_9__43__29_2017_L_0.145476417638_I_0.47268627451_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_11__17__4_2017_L_0.833389010421_I_0.727819607843_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcf2205c5c88b44a4cd60a1544ac2f46d49d8629",
+      "size": 1662,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/bcf2205c5c88b44a4cd60a1544ac2f46d49d8629"
+    },
+    {
+      "path": "solar_Tue_Jun_27_12__19__29_2017_L_0.404695089315_I_0.783964705882_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b596a22756d72a67e9ed7e134660392985ad2fc",
+      "size": 1554,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1b596a22756d72a67e9ed7e134660392985ad2fc"
+    },
+    {
+      "path": "solar_Tue_Jun_27_12__47__52_2017_L_0.0342340873381_I_0.52911372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe6e48ff5b3aeee4351d6b342ca973dc20a440c9",
+      "size": 1239,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fe6e48ff5b3aeee4351d6b342ca973dc20a440c9"
+    },
+    {
+      "path": "solar_Tue_Jun_27_13__26__19_2017_L_0.0252134729017_I_0.670976470588_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15e5d21841414eed14c484dd2aaba7ae8c34bc17",
+      "size": 1167,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/15e5d21841414eed14c484dd2aaba7ae8c34bc17"
+    },
+    {
+      "path": "solar_Tue_Jun_27_13__52__36_2017_L_0.0215941674632_I_0.352854901961_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14d6d5b740d6bb829e91aafff09ad17c0c6dd78a",
+      "size": 1061,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/14d6d5b740d6bb829e91aafff09ad17c0c6dd78a"
+    },
+    {
+      "path": "solar_Tue_Jun_27_14__22__0_2017_L_0.0264621527833_I_0.49497254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_14__46__26_2017_L_0.0182826252686_I_0.282921568627_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_15__14__9_2017_L_0.0145060509628_I_0.337654901961_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_15__39__56_2017_L_0.024970377847_I_0.357443137255_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_15__9__31_2017_L_0.012104674959_I_0.270192156863_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_16__35__6_2017_L_0.096108612223_I_0.190062745098_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_17__10__30_2017_L_0.027027027027_I_0.119270588235_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ab9f5b0e514d14d6bfadd2a4b03ff47d7933722",
+      "size": 1056,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1ab9f5b0e514d14d6bfadd2a4b03ff47d7933722"
+    },
+    {
+      "path": "solar_Tue_Jun_27_17__45__7_2017_L_0.00912948437701_I_0.0914941176471_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Tue_Jun_27_8__1__54_2017_L_0.0536074871381_I_0.223337254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_14_10__39__14_2017_L_0.0680415184002_I_0.689890196078_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0dcf01f3121f0cf854014350b2de284a99b1acf0",
+      "size": 1144,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0dcf01f3121f0cf854014350b2de284a99b1acf0"
+    },
+    {
+      "path": "solar_Wed_Jun_14_11__12__9_2017_L_0.0445936453042_I_0.290290196078_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_14_11__3__59_2017_L_0.196521321997_I_0.474149019608_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_14_12__16__17_2017_L_0.27105056194_I_0.772882352941_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cad63ade3b83220241d4336091c6a442ae0c86a",
+      "size": 2165,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/8cad63ade3b83220241d4336091c6a442ae0c86a"
+    },
+    {
+      "path": "solar_Wed_Jun_14_12__42__49_2017_L_0.143425039047_I_0.833584313725_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f63264b23c4e3e3ee5fb10f0b4c76b3992223dd5",
+      "size": 1987,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f63264b23c4e3e3ee5fb10f0b4c76b3992223dd5"
+    },
+    {
+      "path": "solar_Wed_Jun_14_13__12__58_2017_L_0.16850017988_I_0.414219607843_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78778f34af7e263fa00be73d4795d5ea4a90c8c1",
+      "size": 2111,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/78778f34af7e263fa00be73d4795d5ea4a90c8c1"
+    },
+    {
+      "path": "solar_Wed_Jun_14_13__38__45_2017_L_0.161556967491_I_0.317862745098_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71ce04db0ba1a1af370a96e46df0d10ff1067c70",
+      "size": 1969,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/71ce04db0ba1a1af370a96e46df0d10ff1067c70"
+    },
+    {
+      "path": "solar_Wed_Jun_14_14__10__55_2017_L_0.103288327253_I_0.625623529412_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ceab2eb902baa55e9328097a1446fcc8dd67cb82",
+      "size": 1602,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ceab2eb902baa55e9328097a1446fcc8dd67cb82"
+    },
+    {
+      "path": "solar_Wed_Jun_14_14__3__15_2017_L_0.114580395139_I_0.639537254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f17872e36173c0e9e3e1e00d5a8e15d4b47728b6",
+      "size": 1852,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f17872e36173c0e9e3e1e00d5a8e15d4b47728b6"
+    },
+    {
+      "path": "solar_Wed_Jun_14_15__12__51_2017_L_0.112998429701_I_0.559403921569_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af858514788053dca12e09bb7e57bbfb76a4aa65",
+      "size": 1927,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/af858514788053dca12e09bb7e57bbfb76a4aa65"
+    },
+    {
+      "path": "solar_Wed_Jun_14_15__38__41_2017_L_0.11905199032_I_0.469921568627_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee3d85e4feaf36c5f921973f8e3dc90ef60b2912",
+      "size": 1778,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ee3d85e4feaf36c5f921973f8e3dc90ef60b2912"
+    },
+    {
+      "path": "solar_Wed_Jun_14_16__0__35_2017_L_0.124715560168_I_0.41188627451_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f726262cd293636ef9e39eddbec52eef96c16f1",
+      "size": 1863,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1f726262cd293636ef9e39eddbec52eef96c16f1"
+    },
+    {
+      "path": "solar_Wed_Jun_14_16__36__1_2017_L_0.152428790048_I_0.317756862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a731ea9e99d93bb0684d97fb6bfeaa88548e34dc",
+      "size": 1986,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a731ea9e99d93bb0684d97fb6bfeaa88548e34dc"
+    },
+    {
+      "path": "solar_Wed_Jun_14_16__57__51_2017_L_0.153392721131_I_0.236839215686_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c6c581f5b535566357be9aaec6666dc0cd017ac",
+      "size": 2309,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/9c6c581f5b535566357be9aaec6666dc0cd017ac"
+    },
+    {
+      "path": "solar_Wed_Jun_14_17__8__28_2017_L_0.162131340936_I_0.199450980392_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42ab962b69d63e22097a31fd26e256a008cb059e",
+      "size": 1955,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/42ab962b69d63e22097a31fd26e256a008cb059e"
+    },
+    {
+      "path": "solar_Wed_Jun_14_7__21__39_2017_L_0.0266278872762_I_0.138878431373_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cec5f29e2b9a923e0a4862ab1a51e3ccd31552e2",
+      "size": 1659,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/cec5f29e2b9a923e0a4862ab1a51e3ccd31552e2"
+    },
+    {
+      "path": "solar_Wed_Jun_14_7__58__37_2017_L_0.0910489080283_I_0.127490196078_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b078f0e25e24258def19a14630f235d0ae65eae",
+      "size": 1503,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/3b078f0e25e24258def19a14630f235d0ae65eae"
+    },
+    {
+      "path": "solar_Wed_Jun_14_8__36__38_2017_L_0.045657616967_I_0.159756862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0934a9224a52b61d4248be4bbc2460c365fc2986",
+      "size": 1207,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0934a9224a52b61d4248be4bbc2460c365fc2986"
+    },
+    {
+      "path": "solar_Wed_Jun_14_9__12__46_2017_L_0.0732642057238_I_0.23637254902_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0a372791d3a72beaadb4d44846be9607558de88",
+      "size": 1181,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a0a372791d3a72beaadb4d44846be9607558de88"
+    },
+    {
+      "path": "solar_Wed_Jun_14_9__38__6_2017_L_0.215779667082_I_0.317807843137_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1177d92cb09e226342db16fa39b95c5d7bbf885",
+      "size": 1871,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/d1177d92cb09e226342db16fa39b95c5d7bbf885"
+    },
+    {
+      "path": "solar_Wed_Jun_21_10__10__29_2017_L_0.0418221767397_I_0.260580392157_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9ba45ce3835363b2db1cec188ba364c6034ab12",
+      "size": 1626,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f9ba45ce3835363b2db1cec188ba364c6034ab12"
+    },
+    {
+      "path": "solar_Wed_Jun_21_10__40__39_2017_L_0.123754188049_I_0.369866666667_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe9f35d37e970cc26ae0f018d309021575aa4302",
+      "size": 1289,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fe9f35d37e970cc26ae0f018d309021575aa4302"
+    },
+    {
+      "path": "solar_Wed_Jun_21_11__15__6_2017_L_0.034201729989_I_0.768450980392_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bf2500774424319df697d19f6fbfaad1ee694bb",
+      "size": 1078,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2bf2500774424319df697d19f6fbfaad1ee694bb"
+    },
+    {
+      "path": "solar_Wed_Jun_21_11__57__24_2017_L_0.0218498706181_I_0.337956862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_12__39__5_2017_L_0.0201788652937_I_0.745878431373_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44f0ddb5175f285760577da524c78f719178f778",
+      "size": 1076,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/44f0ddb5175f285760577da524c78f719178f778"
+    },
+    {
+      "path": "solar_Wed_Jun_21_13__1__50_2017_L_0.279282357178_I_0.849403921569_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_14__15__12_2017_L_0.032425273918_I_0.379031372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_14__57__9_2017_L_0.0489100331114_I_0.637184313725_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_15__48__2_2017_L_0.00192107995846_I_0.151058823529_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_16__40__1_2017_L_0.024154589372_I_0.227294117647_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_17__31__3_2017_L_0.0028150511401_I_0.0835843137255_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    },
+    {
+      "path": "solar_Wed_Jun_21_6__19__58_2017_L_0.153178452898_I_0.0153607843137_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4a54019e0f97d02c9591d02904faaa6ca0d572f",
+      "size": 1138,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c4a54019e0f97d02c9591d02904faaa6ca0d572f"
+    },
+    {
+      "path": "solar_Wed_Jun_21_6__46__24_2017_L_0.279822154952_I_0.0414549019608_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f49e8ea05cf0b0b1e72017a6a0af62d4698ad25a",
+      "size": 1183,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/f49e8ea05cf0b0b1e72017a6a0af62d4698ad25a"
+    },
+    {
+      "path": "solar_Wed_Jun_21_7__19__20_2017_L_0.3581409633_I_0.153231372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff836384d2b54a179994eadb93d55986406fb4cf",
+      "size": 1158,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/ff836384d2b54a179994eadb93d55986406fb4cf"
+    },
+    {
+      "path": "solar_Wed_Jun_21_7__42__50_2017_L_0.411062126052_I_0.174345098039_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14edb7dc5b0fc8c346fd4ebdb52fd59209867c7f",
+      "size": 1160,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/14edb7dc5b0fc8c346fd4ebdb52fd59209867c7f"
+    },
+    {
+      "path": "solar_Wed_Jun_21_8__12__34_2017_L_0.358771344081_I_0.164439215686_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70602788333ebf9f3e1a1f01048bb935a061fec0",
+      "size": 1164,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/70602788333ebf9f3e1a1f01048bb935a061fec0"
+    },
+    {
+      "path": "solar_Wed_Jun_21_8__36__44_2017_L_0.364417239476_I_0.390803921569_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d00633e962cbcb4cfc6047bcedcc9447f3c6b2a",
+      "size": 1139,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/1d00633e962cbcb4cfc6047bcedcc9447f3c6b2a"
+    },
+    {
+      "path": "solar_Wed_Jun_21_8__7__11_2017_L_0.337597892806_I_0.166749019608_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "661a751dcb5416d8b00dd885066765e483df89f8",
+      "size": 1153,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/661a751dcb5416d8b00dd885066765e483df89f8"
+    },
+    {
+      "path": "solar_Wed_Jun_21_9__34__31_2017_L_0.161228982504_I_0.575384313725_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb13d5ff123380f86d51105755da2522b64c171d",
+      "size": 1114,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/fb13d5ff123380f86d51105755da2522b64c171d"
+    },
+    {
+      "path": "solar_Wed_Jun_21_9__7__49_2017_L_0.225645316916_I_0.459266666667_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c19c1a85c8564d7e4bbbbd5ed073b00ee2662fad",
+      "size": 1148,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/c19c1a85c8564d7e4bbbbd5ed073b00ee2662fad"
+    },
+    {
+      "path": "solar_Wed_Jun_28_11__20__19_2017_L_0.635154192842_I_0.397643137255_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fc322113664a1054f74b6c0cab9dfcfd85ceae6",
+      "size": 1766,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/4fc322113664a1054f74b6c0cab9dfcfd85ceae6"
+    },
+    {
+      "path": "solar_Wed_Jun_28_11__56__55_2017_L_0.637704813618_I_0.492556862745_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f21d1acfda0056e964f5c48002e09542905cfd7",
+      "size": 1848,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/2f21d1acfda0056e964f5c48002e09542905cfd7"
+    },
+    {
+      "path": "solar_Wed_Jun_28_13__10__6_2017_L_0.618813730039_I_0.69302745098_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "148e3a4a9224efc3cd8b872952343dd8f7ead0ba",
+      "size": 2066,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/148e3a4a9224efc3cd8b872952343dd8f7ead0ba"
+    },
+    {
+      "path": "solar_Wed_Jun_28_13__46__52_2017_L_0.652475642272_I_0.314752941176_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eec158e485002959a573e7dede60b4511e6adb37",
+      "size": 1860,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/eec158e485002959a573e7dede60b4511e6adb37"
+    },
+    {
+      "path": "solar_Wed_Jun_28_14__25__37_2017_L_0.618899902326_I_0.433615686275_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22cb12ea4329eef3f1e03c468d0a8c258474f808",
+      "size": 1910,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/22cb12ea4329eef3f1e03c468d0a8c258474f808"
+    },
+    {
+      "path": "solar_Wed_Jun_28_14__53__57_2017_L_0.64371191744_I_0.57151372549_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dac0f3ae1ac079feee32961d9f077a7d03ce5672",
+      "size": 1908,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/dac0f3ae1ac079feee32961d9f077a7d03ce5672"
+    },
+    {
+      "path": "solar_Wed_Jun_28_15__31__28_2017_L_0.659894213752_I_0.392207843137_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dddc7becb8ce3f9268f1ac96f758134c71af06db",
+      "size": 1925,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/dddc7becb8ce3f9268f1ac96f758134c71af06db"
+    },
+    {
+      "path": "solar_Wed_Jun_28_16__23__8_2017_L_0.673707242044_I_0.362047058824_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0af2437e398177d371f6da282ec60e2f16960126",
+      "size": 1903,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/0af2437e398177d371f6da282ec60e2f16960126"
+    },
+    {
+      "path": "solar_Wed_Jun_28_16__6__49_2017_L_0.669319581006_I_0.219760784314_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "284ce73f98e81637524fa9688c249ae6bd7e424d",
+      "size": 1867,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/284ce73f98e81637524fa9688c249ae6bd7e424d"
+    },
+    {
+      "path": "solar_Wed_Jun_28_7__9__49_2017_L_0.0067850003029_I_0.0647333333333_label_ground-truth.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3d0346a44503c9396707cbea3470a46284969cd",
+      "size": 1012,
+      "url": "https://api.github.com/repos/ThomasGust/SoilingNet/git/blobs/a3d0346a44503c9396707cbea3470a46284969cd"
+    }
+  ]
+}

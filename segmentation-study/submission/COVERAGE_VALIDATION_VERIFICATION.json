@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-11",
+  "scope": "Local research extension and portable same-environment review copy; not a fresh-machine installation or representative field-accuracy certification.",
+  "scientificArtifacts": {
+    "publishedRealPanelDiagnostic": "Seven existing real-photograph/raster-reference pairs, six frozen systems. No architecture or threshold selected on these outcomes. Approximate publication extraction; not the full 100-image real test.",
+    "controlledRendering": "544 training, 136 validation and 136 test composites on 32/8/8 distinct publisher-photo backgrounds. Exact digital support, weak background-clean labels; not natural-stain truth.",
+    "trainedComponent": "Histogram gradient boosting, 522097 sampled training pixels, 23 features. All blend/threshold candidates failed activation guards. Rejected, not deployed.",
+    "microscopy": "48 selected source files SHA-256 verified; eight naturally soiled solar-glass micrographs compared with existing ten-operator tables. Separate modality and fixed method, not RGB U-Net validation.",
+    "originalArtifacts": "Six neural/screening artifacts unchanged against the preserved 9 December submission; submission/coverage-model-preservation.json."
+  },
+  "checks": {
+    "newUnitTests": {"methods": 7, "result": "passed", "log": "coverage-unit-tests.log"},
+    "sourceProtocol": {"methods": 6, "result": "passed", "log": "coverage-regression-protocol.log"},
+    "geometry": {"methods": 3, "result": "passed", "log": "coverage-regression-geometry.log"},
+    "javascript": {"tests": 8, "result": "passed", "log": "coverage-js-tests.log"},
+    "mainApplicationAPI": {"methods": 9, "result": "passed", "log": "coverage-api-tests.log"},
+    "smoke": {"checks": 6, "result": "passed", "log": "coverage-smoke-tests.log"},
+    "idleConnection": {"result": "passed", "log": "coverage-idle-test.log"},
+    "portableCopyAPI": {"port": 4181, "methods": 9, "result": "passed", "seconds": 30.997, "log": "coverage-package-api-tests.log"},
+    "portableCopyUnits": {"methods": 7, "result": "passed", "log": "coverage-package-unit-tests.log"},
+    "benchmarkNumericalParity": {"coveragePct": 5.012923002945242, "referencePct": 5.626014305463725, "differenceFromFrozenPredictionPP": 0.0},
+    "pdf": {"pages": 8, "result": "passed", "visualInspection": "All eight final rendered pages inspected, including figures, tables, margins, numbering and section breaks.", "layoutRecord": "submission/coverage-pdf-layout-check.json"}
+  },
+  "browserVerification": [
+    "Reloaded existing local app and verified backward-compatible saved source assessment.",
+    "Reanalysed benchmark: 5.01% versus 5.63% author reference; orientation range 4.98-5.35%, spread 0.37 pp; explicit not-confidence-interval text visible.",
+    "Published real-panel example: 41.04% versus 63.96% approximate raster reference; stable orientations do not imply a correct percentage.",
+    "Optional four-point mode with numeric 10/90 percent corner coordinates: rectified estimate 43.33%, reference transformed consistently to 69.08%.",
+    "Known disagreement: main result Review, percentage withheld, no cleaning-threshold badge; raw dense estimate explicitly unverified at 26.61%, published raster reference 36.63%.",
+    "Before screening tab exposes the raw mask; quality card shows 0.00-26.87% orientation range and model-disagreement reasons.",
+    "Evidence page shows the limited seven-example real-panel comparison, rejected rendered-data extension, separate microscopy comparison and broad-validation limitations; default narrow viewport readable."
+  ],
+  "interpretationLimits": [
+    "Publication examples are now developmental diagnostics, not a reusable pristine final holdout or independent sites.",
+    "Refusal policy was added after the published false-zero diagnosis; withholding is not independently validated selective accuracy.",
+    "Transformation ranges are not confidence intervals or a substitute for ground truth.",
+    "Broad natural-stain area accuracy, calibrated cleaning decisions, metric surface area and 3D validation remain unestablished.",
+    "Package verification reuses the existing Python environment; new-machine pip installation was not exercised."
+  ]
+}

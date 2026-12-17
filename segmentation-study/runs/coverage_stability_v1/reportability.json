@@ -1,0 +1,81 @@
+{
+  "policyVersion": 2,
+  "history": "Operational abstention policy added after the published-figure diagnostic; not independently validated selective-prediction accuracy.",
+  "publishedFigure": {
+    "n": 7,
+    "withheld": 1,
+    "reportable": 6,
+    "perImage": [
+      {
+        "id": "figure16-01",
+        "forcedCoveragePct": 41.04382332643202,
+        "rawCoveragePct": 41.04382332643202,
+        "referenceCoveragePct": 63.96480331262941,
+        "reportableCoveragePct": 41.04382332643202,
+        "withheld": false,
+        "absoluteErrorPP": 22.920979986197388
+      },
+      {
+        "id": "figure16-02",
+        "forcedCoveragePct": 70.00690131124914,
+        "rawCoveragePct": 70.00690131124914,
+        "referenceCoveragePct": 95.83937198067632,
+        "reportableCoveragePct": 70.00690131124914,
+        "withheld": false,
+        "absoluteErrorPP": 25.83247066942718
+      },
+      {
+        "id": "figure16-03",
+        "forcedCoveragePct": 88.58674213189263,
+        "rawCoveragePct": 88.58674213189263,
+        "referenceCoveragePct": 96.29963124946403,
+        "reportableCoveragePct": 88.58674213189263,
+        "withheld": false,
+        "absoluteErrorPP": 7.712889117571393
+      },
+      {
+        "id": "figure16-04",
+        "forcedCoveragePct": 38.41011042097999,
+        "rawCoveragePct": 38.41011042097999,
+        "referenceCoveragePct": 42.121290545203586,
+        "reportableCoveragePct": 38.41011042097999,
+        "withheld": false,
+        "absoluteErrorPP": 3.7111801242235956
+      },
+      {
+        "id": "figure16-05",
+        "forcedCoveragePct": 80.76635272868018,
+        "rawCoveragePct": 80.76635272868018,
+        "referenceCoveragePct": 99.34374059261171,
+        "reportableCoveragePct": 80.76635272868018,
+        "withheld": false,
+        "absoluteErrorPP": 18.577387863931534
+      },
+      {
+        "id": "figure16-06",
+        "forcedCoveragePct": 0.0,
+        "rawCoveragePct": 26.605417529330573,
+        "referenceCoveragePct": 36.62784679089027,
+        "reportableCoveragePct": null,
+        "withheld": true,
+        "absoluteErrorPP": 36.62784679089027
+      },
+      {
+        "id": "figure16-07",
+        "forcedCoveragePct": 48.59789040391047,
+        "rawCoveragePct": 48.59789040391047,
+        "referenceCoveragePct": 55.80224680559128,
+        "reportableCoveragePct": 48.59789040391047,
+        "withheld": false,
+        "absoluteErrorPP": 7.204356401680812
+      }
+    ]
+  },
+  "publisherDiagnostic": {
+    "n": 32,
+    "withheld": 18,
+    "cleanWithheld": 14,
+    "dirtyWithheld": 4
+  },
+  "limits": "Withholding avoids displaying disputed gated zeros. It does not correct the raw mask, guarantee reportable percentages, or establish nominal uncertainty coverage."
+}

@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-13",
+  "metadataZipSha256": "094cf2ecdbda926cccea132c2155fe37dc54d3ec951063ed71dd09fcdcf7f3bc",
+  "metadataBytes": 290983,
+  "workbooks": {
+    "Dirt_filtered.xlsx": {
+      "parsedRows": 501,
+      "dates": [
+        "2023-12-10"
+      ],
+      "minimumPositiveTimestampGapSeconds": 0.1,
+      "gapsBelowOneSecond": 489,
+      "pathExamples": [
+        "Dirt/Fold4/2023-12-10 13_40_42.418400.png",
+        "Dirt/Fold5/2023-12-10 13_41_28.564500.png",
+        "Dirt/Fold2/2023-12-10 13_41_28.664600.png"
+      ]
+    },
+    "paper_filtered.xlsx": {
+      "parsedRows": 659,
+      "dates": [
+        "2023-12-10"
+      ],
+      "minimumPositiveTimestampGapSeconds": 0.1,
+      "gapsBelowOneSecond": 631,
+      "pathExamples": [
+        "paper/Fold1/2023-12-10 13_15_48.437300.png",
+        "paper/Fold2/2023-12-10 13_15_48.537400.png",
+        "paper/Fold2/2023-12-10 13_15_48.637500.png"
+      ]
+    },
+    "Branch_filtered.xlsx": {
+      "parsedRows": 1379,
+      "dates": [
+        "2023-12-10"
+      ],
+      "minimumPositiveTimestampGapSeconds": 0.1,
+      "gapsBelowOneSecond": 1357,
+      "pathExamples": [
+        "Branch/Fold5/2023-12-10 13_23_16.591400.png",
+        "Branch/Fold5/2023-12-10 13_23_16.691500.png",
+        "Branch/Fold2/2023-12-10 13_23_16.791600.png"
+      ]
+    },
+    "multi_filtered.xlsx": {
+      "parsedRows": 3544,
+      "dates": [
+        "2023-12-10",
+        "2024-05-17"
+      ],
+      "minimumPositiveTimestampGapSeconds": 0.098333,
+      "gapsBelowOneSecond": 3443,
+      "pathExamples": [
+        "multi/Fold4/2023-12-10 13_09_34.024000.png",
+        "multi/Fold4/2023-12-10 13_10_36.486400.png",
+        "multi/Fold3/2023-12-10 13_10_36.586500.png"
+      ]
+    },
+    "Leaves_filtered.xlsx": {
+      "parsedRows": 511,
+      "dates": [
+        "2023-12-10"
+      ],
+      "minimumPositiveTimestampGapSeconds": 0.1,
+      "gapsBelowOneSecond": 494,
+      "pathExamples": [
+        "Leaves/Fold4/2023-12-10 13_09_34.024000.png",
+        "Leaves/Fold4/2023-12-10 13_10_36.486400.png",
+        "Leaves/Fold3/2023-12-10 13_10_36.586500.png"
+      ]
+    },
+    "Droppings_filtered.xlsx": {
+      "parsedRows": 494,
+      "dates": [
+        "2024-05-17"
+      ],
+      "minimumPositiveTimestampGapSeconds": 0.098333,
+      "gapsBelowOneSecond": 472,
+      "pathExamples": [
+        "Droppings/Fold1/2024-05-17_10_07_27.838800.png",
+        "Droppings/Fold4/2024-05-17_10_07_27.938900.png",
+        "Droppings/Fold4/2024-05-17_10_07_28.039000.png"
+      ]
+    }
+  },
+  "croppedArchiveIndexOnly": {
+    "publicFileId": "1871786101717",
+    "rangeBytes": 2000000,
+    "entries": 12660,
+    "hasTimestampNames": false,
+    "foldNames": [
+      "fold1",
+      "fold2",
+      "fold3",
+      "fold4",
+      "fold5"
+    ],
+    "note": "Only a public HTTP range containing the ZIP central directory was retrieved. Full cropped archive not downloaded or CRC-verified. Fold folders are not assumed to be independent capture sessions or physical panels."
+  },
+  "conclusion": "Metadata confirms rapid sequence acquisition and limited collection dates. A verified crosswalk from numeric model-release crops to original timestamp/flight IDs was not recovered. Similarity components reduce detected overlap, but do not establish temporal/configuration/site independence. No voltage/energy variable is used to select or validate stain area."
+}

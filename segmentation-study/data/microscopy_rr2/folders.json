@@ -1,0 +1,33 @@
+[
+  {
+    "id": "23e644ab-b6de-4a41-a513-bc0b35f294e1",
+    "name": "Data Tables in MS Word",
+    "parent_id": "31e17954-f76b-4a2c-93ea-3dc5e9f559c7",
+    "created_date": "2023-05-24T00:32:40.203"
+  },
+  {
+    "id": "36f0aec2-7384-4192-a50c-8d6f17f349c9",
+    "name": "GreS_A",
+    "description": "Use this macro to generate the Summary1_8_default_dark dataset found in the Tables folder. It uses the Set Measurements and Summary features in ImageJ.",
+    "parent_id": "de88844e-47ec-43d1-8488-8399b26e6f04",
+    "created_date": "2023-05-30T19:17:20.767"
+  },
+  {
+    "id": "de88844e-47ec-43d1-8488-8399b26e6f04",
+    "name": "ImageJ Methods",
+    "description": "This folder contains some of the ImageJ macros used by the ImageJ RR2 study. ImageJ_methods_smestad.pdf compares the various methods to an arbitrary reference method.",
+    "created_date": "2023-03-07T03:29:37.41"
+  },
+  {
+    "id": "78cb37af-c7da-4949-ab83-d0471327ae60",
+    "name": "Micrographs RR2",
+    "description": "This folder contains the eight micrographs (3.156 pixels/\u03bcm). Micrograph 01: Alice Springs, Australia; 02: Doha, Qatar; 03: Riverside, USA; 04: Adrar, Algeria; 05: Atacama Desert, Chile; 06: Amman, Jordan; 07: Calhau, Cape Verde; 08: Ben Guerir, Morocco.",
+    "created_date": "2023-03-07T02:38:10.156"
+  },
+  {
+    "id": "31e17954-f76b-4a2c-93ea-3dc5e9f559c7",
+    "name": "Tables RR2",
+    "description": "01_A is the ImageJ results for every operator (11) for micrograph 01 for the automatic (A) setting. RR Tables_A is a combination of all the files for all 8 micrographs. Coeff_variation is the coefficient of variation (CV); results for the indicated micrograph number are given in each row for all parameters.",
+    "created_date": "2023-03-07T02:41:54.743"
+  }
+]

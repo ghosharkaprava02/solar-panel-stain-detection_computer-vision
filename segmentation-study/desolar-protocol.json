@@ -1,0 +1,43 @@
+{
+  "registered": "2026-12-13",
+  "stage": "Independent-source UAV coverage extension; registered before De-Solar model predictions or fitting",
+  "source": "UARK-AICV/SolarFormerPlusPlus, commit 96b6980f44d1875f65ff70d25c98e770e11b2148; official public solarPV.zip SHA256 9713789620249a44ce915e2471b5089e9d91ec343a77173227332bbd1cd70be2",
+  "labels": "Use type-specific author masks, not duplicated Multi_Model copies. Dirt/Droppings/Branch: class1 panel, class2 obstruction; Leaves/Paper: class0 panel, class1 obstruction; 255 ignored. Positive target is visible cleaning obstruction, with dirt/droppings metrics separately reported. All label remapping is scripted; no new human annotation.",
+  "geometry": "Author-ROI-assisted benchmark. Derive the largest centred, approximately aspect-preserving rectangle with no 255 pixels from the published validity mask; use exact native stain pixels / all pixels in that crop. This selects a fully labelled panel region, not an automatic panel detector. Preserve native crop coordinates, retained area and retained stain proportions. It can exclude edge deposits. An earlier uncompleted draft used a slow global maximum rectangle search; no De-Solar inference or training occurred before this validity-only implementation revision.",
+  "split": "Keep original type-specific publisher test frames. Exact decoded crops or same-category phash hamming<=8 with normalized 32x64 obstruction mask IoU>=0.85 form transitive similarity groups. Exclude training members of test-related groups. Split remaining whole groups into train/validation with seed13026 and target20% validation by category. Grouping is approximate, not verified original flight, physical-panel or installation independence.",
+  "models": [
+    "unet_resnet34",
+    "segformer_b0"
+  ],
+  "objectives": [
+    "bce_dice",
+    "bce_dice_area"
+  ],
+  "seed": 42,
+  "epochs": 6,
+  "frozenEncoderEpochs": 2,
+  "inputSize": 192,
+  "batchSize": 8,
+  "initialization": "Copy the original architecture's source-trained checkpoint into a new run; no original artifact is overwritten. All target-data choices use new validation only. ImageNet pretraining and prior source benchmark history remain disclosed.",
+  "auxiliaryTraining": "Only SoilingNet train121 original pairs plus the49 original source-camera candidates from the old training dates, preserving all previous val/test boundaries. No generated variants or weak all-zero image-class masks are used in this new fit.",
+  "loss": "bce_dice =0.5 BCE+0.5 soft Dice. Area-aware ablation adds1.0 times per-image absolute difference between soft predicted foreground fraction and training-mask fraction. Report both objectives, including failures. Area fidelity alone is insufficient without overlap.",
+  "optimization": "AdamW lr0.0001, weight_decay0.0001; gradient norm clip1. First two epochs encoder frozen and encoder batchnorm in eval mode; remaining four full fine tuning. Same fixed seed/loading schedule for corresponding objective runs. No test-driven extra epochs.",
+  "augmentation": "Training-only jointly transformed horizontal/vertical flips and right-angle rotation; RGB brightness0.9..1.1. Native val/test images unchanged apart from deterministic 192 model input resize. Exact native masks used for all metrics.",
+  "thresholds": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "selection": "Primary: lowest category-macro validation coverage MAE among checkpoint/threshold candidates with category-macro validation Dice>=0.60 and at least the original raw U-Net validation Dice minus0.02. Tie: higher Dice, threshold nearer0.5, deterministic candidate order. Finish every candidate's validation selection before test scoring. If no eligible candidate, preserve research failures and do not activate a new default.",
+  "defaultPromotionGuards": "At least15% lower category-macro target-validation coverage MAE versus the original complete Balanced pipeline; target overlap selection guard; old source-validation Dice>=baseline-0.03 and coverage MAE<=baseline+0.5pp; publisher class-validation balanced accuracy>=baseline-0.01. Decide using validation only. Otherwise preserve the default. A target-specific UAV research profile can be made explicitly optional if it passes target validation; never claim it passes the failed global guards.",
+  "evaluation": "After validation lock: report previous complete Balanced, original raw models and all four fine-tuned systems on the same native target test crops. Report image- and category-macro Dice/IoU, coverage MAE/bias/p90, dirty-only and clean results, per-category counts, number of similarity components and cluster bootstrap intervals when at least10 test groups exist. Bootstrap whole components, not individual near-duplicate frames. Retain per-image results. No independence claim across sites.",
+  "scope": "Real UAV panel-crop benchmark with existing author obstruction masks. Selected panels, cropped framing, source collection and repeated obstruction configurations limit transfer. No guarantee on arbitrary user photographs, physical square metres, power loss or an economically optimal cleaning threshold.",
+  "rights": "Public download for local academic analysis with attribution. No explicit source-data redistribution licence identified; do not include original De-Solar images/masks in public bundles.",
+  "groupBalancedSampling": "Before any target inference: one randomly selected member from every target training similarity component per epoch, plus each of the170 auxiliary training pairs once. All1180 retained target training frames remain eligible across epochs; no test/validation member is sampled. This prevents correlated sequences dominating fitting.",
+  "primaryMetricWeighting": "Equal category weight, then equal similarity-component weight within category. Retain ordinary frame-weighted results separately. Selection and target guards use the group-balanced category-macro values.",
+  "uncertainty": "Stratified component bootstrap of the primary category-macro group-balanced area error, only if at least10 total components and at least3 per category; otherwise report no interval. Components are approximate, not verified independent physical configurations.",
+  "ineligibleFallback": "For a failed candidate retain the validation checkpoint/threshold with highest category-macro Dice, then lowest MAE, for descriptive failure analysis only. Never activate an ineligible candidate."
+}

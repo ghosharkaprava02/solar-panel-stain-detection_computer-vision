@@ -1,0 +1,273 @@
+{
+  "model": "unet_resnet34",
+  "validationDice": 0.7347336402642276,
+  "threshold": 0.4,
+  "trainingSeconds": 1269.3308954238892,
+  "parameters": 24436369,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.4819552362896502,
+      "valDice": 0.5313999919672346,
+      "valIoU": 0.41463407285627346,
+      "valCropCoverageMAE_PP": 2.3063910904266733
+    },
+    {
+      "epoch": 2,
+      "loss": 0.30879286699928343,
+      "valDice": 0.6529756664786374,
+      "valIoU": 0.5066610332561534,
+      "valCropCoverageMAE_PP": 1.8221004817145954
+    },
+    {
+      "epoch": 3,
+      "loss": 0.2151574127492495,
+      "valDice": 0.6245917495965471,
+      "valIoU": 0.4962443392302429,
+      "valCropCoverageMAE_PP": 1.7173425840853862
+    },
+    {
+      "epoch": 4,
+      "loss": 0.15326525771524757,
+      "valDice": 0.7332373361580411,
+      "valIoU": 0.6022308324616343,
+      "valCropCoverageMAE_PP": 0.9685812174241583
+    },
+    {
+      "epoch": 5,
+      "loss": 0.12830982138984837,
+      "valDice": 0.7104027520568607,
+      "valIoU": 0.578017446525984,
+      "valCropCoverageMAE_PP": 1.3708687177461591
+    },
+    {
+      "epoch": 6,
+      "loss": 0.11609538260381669,
+      "valDice": 0.7301061930719126,
+      "valIoU": 0.5949403165856386,
+      "valCropCoverageMAE_PP": 0.9642878609639443
+    }
+  ],
+  "test": {
+    "meanDice": 0.8392957398188814,
+    "meanIoU": 0.743287007748547,
+    "cropCoverageMAE_PP": 0.7078313684071934,
+    "pixelPrecision": 0.9504493810412074,
+    "pixelRecall": 0.9307361463989771,
+    "cleanSpecificity": null,
+    "cleanSpecificityReason": "No verified clean source photos in this pilot.",
+    "perImage": [
+      {
+        "id": "efee77326eb5c680f4",
+        "dice": 0.9229475100942126,
+        "iou": 0.8569197125898157,
+        "predictedCropCoveragePct": 17.990022239586466,
+        "referenceCropCoveragePct": 17.737572879725914,
+        "coverageErrorPP": 0.2524493598605515,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "9dba6cd91cf43a3922",
+        "dice": 0.9445196211096076,
+        "iou": 0.8948717948717949,
+        "predictedCropCoveragePct": 29.27210434573541,
+        "referenceCropCoveragePct": 28.47268137284366,
+        "coverageErrorPP": 0.7994229728917501,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "7d06a8a5c7dad2eaae",
+        "dice": 0.8927291886195996,
+        "iou": 0.8062428625808907,
+        "predictedCropCoveragePct": 13.998918074172026,
+        "referenceCropCoveragePct": 14.521848891026027,
+        "coverageErrorPP": 0.5229308168540003,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "1da016b760a15a514f",
+        "dice": 0.9078479628110473,
+        "iou": 0.8312468703054582,
+        "predictedCropCoveragePct": 10.78920478451644,
+        "referenceCropCoveragePct": 11.191921620484463,
+        "coverageErrorPP": 0.40271683596802416,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "b90f44a6137137380e",
+        "dice": 0.928395061728395,
+        "iou": 0.8663594470046083,
+        "predictedCropCoveragePct": 4.670313157420208,
+        "referenceCropCoveragePct": 5.0670192943439325,
+        "coverageErrorPP": 0.3967061369237246,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "02858b7af79adf6b4c",
+        "dice": 0.9217619986850756,
+        "iou": 0.8548780487804878,
+        "predictedCropCoveragePct": 4.423874496603955,
+        "referenceCropCoveragePct": 4.7183987497745985,
+        "coverageErrorPP": 0.2945242531706437,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "b6cd52e2e075139871",
+        "dice": 0.9833615872417907,
+        "iou": 0.9672677865612648,
+        "predictedCropCoveragePct": 47.57468293562541,
+        "referenceCropCoveragePct": 48.1577207429224,
+        "coverageErrorPP": 0.5830378072969877,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "0784587177b94def72",
+        "dice": 0.9701412861667675,
+        "iou": 0.9420139608818854,
+        "predictedCropCoveragePct": 83.30828875398208,
+        "referenceCropCoveragePct": 85.58634369177135,
+        "coverageErrorPP": 2.2780549377892645,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "3f31ba0e15827b01c5",
+        "dice": 0.9490973660846405,
+        "iou": 0.9031258800337933,
+        "predictedCropCoveragePct": 59.49389914047004,
+        "referenceCropCoveragePct": 62.36701328364489,
+        "coverageErrorPP": 2.8731141431748486,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "ae34ce8936df1e8d59",
+        "dice": 0.9509746012994684,
+        "iou": 0.9065315315315315,
+        "predictedCropCoveragePct": 40.50009016048566,
+        "referenceCropCoveragePct": 40.90881769549799,
+        "coverageErrorPP": 0.40872753501232095,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "cffa24928f05a9a567",
+        "dice": 0.5116279069767442,
+        "iou": 0.34375,
+        "predictedCropCoveragePct": 0.15026747610747132,
+        "referenceCropCoveragePct": 0.36665264170223,
+        "coverageErrorPP": 0.21638516559475868,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": false
+      },
+      {
+        "id": "442596104b017c9d18",
+        "dice": 0.784180790960452,
+        "iou": 0.6449814126394052,
+        "predictedCropCoveragePct": 5.012923002945242,
+        "referenceCropCoveragePct": 5.626014305463725,
+        "coverageErrorPP": 0.6130913025184828,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "939c795b7ce200e369",
+        "dice": 0.7868403015764222,
+        "iou": 0.6485875706214689,
+        "predictedCropCoveragePct": 4.688345254553104,
+        "referenceCropCoveragePct": 4.081264651078921,
+        "coverageErrorPP": 0.6070806034741839,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "f8f5d1d50096ce93ac",
+        "dice": 0.8511927300265051,
+        "iou": 0.7409360580092288,
+        "predictedCropCoveragePct": 7.284967241690208,
+        "referenceCropCoveragePct": 8.58928893430306,
+        "coverageErrorPP": 1.3043216926128505,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "e20d3daca40231ecfe",
+        "dice": 0.7824074074074074,
+        "iou": 0.6425855513307985,
+        "predictedCropCoveragePct": 1.1660756145939772,
+        "referenceCropCoveragePct": 1.4305463725431269,
+        "coverageErrorPP": 0.2644707579491496,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "7acbd766097c47b5c0",
+        "dice": 0.8423772609819121,
+        "iou": 0.7276785714285714,
+        "predictedCropCoveragePct": 6.479533569754162,
+        "referenceCropCoveragePct": 5.151169080964116,
+        "coverageErrorPP": 1.3283644887900459,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "3e00e3971d44dbef73",
+        "dice": 0.8548504741064916,
+        "iou": 0.7464968152866241,
+        "predictedCropCoveragePct": 4.399831700426759,
+        "referenceCropCoveragePct": 3.8408366893069665,
+        "coverageErrorPP": 0.5589950111197929,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "07b0ec3cc9fb32bf96",
+        "dice": 0.7244094488188977,
+        "iou": 0.5679012345679012,
+        "predictedCropCoveragePct": 1.3103323916571497,
+        "referenceCropCoveragePct": 1.7431027228466671,
+        "coverageErrorPP": 0.43277033118951735,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      },
+      {
+        "id": "5135965079d3ccc416",
+        "dice": 0.5578947368421052,
+        "iou": 0.38686131386861317,
+        "predictedCropCoveragePct": 0.34260984552503454,
+        "referenceCropCoveragePct": 0.7994229728917474,
+        "coverageErrorPP": 0.45681312736671287,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": false
+      },
+      {
+        "id": "89183e80e06513acec",
+        "dice": 0.6229508196721312,
+        "iou": 0.4523809523809524,
+        "predictedCropCoveragePct": 0.11420328184167819,
+        "referenceCropCoveragePct": 0.2524493598605518,
+        "coverageErrorPP": 0.13824607801887356,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": false
+      },
+      {
+        "id": "dcf0bc372315e033f0",
+        "dice": 0.9347024749868352,
+        "iou": 0.8774097874443895,
+        "predictedCropCoveragePct": 11.480435174610808,
+        "referenceCropCoveragePct": 11.348199795636232,
+        "coverageErrorPP": 0.13223537897457532,
+        "stainedReference": true,
+        "stainedPredictionAtHalfPercent": true
+      }
+    ]
+  },
+  "batchInferenceMsPerImage": 77.88726261683873
+}

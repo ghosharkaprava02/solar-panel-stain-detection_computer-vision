@@ -1,0 +1,342 @@
+{
+  "splitFingerprint": "79fcbbef5e180ef88fd8bd6ba901003a66d8a1ef3df87109fa8e896674f608d1",
+  "crossSplitExactDecodedSourceImages": [],
+  "crossSplitExactMaskGroups": 0,
+  "crossSplitSourcePhashCandidates": [
+    {
+      "a": "e1ae9f41201db5f3f7",
+      "b": "cffa24928f05a9a567",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e1ae9f41201db5f3f7",
+      "b": "442596104b017c9d18",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e1ae9f41201db5f3f7",
+      "b": "e20d3daca40231ecfe",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e1ae9f41201db5f3f7",
+      "b": "b7976f4c6bbb5b3089",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e1ae9f41201db5f3f7",
+      "b": "5135965079d3ccc416",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e1ae9f41201db5f3f7",
+      "b": "89183e80e06513acec",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "3ea8a59ca2203f5e30",
+      "b": "cffa24928f05a9a567",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "3ea8a59ca2203f5e30",
+      "b": "442596104b017c9d18",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "3ea8a59ca2203f5e30",
+      "b": "e20d3daca40231ecfe",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "3ea8a59ca2203f5e30",
+      "b": "b7976f4c6bbb5b3089",
+      "splits": [
+        "train",
+        "val"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "3ea8a59ca2203f5e30",
+      "b": "5135965079d3ccc416",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "3ea8a59ca2203f5e30",
+      "b": "89183e80e06513acec",
+      "splits": [
+        "train",
+        "test"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "cffa24928f05a9a567",
+      "b": "2b73b83be212fdc508",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "cffa24928f05a9a567",
+      "b": "522dd44f1521c657d2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "cffa24928f05a9a567",
+      "b": "313745cea42cdda1b2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "cffa24928f05a9a567",
+      "b": "8fd69b86696352bb5f",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "b7976f4c6bbb5b3089",
+      "splits": [
+        "test",
+        "val"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "30f3e51897d0c21ff0",
+      "splits": [
+        "test",
+        "val"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "a88ac0262d401778fa",
+      "splits": [
+        "test",
+        "val"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "e3db88c01cf1322120",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "02ec9716169bf1c18e",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "522dd44f1521c657d2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "e20d3daca40231ecfe",
+      "b": "313745cea42cdda1b2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "5135965079d3ccc416",
+      "splits": [
+        "val",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "89183e80e06513acec",
+      "splits": [
+        "val",
+        "test"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "9ceaac5b736b5bfb14",
+      "splits": [
+        "val",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "e3db88c01cf1322120",
+      "splits": [
+        "val",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "02ec9716169bf1c18e",
+      "splits": [
+        "val",
+        "train"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "522dd44f1521c657d2",
+      "splits": [
+        "val",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "b7976f4c6bbb5b3089",
+      "b": "313745cea42cdda1b2",
+      "splits": [
+        "val",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "5135965079d3ccc416",
+      "b": "30f3e51897d0c21ff0",
+      "splits": [
+        "test",
+        "val"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "5135965079d3ccc416",
+      "b": "a88ac0262d401778fa",
+      "splits": [
+        "test",
+        "val"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "5135965079d3ccc416",
+      "b": "522dd44f1521c657d2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "5135965079d3ccc416",
+      "b": "313745cea42cdda1b2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    },
+    {
+      "a": "89183e80e06513acec",
+      "b": "522dd44f1521c657d2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 2
+    },
+    {
+      "a": "89183e80e06513acec",
+      "b": "313745cea42cdda1b2",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 0
+    },
+    {
+      "a": "89183e80e06513acec",
+      "b": "8fd69b86696352bb5f",
+      "splits": [
+        "test",
+        "train"
+      ],
+      "hamming63": 4
+    }
+  ],
+  "externalDecodedImageMatchesToSourceSubset": [],
+  "limits": "63-bit DCT similarity flags require interpretation; homogeneous panels can look similar. Same physical-panel identity may span capture days. This split tests held-out dates/pattern families, not established unseen-site or unseen-panel generalization."
+}

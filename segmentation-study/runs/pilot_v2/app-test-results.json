@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": [
+    "four-model metrics served",
+    "example prediction and supplied reference",
+    "binary output coverage equals JSON percentage",
+    "example agrees with benchmark within 0.02 percentage points",
+    "blank uncropped frame abstains without a percentage",
+    "cross-origin browser requests rejected"
+  ],
+  "exampleId": "442596104b017c9d18",
+  "predictedCropCoveragePct": 5.012923002945242,
+  "referenceCropCoveragePct": 5.626014305463725,
+  "benchmarkCoverageDifferencePP": 0.0
+}

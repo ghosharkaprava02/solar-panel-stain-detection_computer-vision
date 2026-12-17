@@ -1,0 +1,100 @@
+[
+  {
+    "left": "ROI_13",
+    "right": "ROI_57",
+    "distance": 4,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_13",
+    "right": "ROI_59",
+    "distance": 4,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_57",
+    "right": "ROI_59",
+    "distance": 4,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_11",
+    "right": "ROI_85",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_13",
+    "right": "ROI_75",
+    "distance": 6,
+    "acrossOriginalSplits": true,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_14",
+    "right": "ROI_90",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_22",
+    "right": "ROI_62",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_36",
+    "right": "ROI_38",
+    "distance": 6,
+    "acrossOriginalSplits": true,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_48",
+    "right": "ROI_90",
+    "distance": 6,
+    "acrossOriginalSplits": true,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_6",
+    "right": "ROI_63",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_73",
+    "right": "ROI_75",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_8",
+    "right": "ROI_24",
+    "distance": 6,
+    "acrossOriginalSplits": true,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_84",
+    "right": "ROI_92",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  },
+  {
+    "left": "ROI_87",
+    "right": "ROI_89",
+    "distance": 6,
+    "acrossOriginalSplits": false,
+    "status": "candidate_only_requires_visual_review"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "unet_resnet34": {
+    "policyThresholdPct": 10.0,
+    "tp": 9,
+    "tn": 12,
+    "fp": 0,
+    "fn": 0,
+    "agreement": 1.0,
+    "interpretation": "Agreement with a stated crop-coverage rule, not accuracy against real cleaning decisions."
+  },
+  "segformer_b0": {
+    "policyThresholdPct": 10.0,
+    "tp": 9,
+    "tn": 12,
+    "fp": 0,
+    "fn": 0,
+    "agreement": 1.0,
+    "interpretation": "Agreement with a stated crop-coverage rule, not accuracy against real cleaning decisions."
+  },
+  "upernet_convnextv2_atto": {
+    "policyThresholdPct": 10.0,
+    "tp": 9,
+    "tn": 12,
+    "fp": 0,
+    "fn": 0,
+    "agreement": 1.0,
+    "interpretation": "Agreement with a stated crop-coverage rule, not accuracy against real cleaning decisions."
+  },
+  "upernet_mobilenetv4": {
+    "policyThresholdPct": 10.0,
+    "tp": 9,
+    "tn": 12,
+    "fp": 0,
+    "fn": 0,
+    "agreement": 1.0,
+    "interpretation": "Agreement with a stated crop-coverage rule, not accuracy against real cleaning decisions."
+  }
+}

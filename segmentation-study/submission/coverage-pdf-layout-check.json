@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "pages": [
+    {
+      "page": 1,
+      "words": 300,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 2,
+      "words": 312,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 3,
+      "words": 202,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 4,
+      "words": 290,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 5,
+      "words": 289,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 6,
+      "words": 318,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 7,
+      "words": 339,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    },
+    {
+      "page": 8,
+      "words": 116,
+      "minX": 72.0,
+      "maxX": 540.0,
+      "bottom": 755.7265624
+    }
+  ],
+  "visualReview": "All eight rendered pages inspected; figures, tables, margins, numbering and section breaks checked."
+}

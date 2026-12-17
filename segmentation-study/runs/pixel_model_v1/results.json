@@ -1,0 +1,1546 @@
+{
+  "status": "complete",
+  "accepted": false,
+  "selection": {
+    "photometricWeight": 0.0,
+    "threshold": 0.4,
+    "reason": "No candidate passed the declared validation guards."
+  },
+  "validation": [
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.25,
+      "validationDice": 0.3339231757533754,
+      "validationCoverageMAE_PP": 17.152817729844838,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.35,
+      "validationDice": 0.403018018914413,
+      "validationCoverageMAE_PP": 10.32337560858328,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.4,
+      "validationDice": 0.43279114324116114,
+      "validationCoverageMAE_PP": 8.173692028954395,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.5,
+      "validationDice": 0.4879145386432156,
+      "validationCoverageMAE_PP": 5.0335311139542664,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.6,
+      "validationDice": 0.5330432558232112,
+      "validationCoverageMAE_PP": 3.217441331283972,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.7,
+      "validationDice": 0.5746462419233651,
+      "validationCoverageMAE_PP": 2.113190049717068,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 1.0,
+      "threshold": 0.8,
+      "validationDice": 0.6093422233816269,
+      "validationCoverageMAE_PP": 1.349831271091114,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.25,
+      "validationDice": 0.7078560568842259,
+      "validationCoverageMAE_PP": 1.105539288504968,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.35,
+      "validationDice": 0.7268380094579175,
+      "validationCoverageMAE_PP": 0.787830910449171,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.4,
+      "validationDice": 0.7294133643773878,
+      "validationCoverageMAE_PP": 0.7672227994401463,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.5,
+      "validationDice": 0.7356703367645746,
+      "validationCoverageMAE_PP": 0.7964176233695978,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.6,
+      "validationDice": 0.7346206119642108,
+      "validationCoverageMAE_PP": 1.1467555105230165,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.7,
+      "validationDice": 0.7257946197598653,
+      "validationCoverageMAE_PP": 1.5134081522252463,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.25,
+      "threshold": 0.8,
+      "validationDice": 0.6977499426762083,
+      "validationCoverageMAE_PP": 1.941885126954551,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.25,
+      "validationDice": 0.49109049167545793,
+      "validationCoverageMAE_PP": 5.7462282863497025,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.35,
+      "validationDice": 0.5813436453367323,
+      "validationCoverageMAE_PP": 2.5532590868889478,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.4,
+      "validationDice": 0.6256492579050658,
+      "validationCoverageMAE_PP": 1.7173425840853864,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.5,
+      "validationDice": 0.7260308268595393,
+      "validationCoverageMAE_PP": 0.783537553988958,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.6,
+      "validationDice": 0.7339656915964643,
+      "validationCoverageMAE_PP": 0.9016048566448277,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.7,
+      "validationDice": 0.7272753407507223,
+      "validationCoverageMAE_PP": 1.3472552572149856,
+      "validationBalancedAccuracy": 0.52,
+      "validationSpecificity": 0.04,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.5,
+      "threshold": 0.8,
+      "validationDice": 0.7072366701310121,
+      "validationCoverageMAE_PP": 1.8465726135378113,
+      "validationBalancedAccuracy": 0.56,
+      "validationSpecificity": 0.12,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.25,
+      "validationDice": 0.3937247172492153,
+      "validationCoverageMAE_PP": 11.45939772795576,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.35,
+      "validationDice": 0.4725794627542558,
+      "validationCoverageMAE_PP": 6.248121656548657,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.4,
+      "validationDice": 0.5073730645766229,
+      "validationCoverageMAE_PP": 4.583587356923895,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.5,
+      "validationDice": 0.567310040353562,
+      "validationCoverageMAE_PP": 2.619806112022257,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.6,
+      "validationDice": 0.6249504763158239,
+      "validationCoverageMAE_PP": 1.5116908096411616,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.7,
+      "validationDice": 0.7176828434339307,
+      "validationCoverageMAE_PP": 0.8608179702727998,
+      "validationBalancedAccuracy": 0.5,
+      "validationSpecificity": 0.0,
+      "validationRecall": 1.0,
+      "eligible": true,
+      "activationEligible": false
+    },
+    {
+      "photometricWeight": 0.75,
+      "threshold": 0.8,
+      "validationDice": 0.7150851228437481,
+      "validationCoverageMAE_PP": 1.5662164366858724,
+      "validationBalancedAccuracy": 0.56,
+      "validationSpecificity": 0.12,
+      "validationRecall": 1.0,
+      "eligible": false,
+      "activationEligible": false
+    }
+  ],
+  "protocol": {
+    "stage": "Photometric pixel classifier and hybrid candidates, registered before inspecting the new 60-image test results",
+    "reason": "Dust changes colour and local texture over broad regions. A spatial CNN trained on tiny crops may miss these regions; increasing its input size has failed source validation.",
+    "seed": 45,
+    "features": "RGB, HSV, Lab, colour differences/ratios, local means/standard deviations and image gradients, computed at max side 512 without upscaling",
+    "training": "Sample author-mask training pixels, public clean-image weak negative pixels and procedurally rendered translucent-dust pixels on low-stain source training crops. No dirty image-class label is used as a positive pixel mask.",
+    "classifier": "HistGradientBoostingClassifier, 100 iterations, learning rate .08, 15 leaves, min leaf 40, L2 2, max bins 128; no internal random-pixel validation or early stopping",
+    "candidates": [
+      "photometric",
+      "0.25 photometric + 0.75 original U-Net",
+      "0.50 photometric + 0.50 original U-Net",
+      "0.75 photometric + 0.25 original U-Net"
+    ],
+    "thresholds": [
+      0.25,
+      0.35,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "selection": "Original pixel-validation Dice must remain >= baseline minus .03, coverage MAE <= baseline plus .5 pp. Maximize existing image-validation balanced accuracy, then source validation Dice. Require balanced accuracy gain >=.05 to replace the original profile. Thresholds and blend weights use validation only.",
+    "test": "Same previously reserved improvement_v2 fresh 60-image cohort after selection; original source pixel test is a repeated paired diagnostic. No new test label/prediction chooses a candidate.",
+    "limitations": "Photometric features can confuse reflections/coloured structures with soil. Good classification does not prove real stain-area accuracy. All simulation and clean-label assumptions remain explicit."
+  },
+  "results": {
+    "baseline": {
+      "pairedSourcePixelTest": {
+        "meanDice": 0.8393014996973032,
+        "meanIoU": 0.7432986777759611,
+        "cropCoverageMAE_PP": 0.7069726971151508,
+        "pixelPrecision": 0.9504790977698635,
+        "pixelRecall": 0.9306863282352745,
+        "cleanSpecificity": null,
+        "cleanSpecificityReason": "No verified clean source photos in this pilot.",
+        "perImage": [
+          {
+            "id": "efee77326eb5c680f4",
+            "dice": 0.9231028100286051,
+            "iou": 0.8571875,
+            "predictedCropCoveragePct": 17.984011540542166,
+            "referenceCropCoveragePct": 17.737572879725914,
+            "coverageErrorPP": 0.24643866081625332,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "9dba6cd91cf43a3922",
+            "dice": 0.9445196211096076,
+            "iou": 0.8948717948717949,
+            "predictedCropCoveragePct": 29.27210434573541,
+            "referenceCropCoveragePct": 28.47268137284366,
+            "coverageErrorPP": 0.7994229728917501,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7d06a8a5c7dad2eaae",
+            "dice": 0.8931957025489783,
+            "iou": 0.8070041872858774,
+            "predictedCropCoveragePct": 14.010939472260626,
+            "referenceCropCoveragePct": 14.521848891026027,
+            "coverageErrorPP": 0.5109094187654012,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "1da016b760a15a514f",
+            "dice": 0.9078479628110473,
+            "iou": 0.8312468703054582,
+            "predictedCropCoveragePct": 10.78920478451644,
+            "referenceCropCoveragePct": 11.191921620484463,
+            "coverageErrorPP": 0.40271683596802416,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b90f44a6137137380e",
+            "dice": 0.928395061728395,
+            "iou": 0.8663594470046083,
+            "predictedCropCoveragePct": 4.670313157420208,
+            "referenceCropCoveragePct": 5.0670192943439325,
+            "coverageErrorPP": 0.3967061369237246,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "02858b7af79adf6b4c",
+            "dice": 0.9217619986850756,
+            "iou": 0.8548780487804878,
+            "predictedCropCoveragePct": 4.423874496603955,
+            "referenceCropCoveragePct": 4.7183987497745985,
+            "coverageErrorPP": 0.2945242531706437,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b6cd52e2e075139871",
+            "dice": 0.9833615872417907,
+            "iou": 0.9672677865612648,
+            "predictedCropCoveragePct": 47.57468293562541,
+            "referenceCropCoveragePct": 48.1577207429224,
+            "coverageErrorPP": 0.5830378072969877,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "0784587177b94def72",
+            "dice": 0.9701412861667675,
+            "iou": 0.9420139608818854,
+            "predictedCropCoveragePct": 83.30828875398208,
+            "referenceCropCoveragePct": 85.58634369177135,
+            "coverageErrorPP": 2.2780549377892645,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3f31ba0e15827b01c5",
+            "dice": 0.948993685872139,
+            "iou": 0.9029381394912231,
+            "predictedCropCoveragePct": 59.48187774238144,
+            "referenceCropCoveragePct": 62.36701328364489,
+            "coverageErrorPP": 2.8851355412634505,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "ae34ce8936df1e8d59",
+            "dice": 0.9508196721311475,
+            "iou": 0.90625,
+            "predictedCropCoveragePct": 40.48806876239707,
+            "referenceCropCoveragePct": 40.90881769549799,
+            "coverageErrorPP": 0.4207489331009173,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "cffa24928f05a9a567",
+            "dice": 0.5116279069767442,
+            "iou": 0.34375,
+            "predictedCropCoveragePct": 0.15026747610747132,
+            "referenceCropCoveragePct": 0.36665264170223,
+            "coverageErrorPP": 0.21638516559475868,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "442596104b017c9d18",
+            "dice": 0.784180790960452,
+            "iou": 0.6449814126394052,
+            "predictedCropCoveragePct": 5.012923002945242,
+            "referenceCropCoveragePct": 5.626014305463725,
+            "coverageErrorPP": 0.6130913025184828,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "939c795b7ce200e369",
+            "dice": 0.7860082304526749,
+            "iou": 0.6474576271186441,
+            "predictedCropCoveragePct": 4.682334555508805,
+            "referenceCropCoveragePct": 4.081264651078921,
+            "coverageErrorPP": 0.6010699044298851,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "f8f5d1d50096ce93ac",
+            "dice": 0.8516275548826646,
+            "iou": 0.7415952537903757,
+            "predictedCropCoveragePct": 7.290977940734507,
+            "referenceCropCoveragePct": 8.58928893430306,
+            "coverageErrorPP": 1.2983109935685522,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "e20d3daca40231ecfe",
+            "dice": 0.7824074074074074,
+            "iou": 0.6425855513307985,
+            "predictedCropCoveragePct": 1.1660756145939772,
+            "referenceCropCoveragePct": 1.4305463725431269,
+            "coverageErrorPP": 0.2644707579491496,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7acbd766097c47b5c0",
+            "dice": 0.8428128231644261,
+            "iou": 0.7283288650580876,
+            "predictedCropCoveragePct": 6.473522870709863,
+            "referenceCropCoveragePct": 5.151169080964116,
+            "coverageErrorPP": 1.3223537897457476,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3e00e3971d44dbef73",
+            "dice": 0.8548504741064916,
+            "iou": 0.7464968152866241,
+            "predictedCropCoveragePct": 4.399831700426759,
+            "referenceCropCoveragePct": 3.8408366893069665,
+            "coverageErrorPP": 0.5589950111197929,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "07b0ec3cc9fb32bf96",
+            "dice": 0.7244094488188977,
+            "iou": 0.5679012345679012,
+            "predictedCropCoveragePct": 1.3103323916571497,
+            "referenceCropCoveragePct": 1.7431027228466671,
+            "coverageErrorPP": 0.43277033118951735,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "5135965079d3ccc416",
+            "dice": 0.5578947368421052,
+            "iou": 0.38686131386861317,
+            "predictedCropCoveragePct": 0.34260984552503454,
+            "referenceCropCoveragePct": 0.7994229728917474,
+            "coverageErrorPP": 0.45681312736671287,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "89183e80e06513acec",
+            "dice": 0.6229508196721312,
+            "iou": 0.4523809523809524,
+            "predictedCropCoveragePct": 0.11420328184167819,
+            "referenceCropCoveragePct": 0.2524493598605518,
+            "coverageErrorPP": 0.13824607801887356,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "dcf0bc372315e033f0",
+            "dice": 0.9344219120358177,
+            "iou": 0.8769154720711814,
+            "predictedCropCoveragePct": 11.474424475566508,
+            "referenceCropCoveragePct": 11.348199795636232,
+            "coverageErrorPP": 0.12622467993027575,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          }
+        ]
+      },
+      "freshImageTest": {
+        "n": 60,
+        "tp": 30,
+        "tn": 0,
+        "fp": 30,
+        "fn": 0,
+        "balancedAccuracy": 0.5,
+        "accuracy": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "precision": 0.5,
+        "f1": 0.6666666666666666,
+        "ROC_AUC": 0.61,
+        "perImage": [
+          {
+            "source": "test/city_0048_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.770085685483871,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0693_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5327949523925781,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0647_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2308377736175115,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0571_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5460544162326388,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0555_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.40429176210732987,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0335_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6765765668282548,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0520_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.37096316315406974,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0269_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5874404907226562,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0415_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.542375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0012_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.38523267663043476,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0839_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5811119079589844,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0007_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.1662155062134503,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0171_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5845065646701388,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0640_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.352294921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0806_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.3985934787326389,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0419_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5718955993652344,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0815_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2791333358253589,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0045_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.8685347285583942,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0518_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.224273681640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0422_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7030074074074074,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0499_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6409810384114584,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0579_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6015853881835938,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0184_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.400543212890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0440_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.8346366882324219,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0165_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.3278910319010417,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0162_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.4327596568302387,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0843_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.591156005859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0052_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6906941731770834,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0398_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.3156896357913669,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0444_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6190890762463344,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1414_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6360705329777495,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0116_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.820465087890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1178_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7865091959635416,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0132_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.27307291666666667,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0042_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7950668334960938,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1267_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5988922119140625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1396_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.31494621738872053,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1155_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6839145187043796,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1009_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.34572652187213215,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1163_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7015889485677084,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1378_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8097365359042553,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1309_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.1692724609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0921_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5908870341614907,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0953_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6593200146627566,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0969_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8315340909090909,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0112_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8849639892578125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1107_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3109130859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0125_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.553558349609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0079_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6654256184895834,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1332_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.108709716796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1392_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6738293333333333,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1420_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.44441348565059907,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1139_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.41709584497206703,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1421_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7247981270956094,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1234_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6670074462890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1211_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5373874240451388,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0128_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3054320931085044,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0077_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6932627360026041,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0064_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8670397458628841,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1048_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.38942141374538747,
+            "predictedDirty": true
+          }
+        ]
+      }
+    },
+    "selected": {
+      "pairedSourcePixelTest": {
+        "meanDice": 0.8393014996973032,
+        "meanIoU": 0.7432986777759611,
+        "cropCoverageMAE_PP": 0.7069726971151508,
+        "pixelPrecision": 0.9504790977698635,
+        "pixelRecall": 0.9306863282352745,
+        "cleanSpecificity": null,
+        "cleanSpecificityReason": "No verified clean source photos in this pilot.",
+        "perImage": [
+          {
+            "id": "efee77326eb5c680f4",
+            "dice": 0.9231028100286051,
+            "iou": 0.8571875,
+            "predictedCropCoveragePct": 17.984011540542166,
+            "referenceCropCoveragePct": 17.737572879725914,
+            "coverageErrorPP": 0.24643866081625332,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "9dba6cd91cf43a3922",
+            "dice": 0.9445196211096076,
+            "iou": 0.8948717948717949,
+            "predictedCropCoveragePct": 29.27210434573541,
+            "referenceCropCoveragePct": 28.47268137284366,
+            "coverageErrorPP": 0.7994229728917501,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7d06a8a5c7dad2eaae",
+            "dice": 0.8931957025489783,
+            "iou": 0.8070041872858774,
+            "predictedCropCoveragePct": 14.010939472260626,
+            "referenceCropCoveragePct": 14.521848891026027,
+            "coverageErrorPP": 0.5109094187654012,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "1da016b760a15a514f",
+            "dice": 0.9078479628110473,
+            "iou": 0.8312468703054582,
+            "predictedCropCoveragePct": 10.78920478451644,
+            "referenceCropCoveragePct": 11.191921620484463,
+            "coverageErrorPP": 0.40271683596802416,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b90f44a6137137380e",
+            "dice": 0.928395061728395,
+            "iou": 0.8663594470046083,
+            "predictedCropCoveragePct": 4.670313157420208,
+            "referenceCropCoveragePct": 5.0670192943439325,
+            "coverageErrorPP": 0.3967061369237246,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "02858b7af79adf6b4c",
+            "dice": 0.9217619986850756,
+            "iou": 0.8548780487804878,
+            "predictedCropCoveragePct": 4.423874496603955,
+            "referenceCropCoveragePct": 4.7183987497745985,
+            "coverageErrorPP": 0.2945242531706437,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "b6cd52e2e075139871",
+            "dice": 0.9833615872417907,
+            "iou": 0.9672677865612648,
+            "predictedCropCoveragePct": 47.57468293562541,
+            "referenceCropCoveragePct": 48.1577207429224,
+            "coverageErrorPP": 0.5830378072969877,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "0784587177b94def72",
+            "dice": 0.9701412861667675,
+            "iou": 0.9420139608818854,
+            "predictedCropCoveragePct": 83.30828875398208,
+            "referenceCropCoveragePct": 85.58634369177135,
+            "coverageErrorPP": 2.2780549377892645,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3f31ba0e15827b01c5",
+            "dice": 0.948993685872139,
+            "iou": 0.9029381394912231,
+            "predictedCropCoveragePct": 59.48187774238144,
+            "referenceCropCoveragePct": 62.36701328364489,
+            "coverageErrorPP": 2.8851355412634505,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "ae34ce8936df1e8d59",
+            "dice": 0.9508196721311475,
+            "iou": 0.90625,
+            "predictedCropCoveragePct": 40.48806876239707,
+            "referenceCropCoveragePct": 40.90881769549799,
+            "coverageErrorPP": 0.4207489331009173,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "cffa24928f05a9a567",
+            "dice": 0.5116279069767442,
+            "iou": 0.34375,
+            "predictedCropCoveragePct": 0.15026747610747132,
+            "referenceCropCoveragePct": 0.36665264170223,
+            "coverageErrorPP": 0.21638516559475868,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "442596104b017c9d18",
+            "dice": 0.784180790960452,
+            "iou": 0.6449814126394052,
+            "predictedCropCoveragePct": 5.012923002945242,
+            "referenceCropCoveragePct": 5.626014305463725,
+            "coverageErrorPP": 0.6130913025184828,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "939c795b7ce200e369",
+            "dice": 0.7860082304526749,
+            "iou": 0.6474576271186441,
+            "predictedCropCoveragePct": 4.682334555508805,
+            "referenceCropCoveragePct": 4.081264651078921,
+            "coverageErrorPP": 0.6010699044298851,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "f8f5d1d50096ce93ac",
+            "dice": 0.8516275548826646,
+            "iou": 0.7415952537903757,
+            "predictedCropCoveragePct": 7.290977940734507,
+            "referenceCropCoveragePct": 8.58928893430306,
+            "coverageErrorPP": 1.2983109935685522,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "e20d3daca40231ecfe",
+            "dice": 0.7824074074074074,
+            "iou": 0.6425855513307985,
+            "predictedCropCoveragePct": 1.1660756145939772,
+            "referenceCropCoveragePct": 1.4305463725431269,
+            "coverageErrorPP": 0.2644707579491496,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "7acbd766097c47b5c0",
+            "dice": 0.8428128231644261,
+            "iou": 0.7283288650580876,
+            "predictedCropCoveragePct": 6.473522870709863,
+            "referenceCropCoveragePct": 5.151169080964116,
+            "coverageErrorPP": 1.3223537897457476,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "3e00e3971d44dbef73",
+            "dice": 0.8548504741064916,
+            "iou": 0.7464968152866241,
+            "predictedCropCoveragePct": 4.399831700426759,
+            "referenceCropCoveragePct": 3.8408366893069665,
+            "coverageErrorPP": 0.5589950111197929,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "07b0ec3cc9fb32bf96",
+            "dice": 0.7244094488188977,
+            "iou": 0.5679012345679012,
+            "predictedCropCoveragePct": 1.3103323916571497,
+            "referenceCropCoveragePct": 1.7431027228466671,
+            "coverageErrorPP": 0.43277033118951735,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          },
+          {
+            "id": "5135965079d3ccc416",
+            "dice": 0.5578947368421052,
+            "iou": 0.38686131386861317,
+            "predictedCropCoveragePct": 0.34260984552503454,
+            "referenceCropCoveragePct": 0.7994229728917474,
+            "coverageErrorPP": 0.45681312736671287,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "89183e80e06513acec",
+            "dice": 0.6229508196721312,
+            "iou": 0.4523809523809524,
+            "predictedCropCoveragePct": 0.11420328184167819,
+            "referenceCropCoveragePct": 0.2524493598605518,
+            "coverageErrorPP": 0.13824607801887356,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": false
+          },
+          {
+            "id": "dcf0bc372315e033f0",
+            "dice": 0.9344219120358177,
+            "iou": 0.8769154720711814,
+            "predictedCropCoveragePct": 11.474424475566508,
+            "referenceCropCoveragePct": 11.348199795636232,
+            "coverageErrorPP": 0.12622467993027575,
+            "stainedReference": true,
+            "stainedPredictionAtHalfPercent": true
+          }
+        ]
+      },
+      "freshImageTest": {
+        "n": 60,
+        "tp": 30,
+        "tn": 0,
+        "fp": 30,
+        "fn": 0,
+        "balancedAccuracy": 0.5,
+        "accuracy": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "precision": 0.5,
+        "f1": 0.6666666666666666,
+        "ROC_AUC": 0.61,
+        "perImage": [
+          {
+            "source": "test/city_0048_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.770085685483871,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0693_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5327949523925781,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0647_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2308377736175115,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0571_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5460544162326388,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0555_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.40429176210732987,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0335_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6765765668282548,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0520_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.37096316315406974,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0269_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5874404907226562,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0415_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.542375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/desert_0012_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.38523267663043476,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0839_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5811119079589844,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0007_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.1662155062134503,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0171_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5845065646701388,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0640_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.352294921875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0806_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.3985934787326389,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0419_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.5718955993652344,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0815_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.2791333358253589,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0045_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.8685347285583942,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0518_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.224273681640625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0422_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.7030074074074074,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0499_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6409810384114584,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0579_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6015853881835938,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0184_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.400543212890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0440_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.8346366882324219,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0165_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.3278910319010417,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0162_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.4327596568302387,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0843_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.591156005859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0052_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6906941731770834,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0398_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.3156896357913669,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0444_0.jpg",
+            "label": 0,
+            "predictedFrameFraction": 0.6190890762463344,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1414_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6360705329777495,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0116_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.820465087890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1178_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7865091959635416,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0132_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.27307291666666667,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/ocean_0042_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7950668334960938,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1267_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5988922119140625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1396_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.31494621738872053,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1155_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6839145187043796,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1009_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.34572652187213215,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1163_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7015889485677084,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1378_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8097365359042553,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1309_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.1692724609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0921_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5908870341614907,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0953_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6593200146627566,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0969_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8315340909090909,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0112_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8849639892578125,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1107_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3109130859375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0125_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.553558349609375,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0079_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6654256184895834,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1332_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.108709716796875,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1392_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6738293333333333,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1420_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.44441348565059907,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1139_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.41709584497206703,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1421_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.7247981270956094,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1234_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6670074462890625,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1211_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.5373874240451388,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0128_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.3054320931085044,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0077_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.6932627360026041,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_0064_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.8670397458628841,
+            "predictedDirty": true
+          },
+          {
+            "source": "test/general_1048_1.jpg",
+            "label": 1,
+            "predictedFrameFraction": 0.38942141374538747,
+            "predictedDirty": true
+          }
+        ]
+      }
+    }
+  },
+  "limits": "The 60-image test has publisher image labels, not stain masks. Original source mask test is a paired diagnostic, not a new independent real-pixel test. This does not verify stain percentages in unfamiliar photographs."
+}

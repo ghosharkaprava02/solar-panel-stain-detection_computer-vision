@@ -1,0 +1,32 @@
+{
+  "pixels": 522097,
+  "featureNames": [
+    "r",
+    "g",
+    "b",
+    "h",
+    "s",
+    "v",
+    "lab_l",
+    "lab_a",
+    "lab_b",
+    "r_minus_b",
+    "g_minus_b",
+    "r_minus_g",
+    "r_over_sum",
+    "b_over_sum",
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "gray_mean_2",
+    "gray_std_2",
+    "gray_mean_6",
+    "gray_std_6",
+    "gradient_x",
+    "gradient_y"
+  ],
+  "seconds": 46.57207751274109,
+  "sourceFingerprint": "79fcbbef5e180ef88fd8bd6ba901003a66d8a1ef3df87109fa8e896674f608d1",
+  "controlledFingerprint": "b22c04a024ab3f736ccbe0388113e1b341d84d44fe6db5cb0b42d803421a8c86",
+  "fit": "Source-mask training and controlled TRAIN pixels only; no validation/test pixel fit."
+}

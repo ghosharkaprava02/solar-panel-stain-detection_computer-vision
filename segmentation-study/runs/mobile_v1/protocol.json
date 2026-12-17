@@ -1,0 +1,36 @@
+{
+  "stage": "Single-seed low-resolution pilot, not final dissertation benchmark",
+  "epochs": 6,
+  "seed": 42,
+  "inputSize": 128,
+  "effectiveBatch": 8,
+  "splitFingerprint": "79fcbbef5e180ef88fd8bd6ba901003a66d8a1ef3df87109fa8e896674f608d1",
+  "models": {
+    "unet_resnet34": {
+      "architecture": "U-Net",
+      "encoder": "resnet34",
+      "pretraining": "ImageNet"
+    },
+    "segformer_b0": {
+      "architecture": "SegFormer",
+      "encoder": "mit_b0",
+      "pretraining": "ImageNet"
+    },
+    "upernet_convnextv2_atto": {
+      "architecture": "UPerNet",
+      "encoder": "tu-convnextv2_atto.fcmae_ft_in1k",
+      "pretraining": "FCMAE then ImageNet fine-tuning"
+    },
+    "upernet_mobilenetv4": {
+      "architecture": "UPerNet",
+      "encoder": "tu-mobilenetv4_conv_small.e2400_r224_in1k",
+      "pretraining": "ImageNet-1k, timm public 2024 MobileNetV4 checkpoint"
+    }
+  },
+  "optimizer": "AdamW lr .0003 weight_decay .0001",
+  "loss": "0.5 BCE + 0.5 soft Dice",
+  "selection": "Best validation Dice at .5; final threshold chosen using validation only",
+  "pretrainingCaution": "Backbones and pretraining differ. This compares systems, not decoder effects alone.",
+  "areaScope": "Mask fraction of the supplied cropped image. No independently annotated glass mask, metric geometry, or validated economic cleaning threshold.",
+  "dataScope": "Pilot. Source-camera subset is identified by filename and inspected appearance, not verified against original camera files. It is not the authors independent 100-image external test set."
+}

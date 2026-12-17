@@ -1,0 +1,46 @@
+{
+  "referenceFile": "C:\\Users\\ghosh\\Downloads\\Tripathi-dxt563.pdf",
+  "sha256": "ed5fc0ed1f72fdb1f05af7d63a0418b7e7f2acd40c46e869e8abff28fb5a8fde",
+  "referencePageCount": 46,
+  "use": "Cover composition and academic-structure comparison only; research content and personal declarations are not copied.",
+  "assets": {
+    "UoB_Crest_Reference.png": {
+      "sourceImage": "Im1.png",
+      "sha256": "b14afed9602b406ff27c49a9b8c4511fcaee9ae03ade0f6ad2a91875d0a2852f",
+      "size": [
+        327,
+        392
+      ]
+    },
+    "IITM_Logo.png": {
+      "sourceImage": "Im2.png",
+      "sha256": "f330950940fbbffc560554511398a8c4984d5765784ce405d987d26f5ff16b0a",
+      "size": [
+        600,
+        600
+      ]
+    }
+  },
+  "logoBoundsPDFPoints": [
+    {
+      "x0": 150.331,
+      "y0": 672.52,
+      "x1": 216.54143679999999,
+      "y1": 751.8915327999999,
+      "width": 66.2104368,
+      "height": 79.37153279999995,
+      "top": 89.99846720000005,
+      "bottom": 169.37
+    },
+    {
+      "x0": 372.15599999999995,
+      "y0": 672.52,
+      "x1": 451.52399999999994,
+      "y1": 751.888,
+      "width": 79.368,
+      "height": 79.36800000000005,
+      "top": 90.00199999999995,
+      "bottom": 169.37
+    }
+  ]
+}

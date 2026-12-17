@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "artifacts": [
+    {
+      "path": "segmentation-study/.cache/mobilenetv4/model.safetensors",
+      "sha256": "7a7102ec18f62bbfb555b6fe829bbb5af749516b84174926c29ffdfdfc03aec4",
+      "unchanged": true
+    },
+    {
+      "path": "segmentation-study/runs/pilot_v2/segformer_b0/best.pt",
+      "sha256": "2f4b3dbfda255a8b1b24f5d15c9e18541588d7073ef431cf97586e816675f717",
+      "unchanged": true
+    },
+    {
+      "path": "segmentation-study/runs/pilot_v2/unet_resnet34/best.pt",
+      "sha256": "58f90d9480493897740419e14081f7b4e15af0fa3f1f18f2e4cd595d64a7132b",
+      "unchanged": true
+    },
+    {
+      "path": "segmentation-study/runs/pilot_v2/upernet_convnextv2_atto/best.pt",
+      "sha256": "885c6d273bf480ddb9b8e255742eec66593453fbcd9c1eb22c87cb279dce1884",
+      "unchanged": true
+    },
+    {
+      "path": "segmentation-study/runs/pilot_v2/upernet_mobilenetv4/best.pt",
+      "sha256": "c60e845368cb88c8d079a8701851613f16f9ea9bf6e90454187d40bc9f371a49",
+      "unchanged": true
+    },
+    {
+      "path": "segmentation-study/runs/screening_v1/classifier.joblib",
+      "sha256": "0047a340b7a39310564f5d04627b2cd3cd5f960b1c4d4a18740553ec40c9c06e",
+      "unchanged": true
+    }
+  ]
+}

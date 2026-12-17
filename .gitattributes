@@ -1,0 +1,10 @@
+# Preserve frozen scientific source and artifact checksums across platforms.
+* -text
+*.bin binary
+*.pt binary
+*.onnx binary
+*.safetensors binary
+*.pdf binary
+*.png binary
+*.pptx binary
+*.zip binary

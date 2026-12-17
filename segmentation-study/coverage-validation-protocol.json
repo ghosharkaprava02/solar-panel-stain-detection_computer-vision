@@ -1,0 +1,130 @@
+{
+  "registered": "2026-12-11",
+  "stage": "No-new-annotation coverage validation extension",
+  "principle": "Independent references, simulated labels, image classes and prediction consistency answer different questions. None is silently substituted for another.",
+  "microscopy": {
+    "source": "https://data.mendeley.com/datasets/sss2jf7t9g/1",
+    "doi": "10.17632/sss2jf7t9g.1",
+    "images": 8,
+    "unit": "fractional particle area on real naturally soiled solar glass, measured in dark-field micrographs",
+    "reference": "Published manual-threshold expert area measurements; median per image, with operator count and full observed range. These are uncertain measurement references, not infallible pixel truth.",
+    "primaryMethod": "Fixed Otsu threshold on native grayscale, foreground brighter than background. No fitted threshold or training on these eight measurements.",
+    "secondaryMethods": [
+      "Triangle",
+      "IsoData"
+    ],
+    "metrics": [
+      "coverage absolute error in percentage points versus expert median",
+      "signed bias",
+      "agreement with observed operator range"
+    ],
+    "noClaims": [
+      "No Dice without published independent pixel masks",
+      "No drone/RGB model validation from microscopy",
+      "No model or threshold chosen using all eight reference outcomes"
+    ]
+  },
+  "controlledPhotographs": {
+    "source": "Existing pinned PVSDL publisher clean photographs: train backgrounds from publisher train, validation backgrounds from publisher val, test backgrounds from publisher test; automatic exact/perceptual filtering before rendering.",
+    "backgrounds": {
+      "train": 32,
+      "val": 8,
+      "test": 8
+    },
+    "renderSize": 256,
+    "coverageTargets": [
+      0.01,
+      0.05,
+      0.15,
+      0.4
+    ],
+    "styles": [
+      "diffuse",
+      "opaque_spots"
+    ],
+    "variantsPerCombination": 2,
+    "truth": "Exactly counted digitally added support plus weak clean-background assumption. This is semi-synthetic image-fraction validation on real photographs, not natural real-stain or physical-panel area truth.",
+    "seed": 12011,
+    "training": "Train a new histogram-gradient-boosted pixel component on sampled author-mask training pixels plus rendered real-background training pixels. No user annotation. Simulated cases and source families remain separated by background/source split.",
+    "candidates": {
+      "pixelBlendWeights": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "pixelThresholds": [
+        0.25,
+        0.4,
+        0.5,
+        0.6,
+        0.75
+      ]
+    },
+    "activation": "Improve controlled-validation coverage MAE by at least 20% relative to current Balanced, source-validation Dice >= baseline-.02, source-validation coverage MAE <= baseline+.25 pp, publisher image-validation balanced accuracy >= baseline-.01. Choose lowest controlled-validation MAE among eligible candidates; otherwise retain current model.",
+    "test": "Lock selection before evaluating controlled test backgrounds. Existing source/publisher tests are paired developmental re-evaluations with prior history, never newly independent holdouts. Do not tune on the stock-photo demo.",
+    "metrics": [
+      "foreground Dice",
+      "coverage MAE pp",
+      "signed bias pp",
+      "error by rendered coverage/style",
+      "weak-clean baseline false-positive area"
+    ],
+    "amendmentBeforeGeneration": "Use original publisher partitions rather than taking every background from publisher train, so the frozen screening head is not fitted on controlled test backgrounds. Prior image-level validation/test observation is still disclosed; generated support is not natural-stain truth.",
+    "pixelLearner": {
+      "method": "HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 64,
+      "learning_rate": 0.08,
+      "l2_regularization": 2.0,
+      "max_bins": 128,
+      "early_stopping": false,
+      "random_state": 12011,
+      "sampling": "128 per available class per author training image; 256 per available class per controlled TRAIN image; source weight 1, rendered .5, weak-clean .25; global class balancing."
+    }
+  },
+  "stability": {
+    "transforms": [
+      "identity",
+      "horizontal flip",
+      "vertical flip",
+      "180-degree rotation"
+    ],
+    "calculate": "Run complete deployed dense-plus-screening chain on each orientation, align masks back, report coverage min/max/spread and pairwise overlap with identity.",
+    "reviewRule": "Coverage spread >5 pp OR screening decision changes OR foreground IoU <.5 for a nontrivial mask OR existing dense/screening disagreement.",
+    "interpretation": "A sensitivity diagnostic, not a calibrated confidence interval or evidence of correct natural stain percentage. Stable predictions can all be wrong. It does not change the primary coverage percentage."
+  },
+  "deployment": "Preserve previous results and profiles. Activate a new dense component only if its declared validation criteria pass. Expose reliability diagnostics and evidence scopes in the website. Preserve the 9 December submission archive separately.",
+  "publishedFigureSanityCheck": {
+    "source": "https://doi.org/10.3390/electronics13244859",
+    "figure": 16,
+    "registeredBeforeInference": "2026-12-11, after inspecting figure layout but before running any model on its extracted photographs.",
+    "reference": "Use only published (a) real-photo and (b) existing ground-truth columns. Do not use author model predictions in rows (c)-(f) as truth.",
+    "extract": "Automatic long content bands and white column separators; expect six bands and seven photograph columns. First two bands form seven pairs. Align binary references to photograph size by nearest neighbour; record native raster fraction and border/threshold sensitivity. No stain mask is redrawn.",
+    "systems": [
+      "unet_resnet34",
+      "segformer_b0",
+      "upernet_convnextv2_atto",
+      "upernet_mobilenetv4",
+      "deployed_balanced",
+      "deployed_sensitive"
+    ],
+    "thresholds": "All architecture/threshold/profile choices already locked using earlier validation. No fitting, calibration, winner selection or promotion using these seven outcomes.",
+    "overlap": "Compare exact decoded and close perceptual signatures with all 84 source candidates and 1,695 included publisher images. Exclude detected duplicates from the aggregate. No claim that these checks establish unseen-site independence.",
+    "metrics": [
+      "approximate raster-reference Dice and IoU",
+      "image-fraction coverage MAE pp",
+      "signed bias pp",
+      "per-image reference-threshold/border sensitivity"
+    ],
+    "limits": "Seven author-selected published examples, not a random field sample or the complete 100-image test set. Figure reproduction/resizing can affect boundaries. Real physical soiling is described by the paper; this is a limited external diagnostic, not broad real-panel area validation or statistically independent sites."
+  },
+  "reportabilityPolicy": {
+    "version": 2,
+    "developmentHistory": "Added after the published-figure diagnostic exposed a known false-zero suppression. It is an operational abstention fix, not a new independently validated accuracy improvement.",
+    "rule": "If image screening suppresses a raw dense mask covering >=0.5%, reportableCoveragePct is null and no cleaning-threshold decision is issued. Preserve coveragePct only as the historical forced-rule mask count.",
+    "meaning": "Withholding an unsupported percentage does not correct the mask or prove accuracy on remaining cases."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "Exploratory real-clean-negative adaptation after the original 50-image diagnostic failed",
+  "revision": "adb5be58b27d58f3631496df187817380b0b75de",
+  "seed": 43,
+  "trainCleanImages": 128,
+  "validationPerClass": 25,
+  "freshTestPerClass": 50,
+  "epochs": 3,
+  "stepsPerEpoch": 128,
+  "batchPositive": 4,
+  "batchClean": 4,
+  "learningRate": 0.00003,
+  "batchNorm": "Freeze running statistics during adaptation; affine parameters remain trainable.",
+  "pixelThreshold": "Keep the selected U-Net's original validation-selected threshold, no new pixel threshold search",
+  "dirtyFrameFraction": 0.005,
+  "selection": "Among baseline and adapted checkpoints whose source validation Dice is at least baseline minus 0.05, maximize new image-validation balanced accuracy at the fixed 0.5% rule; tie by source validation Dice, then earlier checkpoint.",
+  "maskStatus": "Only existing author stain masks are pixel references. Public clean image labels supply weak all-zero stain masks during training, assuming the clean label is correct; no dirty image label becomes a positive pixel mask.",
+  "holdout": "Freeze fresh publisher test images before training, excluding the first diagnostic 50 and exact/very-close perceptual matches across cohorts. Final test never selects a checkpoint or threshold. Site independence is not verified.",
+  "nearDuplicateRule": "Exclude equal decoded RGB hashes, or 63-bit DCT distance <= 2 AND RMS difference <= 0.03 on 32x32 normalized grayscale. Homogeneous images may also be conservatively excluded.",
+  "scope": "Selected-architecture adaptation experiment, not a repeated four-model comparison or independent real pixel validation. The original external test is now diagnostic. New image-level labels cannot validate mask areas."
+}

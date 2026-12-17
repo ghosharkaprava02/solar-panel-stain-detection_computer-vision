@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-18",
+  "physicalPages": 40,
+  "changedPhysicalPages": [
+    3,
+    5,
+    6,
+    8,
+    39,
+    40
+  ],
+  "remaining34PagesPixelIdentical": true,
+  "mainResearchChaptersUnchanged": true,
+  "primarySupervisorAcceptsGitHub": "Reported by user",
+  "GitLabIncluded": false,
+  "honourCode": "Concise ownership and truthful GPT contribution statement; no claim that all outputs were personally reviewed",
+  "repositoryPublication": "Pending authenticated GitHub push"
+}

@@ -1,0 +1,9 @@
+{
+  "registeredBeforeTestScoring": true,
+  "models": ["unet_resnet34", "segformer_b0", "upernet_convnextv2_atto", "upernet_mobilenetv4"],
+  "selection": "Maximum validation Dice after validation-only threshold search. Test results cannot choose the architecture or settings.",
+  "descriptiveCoverageBinsPct": [[0,1],[1,10],[10,100.000001]],
+  "coverageBinScope": "Descriptive breakdown only, fixed before test scoring; not power-loss severity classes or model-selection criteria.",
+  "execution": "Three candidates in pilot_v2; the fourth in mobile_v1 using the identical prepared_v2 fingerprint, epoch budget, input size, optimizer and seed. Merge only after configuration checks.",
+  "scope": "2024 MobileNetV4 is a contemporary lightweight backbone, not a claim to be the newest 2026 segmentation architecture. This is a system comparison, not a decoder-only ablation."
+}

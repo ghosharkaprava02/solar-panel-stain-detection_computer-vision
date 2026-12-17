@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-13",
+  "observation": "The tool host was replaced during a call. Host wall-clock readings jumped from approximately14:30 to22:19 while both external training processes survived. Epoch elapsed times include this interruption.",
+  "interpretation": "Recorded trainingSeconds and per-epoch seconds are wall-clock elapsed values, not measured CPU utilization or a fair architecture speed benchmark. Do not compare runtime efficiency using interrupted runs.",
+  "scientificState": "No dataset split, model objective, selection threshold or held-out evaluation rule was changed because of the interruption. Original artifacts remain preserved.",
+  "additionalObservation": "An overnight host interruption from13 to14 December also affected the first SegFormer run and the restoration test wall clock. External training survived. Active compute time cannot be inferred from elapsed seconds."
+}

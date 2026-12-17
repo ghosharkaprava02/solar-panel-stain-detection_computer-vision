@@ -1,0 +1,14 @@
+{
+  "model": "unet_resnet34",
+  "seed": 42,
+  "checkpoint": "runs/soilingnet_v1/unet_resnet34_seed42/best.pt",
+  "inputSize": 192,
+  "threshold": 0.4,
+  "coverageMAE_PP": 0.7470401716820988,
+  "meanDice": 0.6016623212548446,
+  "eligible": true,
+  "epoch": 7,
+  "trainingSeconds": 887.4368665218353,
+  "historyEpochs": 12,
+  "checkpointSha256": "69feba66540dd0468ae80680c505734d5667784ce275819221b118bc5a9a08e3"
+}

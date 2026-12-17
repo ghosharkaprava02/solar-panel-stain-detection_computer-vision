@@ -1,0 +1,76 @@
+{
+  "val": {
+    "aggregate": {
+      "metrics/precision(B)": 0.44771143706464434,
+      "metrics/recall(B)": 0.3354166666666667,
+      "metrics/mAP50(B)": 0.2921421160760226,
+      "metrics/mAP50-95(B)": 0.09446719855850225,
+      "fitness": 0.09446719855850225
+    },
+    "perClass": [
+      {
+        "Class": "dust",
+        "Images": 21,
+        "Instances": 40,
+        "Box-P": 0.44438,
+        "Box-R": 0.4,
+        "Box-F1": 0.42102,
+        "mAP50": 0.30279,
+        "mAP50-95": 0.09671
+      },
+      {
+        "Class": "bird-droppings",
+        "Images": 12,
+        "Instances": 48,
+        "Box-P": 0.45105,
+        "Box-R": 0.27083,
+        "Box-F1": 0.33845,
+        "mAP50": 0.2815,
+        "mAP50-95": 0.09222
+      }
+    ],
+    "speed": {
+      "preprocess": 1.1469045738604937,
+      "inference": 66.60439095205882,
+      "loss": 0.0003500079566782171,
+      "postprocess": 4.737540910189802
+    }
+  },
+  "test": {
+    "aggregate": {
+      "metrics/precision(B)": 0.6986016583137997,
+      "metrics/recall(B)": 0.37225274725274726,
+      "metrics/mAP50(B)": 0.3953487221155473,
+      "metrics/mAP50-95(B)": 0.1668851807225013,
+      "fitness": 0.1668851807225013
+    },
+    "perClass": [
+      {
+        "Class": "dust",
+        "Images": 25,
+        "Instances": 35,
+        "Box-P": 0.67705,
+        "Box-R": 0.57143,
+        "Box-F1": 0.61977,
+        "mAP50": 0.55798,
+        "mAP50-95": 0.26052
+      },
+      {
+        "Class": "bird-droppings",
+        "Images": 14,
+        "Instances": 52,
+        "Box-P": 0.72015,
+        "Box-R": 0.17308,
+        "Box-F1": 0.27908,
+        "mAP50": 0.23272,
+        "mAP50-95": 0.07325
+      }
+    ],
+    "speed": {
+      "preprocess": 0.8813999759565506,
+      "inference": 66.69562499571059,
+      "loss": 0.00023216541324343,
+      "postprocess": 4.041378569257047
+    }
+  }
+}

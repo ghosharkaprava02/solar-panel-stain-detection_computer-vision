@@ -1,0 +1,19 @@
+\chapter{Background and Related Work}
+\section{Classification and area measurement}
+An image classifier returns a label or score for the whole photograph. Object detection usually returns a box enclosing an object. Neither representation directly specifies which panel pixels contain a deposit. A box can include clean cells between several small patches, and a dirty label contains no area information. Semantic segmentation instead assigns a foreground probability at each pixel, making a count-based estimate possible after thresholding.
+
+This distinction also determines the required supervision. Image-level clean/dirty labels can train or assess screening, but cannot establish a segmentation mask's boundaries or coverage error. Public pixel masks permit those checks without creating new student annotations. Their usefulness still depends on label definitions, image provenance and the region over which the percentage is calculated.
+
+\section{Datasets and segmentation systems}
+DeepSolarEye links panel photographs with power-loss information and studies weakly supervised soiling localisation~\cite{mehta}. Its controlled-deposition setting supports development while leaving transfer to other installations unresolved. Go et al.~\cite{go} address limited soiling-shape and panel diversity through generative augmentation. Their Translucent release provides supervision for the initial experiment. Its generated-pair count is much larger than its source-family count; treating every variant as independent would exaggerate the evidence.
+
+SoilingNet~\cite{soilingnet} supplies eight-class masks for 184 DeepSolarEye photographs. Its repository documents problems with an earlier augmentation-before-split evaluation. Here, originals and a date-based split replace those augmented partitions and reported accuracies. De-Solar, released with SolarFormer++~\cite{duran}, provides UAV photographs and obstruction masks. The present study uses that release for coverage evaluation. It does not reproduce SolarFormer++ or compare its published scores against a differently processed split.
+
+U-Net combines encoder--decoder features through skip connections~\cite{unet}; the baseline uses ResNet34. SegFormer combines hierarchical transformer features with a lightweight segmentation head~\cite{segformer}; B0 offers a compact alternative. UPerNet provides a multi-scale parsing head~\cite{upernet}, paired here with ConvNeXt V2-Atto~\cite{convnext} or MobileNetV4-Conv-Small~\cite{mobilenet}. These systems use Segmentation Models PyTorch~\cite{smp}. They are configured model-family variants, rather than exact reproductions of every original paper. Capacity and pretraining differ, so the comparison cannot isolate a decoder effect or establish a ranking independent of convergence and domain.
+
+The target is visible affected fraction. Deposit thickness, transparency, power loss and cleaning cost are separate quantities. A binary mask identifies visible support but cannot establish an economically optimal cleaning decision by itself.
+
+\section{Coverage and spatial overlap}
+A mask can predict the correct number of positive pixels in the wrong place. Conversely, a boundary error around a small deposit may produce a moderate Dice score while changing the total image fraction only slightly. Coverage error answers how far the percentage is from the supplied reference fraction. Dice and IoU answer how well the positive regions coincide. Neither metric alone establishes a reliable measurement.
+
+The model comparison consequently uses both. It also separates source-domain learning from adaptation to a different release. Good agreement on generated variants or a fixed camera does not by itself demonstrate performance on UAV photographs. The report evaluates transfer on matched target crops rather than interpreting source scores as field accuracy.

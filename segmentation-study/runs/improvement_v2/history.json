@@ -1,0 +1,152 @@
+[
+  {
+    "epoch": 0,
+    "inputSize": 128,
+    "sourceValidationDice": 0.7347336402642276,
+    "sourceValidationCoverageMAE_PP": 0.7715161559003596,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": true,
+    "activationEligible": false
+  },
+  {
+    "epoch": 0,
+    "inputSize": 256,
+    "sourceValidationDice": 0.23982236764570208,
+    "sourceValidationCoverageMAE_PP": 33.059703414935726,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 1,
+    "inputSize": 128,
+    "sourceValidationDice": 0.6805313057452423,
+    "sourceValidationCoverageMAE_PP": 2.339020599524296,
+    "imageValidationBalancedAccuracy": 0.52,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 1,
+      "fp": 24,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 1,
+    "inputSize": 256,
+    "sourceValidationDice": 0.4379966513230476,
+    "sourceValidationCoverageMAE_PP": 2.5481070591366923,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 2,
+    "inputSize": 128,
+    "sourceValidationDice": 0.6927685424785358,
+    "sourceValidationCoverageMAE_PP": 1.0978112468765833,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 2,
+    "inputSize": 256,
+    "sourceValidationDice": 0.23714978440423448,
+    "sourceValidationCoverageMAE_PP": 45.92989807571763,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 3,
+    "inputSize": 128,
+    "sourceValidationDice": 0.6412173390619886,
+    "sourceValidationCoverageMAE_PP": 1.8285405164049153,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 3,
+    "inputSize": 256,
+    "sourceValidationDice": 0.20077498745824715,
+    "sourceValidationCoverageMAE_PP": 64.8189491580728,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 4,
+    "inputSize": 128,
+    "sourceValidationDice": 0.6744915392741123,
+    "sourceValidationCoverageMAE_PP": 1.3455379146308997,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  },
+  {
+    "epoch": 4,
+    "inputSize": 256,
+    "sourceValidationDice": 0.1991893660368145,
+    "sourceValidationCoverageMAE_PP": 65.72914072763805,
+    "imageValidationBalancedAccuracy": 0.5,
+    "validationConfusion": {
+      "tp": 25,
+      "tn": 0,
+      "fp": 25,
+      "fn": 0
+    },
+    "eligible": false,
+    "activationEligible": false
+  }
+]

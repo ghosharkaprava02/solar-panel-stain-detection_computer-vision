@@ -1,0 +1,187 @@
+{
+  "dataset": "Soiling_Dropping 2 version 14",
+  "images": 302,
+  "sourceImageIds": 137,
+  "splitCounts": {
+    "test": 23,
+    "train": 257,
+    "valid": 22
+  },
+  "sourceIdsAcrossSplits": [],
+  "exactDuplicateImageGroups": [
+    [
+      "Soiling_DS_v2_14/train/images/ROI_100_jpg.rf.7a597b55df1d9ab9196ac883572e68dd.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_100_jpg.rf.94fca3e19d4696571a4426309fbf6c1d.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_108_jpg.rf.83913fd3995ab925ecbd81a92c5267f0.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_108_jpg.rf.dd2e5791a2969c80306f4c71b30c4dd7.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_109_jpg.rf.5c8cc51efea6cff42129e751094b792e.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_109_jpg.rf.cad8115a9cc34fb91974e2e3e4d6e2f7.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_117_jpg.rf.01569cd100ec9a13ba7658310d012285.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_117_jpg.rf.dd4c75e488dc639eeef81c045b751374.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_119_jpg.rf.70b9a73fa2b970609729a9f4bd9c6722.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_119_jpg.rf.d08f29e659739a254d36988513026088.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_12_jpg.rf.4a706298dce5cee664a2875a1135453e.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_12_jpg.rf.e53eda4896ade99492e46d2f97ea9d4a.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_123_jpg.rf.1b2a0098538eeb22e88ea50833e2fcd1.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_123_jpg.rf.26905e7fa9e6736a153e97041334fa76.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_126_jpg.rf.67c5a9fad34becf7479e9e97adce9989.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_126_jpg.rf.cfa032b02612280aaf99e9222db701e3.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_127_jpg.rf.5a9e23a7e351d0980735af8bd1f0fbfc.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_127_jpg.rf.ec3ed049a9912e6c8a89d926b3c614e6.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_143_jpg.rf.27e8fa252ec3adf6e01a528d55fef1be.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_143_jpg.rf.c4160a1b19bf7ce6ddca006aff20cfe1.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_152_jpg.rf.daafa84720396a1d0e8c98746d423e98.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_152_jpg.rf.eb9bc5ab54d103e73fe58c41ed402d2a.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_16_jpg.rf.cbd1c2e283393bebdd8217b01d8ad282.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_16_jpg.rf.eb6dbe1b4d7efe4444ac8f1ad07e3c57.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_169_jpg.rf.800e45eb279758287f196a074537a658.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_169_jpg.rf.d1f36bf1a2af56bea6382e3a7a52d6b7.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_18_jpg.rf.0e0a96ca89d3e0b8f9b04568700b866e.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_18_jpg.rf.fe0a7b57a1ea30f94e458dc7a28784d8.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_28_jpg.rf.2b9dc464ec2c3775c6045c3ded4fd060.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_28_jpg.rf.72e511d44b72af8357d2f66dc2805cc1.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_29_jpg.rf.5d654fa8598efb70ea54532fcf7b9e8c.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_29_jpg.rf.91105807e406a18d685a7f07c0010a69.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_30_jpg.rf.ac21d840ccf32ca12b4aa7b1899e9657.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_30_jpg.rf.b70ec0933d6e04ea03c0f5eaf07aa861.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_31_jpg.rf.121ffc7e9143c6a2bf3dea67beed47ff.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_31_jpg.rf.edb4b58e098c091946035cd1246748b8.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_37_jpg.rf.572fae4b19c67755b4bb7204ccd07829.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_37_jpg.rf.b50e4be0128365de55504251f1092389.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_38_jpg.rf.15260833d73243dfd6bb81bd8f82a9e6.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_38_jpg.rf.2ff99cc6faa4aa3df9836efc20d24157.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_40_jpg.rf.47b7c1e2b7b1fa80bf6730fb5f1aa144.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_40_jpg.rf.6a0926ba66dd86d8b71e985277ad46f1.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_48_jpg.rf.220d50dc25297b38af09a6fa8df8ad94.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_48_jpg.rf.4ba474969b0098960e5f1ae9c85cf985.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_51_jpg.rf.531a1e6b34a1da1968c72313b7454d12.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_51_jpg.rf.77a1a05cb5cecd0d6922e9495f54ed20.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_55_jpg.rf.5dcc6302357002fc16a1c91c3154e7ae.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_55_jpg.rf.e24f368eaa7f25315a3cf20154a753ba.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_56_jpg.rf.77b3fab3f14326e7410d5a8ef64ded91.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_56_jpg.rf.d22fcc877d46aa9fce92d9177279bb94.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_58_jpg.rf.07ecb2e3cf2fd654b9b629f0a39a5c11.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_58_jpg.rf.128f2905f6e3e878d4b81effd3e00d72.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_60_jpg.rf.5dc6df137a846630580b86de19aff7eb.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_60_jpg.rf.903b2d8456895adff91851c672fa60b1.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_62_jpg.rf.10cc6ab0f61a86d1cea80e4232bfe3f5.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_62_jpg.rf.fd5a4417399398e89f30d5bbe72ba80c.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_66_jpg.rf.3db51fb82b2901d78e602861dadd2a5c.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_66_jpg.rf.a194f191e089a2a4a567f8bc4c3d5212.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_67_jpg.rf.273717c5a8081e99ae21c0b868f1c1b2.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_67_jpg.rf.954d9eb66f2e294cf005decad1c569e8.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_7_jpg.rf.8a1762d8196e1a3fb45f3bc28e5a32aa.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_7_jpg.rf.926c3f1e04ee47aea6ddffe95dfb4e8d.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_73_jpg.rf.20c109c73ecda55aef9bbf7879e2f624.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_73_jpg.rf.b67ca220b998880335686c116e2c27d7.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_79_jpg.rf.7f1ead7f10d14a6877ad82a4713a3420.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_79_jpg.rf.acdfb35b289dff5dd94796f7947b7a9b.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_80_jpg.rf.76d9660faba1caf92c421a42adf0ca54.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_80_jpg.rf.bba6f685480b638e001d98ef0cd0a7ca.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_81_jpg.rf.65a425829fe3222f5d59cc7d124f3a34.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_81_jpg.rf.6e0b0a3fa1013055653fb44a118c2eca.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_85_jpg.rf.90b9c00d64fd1cc65d7c629d8f205b45.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_85_jpg.rf.d16c9fd3332599fe71879a98ae22baef.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_88_jpg.rf.c5dc7069dbf29a5c642f53295a4b9f72.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_88_jpg.rf.c903a59ffd97d154b19e48817978fecd.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_89_jpg.rf.294c5c26bfca22b81e923fa28fb8d885.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_89_jpg.rf.ee01b5a31166f303fd93404948d714c3.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_92_jpg.rf.574b2a21a7f4d62e38caa08c4c991af5.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_92_jpg.rf.e2cb51e9a36b1c06714511e427a55d28.jpg"
+    ],
+    [
+      "Soiling_DS_v2_14/train/images/ROI_95_jpg.rf.822f942ed93f02a3f0d2952eea58e456.jpg",
+      "Soiling_DS_v2_14/train/images/ROI_95_jpg.rf.b0bdfd799920887956fcd52706d291f7.jpg"
+    ]
+  ],
+  "classNames": [
+    "Dust",
+    "bird-droppings"
+  ],
+  "classCounts": {
+    "0": 473,
+    "1": 637
+  },
+  "labelTokenCounts": {
+    "5": 1110
+  },
+  "licenseInArchive": "CC BY 4.0",
+  "augmentationInReadme": "Three versions of each training source; horizontal flips and 90-degree rotations",
+  "annotationFormat": "YOLO bounding boxes; pixel masks not supplied"
+}

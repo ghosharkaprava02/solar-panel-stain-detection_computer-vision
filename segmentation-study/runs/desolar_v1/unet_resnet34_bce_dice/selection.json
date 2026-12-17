@@ -1,0 +1,17 @@
+{
+  "key": "unet_resnet34_bce_dice",
+  "model": "unet_resnet34",
+  "objective": "bce_dice",
+  "seed": 42,
+  "inputSize": 192,
+  "checkpoint": "runs/desolar_v1/unet_resnet34_bce_dice/best.pt",
+  "checkpointSha256": "729a9684d6ba045d6adb1df90001dbee1ddd611b7af1838a32bbe88b9dd718de",
+  "trainingSeconds": 29233.427175998688,
+  "threshold": 0.5,
+  "categoryMacroCoverageMAE_PP": 0.6328255820551267,
+  "categoryMacroDice": 0.8469413061613583,
+  "coverageMAE_PP": 0.7517315577075928,
+  "meanDice": 0.8113922469717822,
+  "eligible": true,
+  "epoch": 6
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "ROI_75",
+    "sourceSha256": "3f806177764ee4f6a63d5dfd37edc21cc1b7702cbe6a1f667c73e730a3fe2994",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 83.36067199707031,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:39.054Z"
+  },
+  {
+    "id": "ROI_84",
+    "sourceSha256": "4e5c83d3be68ace8e5ed059c250a34be0be8898cdb48b801f989bdeb6eb9d264",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 0.8087158203125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:39.394Z"
+  },
+  {
+    "id": "ROI_18",
+    "sourceSha256": "4b0a78716f650c19039dcf096d508127b8e53c5e22106cefb6248b2a3c9fb3fb",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 9.487152099609375,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:39.718Z"
+  },
+  {
+    "id": "ROI_51",
+    "sourceSha256": "64c4061011884ff67e131df01271294bca63d404758f82a96c5cd1377b1f5550",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 10.362625122070312,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:40.048Z"
+  },
+  {
+    "id": "ROI_96",
+    "sourceSha256": "8a4e4ba6d6ba7773a7c472125fa1bdeee2400ee4b9e83fb5051b3914e9afccfd",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 2.8339385986328125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:40.394Z"
+  },
+  {
+    "id": "ROI_38",
+    "sourceSha256": "b75d0afb7a22b6c2db50a5156c8f32d6de9ab90bf05c3439f8a8a3c5362d38b9",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 10.063552856445312,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:40.757Z"
+  },
+  {
+    "id": "ROI_125",
+    "sourceSha256": "47ce273a0d266470cd4138ea8439f7d2c30e395b0878de91a64232e4caa1f64e",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 9.132766723632812,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:41.112Z"
+  },
+  {
+    "id": "ROI_155",
+    "sourceSha256": "97279fea129ab5eb7abf0ee4caa6025483911a128da4111b7830ae8d9c404f9e",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 28.651046752929688,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:41.456Z"
+  },
+  {
+    "id": "ROI_101",
+    "sourceSha256": "8b9bef7a903bfb0505022b5ad02291d4763327c96df26e22e09af31978b23bc9",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 14.598464965820312,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:41.795Z"
+  },
+  {
+    "id": "ROI_86",
+    "sourceSha256": "7615b02a8f8b34994f23613c2f10ddfde9345c688374907b4873d043c2e885b0",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 65.29083251953125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:42.150Z"
+  },
+  {
+    "id": "ROI_95",
+    "sourceSha256": "a33e79d7f7501eb4f75bd4ce5d65beba991a665c9b65e526960ce3f2f97a9471",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 36.77024841308594,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:42.498Z"
+  },
+  {
+    "id": "ROI_128",
+    "sourceSha256": "d7e20c5b366842396dea56e82117f65c967ef58c5d5826490cb19d14ea23c03e",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 36.38763427734375,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:42.829Z"
+  },
+  {
+    "id": "ROI_109",
+    "sourceSha256": "86067b41db1ec4a46093745d5c46c7fd6a2d1ccec6523cafa08b55f8634b4159",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 58.899688720703125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:43.174Z"
+  },
+  {
+    "id": "ROI_171",
+    "sourceSha256": "9ba9082c41274a698cb678559ee3935be8fd180521ec2415176c004616449c9d",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 25.092315673828125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:43.510Z"
+  },
+  {
+    "id": "ROI_108",
+    "sourceSha256": "c931b5c413f011b4047da0543e393ecb22ebf40b163f79dcb5602c6a20e5a7cf",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 24.938201904296875,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:43.855Z"
+  },
+  {
+    "id": "ROI_146",
+    "sourceSha256": "85c6fbfd9fd9b14708a63d319c70cf7915ad3c2b2865935adb804f23d079b067",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 31.601715087890625,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:44.190Z"
+  },
+  {
+    "id": "ROI_104",
+    "sourceSha256": "b5efa23f4a09341452dcdc84f9dbb2009685abfc118da9f9492b18659137aa95",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 21.298599243164062,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:44.538Z"
+  },
+  {
+    "id": "ROI_22",
+    "sourceSha256": "e5d8323656f757a277ecb552d8ef3429a1eb0da97934aa7ee0f54ba0cc193a9a",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 6.2831878662109375,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:44.871Z"
+  },
+  {
+    "id": "ROI_107",
+    "sourceSha256": "4f8dba84e4029243099472aa642946229203dcc328fb7e7c5792007d74e098d3",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 8.105850219726562,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:45.215Z"
+  },
+  {
+    "id": "ROI_100",
+    "sourceSha256": "244b4aca977fe22cdc28af983159c28552b796d6fa7c7739e2cd41edf73c6e72",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 16.649246215820312,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:45.550Z"
+  },
+  {
+    "id": "ROI_52",
+    "sourceSha256": "1d46aa2855cca58c61a572094885110f88ea3fe30c2ca78df0f389fea58c5ec4",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 15.741729736328125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:45.888Z"
+  },
+  {
+    "id": "ROI_174",
+    "sourceSha256": "293ae7fc143fa1777d4b41fae7163a53b52b24e60795cc977975a7231352b067",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 8.368301391601562,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:46.220Z"
+  },
+  {
+    "id": "ROI_152",
+    "sourceSha256": "d1bc29b514d160c243306a257b9451c6e39c56cf36ff71112291f76f4cce1446",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 78.67240905761719,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:46.600Z"
+  },
+  {
+    "id": "ROI_117",
+    "sourceSha256": "897811bad9861cfb3acfa0affb619e96a1db6934f965ee9953c28afafe581261",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 7.977294921875,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:46.943Z"
+  },
+  {
+    "id": "ROI_127",
+    "sourceSha256": "7a6ffb6439d5c32544532af0cddd5b519ab7327565966b20d5995e812edfd72f",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 16.859054565429688,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:47.303Z"
+  },
+  {
+    "id": "ROI_81",
+    "sourceSha256": "cf0b5419794703f1bf15842eca4008c3a37e31cb3e7e3c6a51e54999cd441584",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 5.6671142578125,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:47.672Z"
+  },
+  {
+    "id": "ROI_132",
+    "sourceSha256": "202b0bde934443e705fd64aa2b9c187a6017ce759e81691fbd64f457fc283879",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 45.9808349609375,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:48.017Z"
+  },
+  {
+    "id": "ROI_17",
+    "sourceSha256": "ed272b8cba4a9fb7f34f3689017442b2fca45bdd0c35e74b6be27136ef6cbe1a",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 7.619476318359375,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:48.377Z"
+  },
+  {
+    "id": "ROI_61",
+    "sourceSha256": "3397c6e4b684aef022b8213324847db77392c934fcf43f41f873ee2f932e300f",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 2.672576904296875,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:48.713Z"
+  },
+  {
+    "id": "ROI_40",
+    "sourceSha256": "49f1aa07b713063fe5637d8c7f9fac5c1d39d0328af4d7b2e80c51a0dcccb561",
+    "modelSha256": "138579a97b1aa9ac7737f8993b9bff9f608bb40bc66a151d430f90cfe94bfe18",
+    "threshold": 0.5,
+    "predictedSourceFrameFractionPct": 98.22044372558594,
+    "purpose": "Unrectified qualitative diagnostic only. Synthetic-trained model; includes background. Not physical stain coverage, accuracy, or a cleaning decision.",
+    "evaluatedAt": "2026-12-02T14:15:49.062Z"
+  }
+]

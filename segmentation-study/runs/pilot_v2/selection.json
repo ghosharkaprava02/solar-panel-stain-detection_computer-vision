@@ -1,0 +1,210 @@
+{
+  "selectedModel": "unet_resnet34",
+  "selectionData": "validation only",
+  "candidates": [
+    {
+      "model": "unet_resnet34",
+      "validationDice": 0.7347336402642276,
+      "threshold": 0.4,
+      "trainingSeconds": 1269.3308954238892,
+      "parameters": 24436369,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.4819552362896502,
+          "valDice": 0.5313999919672346,
+          "valIoU": 0.41463407285627346,
+          "valCropCoverageMAE_PP": 2.3063910904266733
+        },
+        {
+          "epoch": 2,
+          "loss": 0.30879286699928343,
+          "valDice": 0.6529756664786374,
+          "valIoU": 0.5066610332561534,
+          "valCropCoverageMAE_PP": 1.8221004817145954
+        },
+        {
+          "epoch": 3,
+          "loss": 0.2151574127492495,
+          "valDice": 0.6245917495965471,
+          "valIoU": 0.4962443392302429,
+          "valCropCoverageMAE_PP": 1.7173425840853862
+        },
+        {
+          "epoch": 4,
+          "loss": 0.15326525771524757,
+          "valDice": 0.7332373361580411,
+          "valIoU": 0.6022308324616343,
+          "valCropCoverageMAE_PP": 0.9685812174241583
+        },
+        {
+          "epoch": 5,
+          "loss": 0.12830982138984837,
+          "valDice": 0.7104027520568607,
+          "valIoU": 0.578017446525984,
+          "valCropCoverageMAE_PP": 1.3708687177461591
+        },
+        {
+          "epoch": 6,
+          "loss": 0.11609538260381669,
+          "valDice": 0.7301061930719126,
+          "valIoU": 0.5949403165856386,
+          "valCropCoverageMAE_PP": 0.9642878609639443
+        }
+      ]
+    },
+    {
+      "model": "segformer_b0",
+      "validationDice": 0.6614117003129454,
+      "threshold": 0.3,
+      "trainingSeconds": 819.8950817584991,
+      "parameters": 3451361,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.3175923027447425,
+          "valDice": 0.5803561136099447,
+          "valIoU": 0.4536618038561886,
+          "valCropCoverageMAE_PP": 1.255806764612439
+        },
+        {
+          "epoch": 2,
+          "loss": 0.20496596285374835,
+          "valDice": 0.6030956522859714,
+          "valIoU": 0.4757032039117153,
+          "valCropCoverageMAE_PP": 1.1003872607527114
+        },
+        {
+          "epoch": 3,
+          "loss": 0.175167515699286,
+          "valDice": 0.599298799187275,
+          "valIoU": 0.47223296149354976,
+          "valCropCoverageMAE_PP": 1.4013515486136754
+        },
+        {
+          "epoch": 4,
+          "loss": 0.15892683941638097,
+          "valDice": 0.5942929819166174,
+          "valIoU": 0.4702089595651945,
+          "valCropCoverageMAE_PP": 1.3850367940648638
+        },
+        {
+          "epoch": 5,
+          "loss": 0.14913843589602038,
+          "valDice": 0.6502835387246285,
+          "valIoU": 0.5243852744555303,
+          "valCropCoverageMAE_PP": 0.7530547231214418
+        },
+        {
+          "epoch": 6,
+          "loss": 0.1423036280903034,
+          "valDice": 0.6427195087511276,
+          "valIoU": 0.5098293310631047,
+          "valCropCoverageMAE_PP": 1.2201719059926674
+        }
+      ]
+    },
+    {
+      "model": "upernet_convnextv2_atto",
+      "validationDice": 0.6975025393722989,
+      "threshold": 0.2,
+      "trainingSeconds": 1096.5942208766937,
+      "parameters": 5581497,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.37058905174490064,
+          "valDice": 0.5557684007274604,
+          "valIoU": 0.43637757967522367,
+          "valCropCoverageMAE_PP": 1.4704745876231125
+        },
+        {
+          "epoch": 2,
+          "loss": 0.21541930083185434,
+          "valDice": 0.6377893542048441,
+          "valIoU": 0.5047954938486771,
+          "valCropCoverageMAE_PP": 1.1265767351600136
+        },
+        {
+          "epoch": 3,
+          "loss": 0.16860728844767436,
+          "valDice": 0.6798889530280797,
+          "valIoU": 0.5420613448469213,
+          "valCropCoverageMAE_PP": 0.8822847525738674
+        },
+        {
+          "epoch": 4,
+          "loss": 0.14858105935854837,
+          "valDice": 0.6702471243912532,
+          "valIoU": 0.5361536343449463,
+          "valCropCoverageMAE_PP": 0.8453618870160314
+        },
+        {
+          "epoch": 5,
+          "loss": 0.13689900323515758,
+          "valDice": 0.6702389067356613,
+          "valIoU": 0.5337920531596534,
+          "valCropCoverageMAE_PP": 1.259670785426631
+        },
+        {
+          "epoch": 6,
+          "loss": 0.13233338057762012,
+          "valDice": 0.68694073446074,
+          "valIoU": 0.550128648316185,
+          "valCropCoverageMAE_PP": 1.004645411689951
+        }
+      ]
+    },
+    {
+      "model": "upernet_mobilenetv4",
+      "validationDice": 0.6442021683459276,
+      "threshold": 0.1,
+      "trainingSeconds": 1420.0590460300446,
+      "parameters": 4511201,
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.4227057675598189,
+          "valDice": 0.45258442280972033,
+          "valIoU": 0.3457175420333459,
+          "valCropCoverageMAE_PP": 2.319700495453336
+        },
+        {
+          "epoch": 2,
+          "loss": 0.27099722903221846,
+          "valDice": 0.5582886256814971,
+          "valIoU": 0.43095698889272055,
+          "valCropCoverageMAE_PP": 1.4223889952687212
+        },
+        {
+          "epoch": 3,
+          "loss": 0.2089191620470956,
+          "valDice": 0.5539754685860421,
+          "valIoU": 0.4268095169264276,
+          "valCropCoverageMAE_PP": 1.9796666638044287
+        },
+        {
+          "epoch": 4,
+          "loss": 0.18475140118971467,
+          "valDice": 0.602567714186492,
+          "valIoU": 0.4677631227659917,
+          "valCropCoverageMAE_PP": 1.5722271357301716
+        },
+        {
+          "epoch": 5,
+          "loss": 0.17043285438558087,
+          "valDice": 0.6226019085060098,
+          "valIoU": 0.4840769053250721,
+          "valCropCoverageMAE_PP": 1.5503310177830827
+        },
+        {
+          "epoch": 6,
+          "loss": 0.1587262935936451,
+          "valDice": 0.6068013199842885,
+          "valIoU": 0.4717360594902874,
+          "valCropCoverageMAE_PP": 1.7800255884045029
+        }
+      ]
+    }
+  ]
+}

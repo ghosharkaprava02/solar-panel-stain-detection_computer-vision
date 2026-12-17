@@ -1,0 +1,65 @@
+{
+  "modelSha256": "858d426a0048aec203fd672006fea2378f41751e7d16a51878a0fe5cfc0ccfba",
+  "sourceSha256": "c716cfac3397091b671fa3716642e7e926c28d570724cff5db0de0cfefdb10f9",
+  "width": 640,
+  "height": 640,
+  "confidence": 0.1,
+  "inferenceAndNmsMs": 56.9513,
+  "boxes": [
+    {
+      "x1": 0,
+      "y1": 50.5645751953125,
+      "x2": 98.07221984863281,
+      "y2": 640,
+      "classId": 0,
+      "score": 0.5318993330001831,
+      "className": "dust"
+    },
+    {
+      "x1": 0.00182342529296875,
+      "y1": 1.69146728515625,
+      "x2": 125.23509979248047,
+      "y2": 557.4385986328125,
+      "classId": 0,
+      "score": 0.30149757862091064,
+      "className": "dust"
+    },
+    {
+      "x1": 0.1393585205078125,
+      "y1": 127.02056884765625,
+      "x2": 72.25868225097656,
+      "y2": 640,
+      "classId": 0,
+      "score": 0.2523128390312195,
+      "className": "dust"
+    },
+    {
+      "x1": 0.1170501708984375,
+      "y1": 4.21905517578125,
+      "x2": 137.61886596679688,
+      "y2": 316.107177734375,
+      "classId": 0,
+      "score": 0.23081767559051514,
+      "className": "dust"
+    },
+    {
+      "x1": 0,
+      "y1": 65.8956298828125,
+      "x2": 135.28402709960938,
+      "y2": 640,
+      "classId": 0,
+      "score": 0.19856485724449158,
+      "className": "dust"
+    },
+    {
+      "x1": 541.6723327636719,
+      "y1": 98.20721435546875,
+      "x2": 640,
+      "y2": 640,
+      "classId": 0,
+      "score": 0.17339134216308594,
+      "className": "dust"
+    }
+  ],
+  "coverageStatus": "Bounding boxes locate deposits. They are not stain masks or validated physical-area percentages."
+}

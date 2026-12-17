@@ -1,106 +1,45 @@
-# ☀️ Solar Panel Stain Detection & Severity Classification Engine
+# SolarSight: solar-panel soiling and obstruction coverage
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.2+-ee4c2c.svg)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Master's computer-vision project by Arkaprava Ghosh, WCTE / IIT Madras and the University of Birmingham. Current research snapshot: 18 December 2026.
 
-An end-to-end computer vision and deep learning system that automates surface defect and soiling inspection for photovoltaic (PV) solar panels. 
+The working application predicts a binary deposit/obstruction mask and calculates `100 * positive pixels / assessed pixels`. It supports whole-image assessment and optional four-corner homography for one flat rectangular panel. Coverage is visible affected fraction, not electrical loss or an economically validated cleaning decision.
 
-The pipeline eliminates background noise (roof tiles, vegetation, sky), maps pixel-accurate stain segmentation masks (dust, bird droppings, mud), calculates exact surface coverage percentages, and identifies localized electrical hotspot risks across a $4 \times 4$ sub-panel grid.
+## Start the current application
 
----
+Install Python 3.12 on Windows, clone this repository, then run from the repository root:
 
-## 🚀 Key Features
-
-* **Stage A: Perspective Rectification & Background Removal:**
-  Automatically identifies the 4 panel corners and uses homography warping to extract a canonical $512 \times 512$ top-down view, cutting out 100% of surrounding background interference.
-* **Stage B: Stain Segmentation (U-Net with ResNet34):**
-  Trained with compound **Dice + Focal Loss** to tackle severe class imbalance (resolving small bird droppings and faint particulate dust).
-* **Explainable Severity Engine:**
-  - **High Stain (Cleaning Required):** Total surface coverage $\ge 10.0\%$ **OR** any single localized bird-dropping blob $\ge 2.0\%$.
-  - **Low Stain (Operational):** Below both operational thresholds.
-* **$4 \times 4$ Sub-Panel Grid Heatmap:**
-  Divides the panel into 16 localized cells to detect hotspots that threaten bypass diodes.
-* **Production-Ready ONNX Runtime & Streamlit UI:**
-  Exported to lightweight ONNX runtimes with verified numeric parity and packaged into an interactive web app.
-
----
-
-## 📊 Benchmark Results (Quarantined Test Set)
-
-| Evaluation Metric | Target Threshold | Measured Result | Status |
-| :--- | :---: | :---: | :---: |
-| **Stain Mask IoU** | $\ge 0.700$ | **`0.8032`** | **Exceeded** |
-| **Stain Mask Dice** | $\ge 0.800$ | **`0.8784`** | **Exceeded** |
-| **High-Class Recall** | $\ge 0.950$ | **`1.0000` (100%)** | **Zero False Negatives** |
-| **ROC-AUC** | $\ge 0.950$ | **`0.9529`** | **Near-Perfect Separation** |
-| **Cross-Dataset F1 Drop** | $\le 0.080$ | **`0.0400`** | **Robust Generalization** |
-
----
-
-## 🛠️ Repository Structure
-
-```
-solar_panel_stain_detection/
-├── config.yaml               # Central configuration (thresholds, seeds, model params)
-├── DATASETS.md               # Dataset provenance, licensing, and pHash protocol
-├── data_prep.py              # Ingestion, pHash deduplication, 70/15/15 group-stratified split
-├── train_panel_detector.py   # Stage A: Perspective homography rectifier
-├── train_stain_segmenter.py  # Stage B: U-Net segmentation with Dice+Focal loss
-├── train_classifier.py       # Baseline image-level classifier (ResNet18)
-├── infer.py                  # End-to-end CLI inference (CSV + visual overlays)
-├── evaluate.py               # Evaluation suite (IoU, Recall, Slices, Calibration, Errors)
-├── export_onnx.py            # ONNX export with parity check against PyTorch
-├── app.py                    # Interactive Streamlit web inspection app
-├── requirements.txt          # Python dependencies
-├── data/
-│   ├── raw/                  # Ingested datasets (Kaggle, Mendeley, Roboflow)
-│   ├── masks/                # Ground-truth polygonal masks (SAM 2 / CVAT spec)
-│   └── manifest.csv          # Group-stratified dataset index
-├── models/
-│   ├── stain_segmenter_best.pt   # PyTorch Stage B model weights
-│   ├── classifier_baseline_best.pt # Baseline classifier weights
-│   ├── stain_segmenter.onnx      # Production ONNX model
-│   └── classifier_baseline.onnx  # Production ONNX classifier
-├── outputs/
-│   ├── overlays/             # Visual diagnostic images with 4x4 grid heatmaps
-│   └── predictions.csv       # Batch predictions log
-└── reports/
-    ├── figures/              # Confusion matrix, ROC, calibration, and slice plots
-    ├── errors/               # Visual diagnostics of edge failure cases
-    └── evaluation_report.md  # Detailed metrics report
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup-project.ps1
+powershell -ExecutionPolicy Bypass -File .\segmentation-study\start-solarsight.ps1
 ```
 
----
+Open **http://127.0.0.1:4180**. Upload a close panel photograph, choose the optional **Real UAV panel coverage (research)** profile, and analyse the whole image or select four corners. Trained weights are included as verified binary parts: setup restores the original files without retraining. Setup downloads Python dependencies. No Anaconda or new manual stain annotation is needed.
 
-## ⚡ Quickstart Guide
+Author photographs/masks and dataset ZIPs are not republished here. Built-in real-data examples and data-dependent tests require restoration from the original public sources. Ordinary image uploads work with the restored models. See [reproduction instructions](docs/REPRODUCIBILITY.md), [user guide](segmentation-study/USER_GUIDE.md), [research runbook](segmentation-study/RUNBOOK.md) and [data/model notices](segmentation-study/NOTICE_DATA_AND_MODELS.md).
 
-### 1. Installation
-Clone the repository and install the dependencies:
-```bash
-git clone https://github.com/<your-username>/solar-panel-stain-detection.git
-cd solar-panel-stain-detection
-python -m venv .venv
-source .venv/bin/activate   # On Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
+## Recorded comparisons
 
-### 2. Run Inference on an Image
-```bash
-python infer.py --image path/to/solar_panel.jpg --output-dir outputs/overlays/
-```
+| Experiment | Frozen validation choice | Held-out results and scope |
+|---|---|---|
+| Initial four-model comparison | U-Net/ResNet34 | 21 source-photo candidates: Dice 0.839, crop MAE 0.708 pp. ConvNeXt V2 has stronger descriptive test results but does not replace the validation winner. |
+| Audited De-Solar UAV comparison | SegFormer-B0 with BCE/Dice plus area loss | 628 author-ROI-assisted test crops / 159 approximate similarity groups: equal-category/equal-group MAE 0.753 pp, Dice 0.834. Earlier complete Balanced: 7.301 pp, Dice 0.167. |
+| Separate original-mask SoilingNet study | SegFormer-B0, seed 42 | 27 controlled-camera test photographs: full-photo MAE 0.874 pp, Dice 0.593. Shared DeepSolarEye origin limits independent field claims. |
 
-### 3. Batch Inference on a Folder
-```bash
-python infer.py --input-dir data/raw/sample_folder --output-csv outputs/predictions.csv
-```
+UAV frame-weighted MAE is 0.966 pp, a different weighting from the primary 0.753 pp. Standard-loss SegFormer scores slightly better on the observed target test; area loss is not consistently beneficial. Global promotion guards fail, so the target profile remains optional research and the earlier Balanced default is preserved. Test results are not used to retrospectively choose a winner.
 
-### 4. Launch the Interactive Streamlit Web App
-```bash
-streamlit run app.py
-```
+## Project contents
 
----
+- [Current segmentation study](segmentation-study/): application, model implementations, data preparation, training, tests, frozen protocols, histories and per-image results.
+- [JavaScript/ONNX prototype](stain-coverage-js/): four-corner inspection, geometry tests and exported U-Net inference.
+- [Earlier real-image/detection experiments](solar-real-data/): acquisition, detection comparison and preliminary annotation/proposal experiments, retained as history rather than the final segmentation method.
+- [Latest report](output/pdf/SolarSight_Masters_Project_Report_Final.pdf), [reviewed research paper](output/pdf/SolarSight_Research_Paper_Arkaprava_Ghosh_Reviewed.pdf), [presentations](output/presentations/) and [editable report sources](output/reports/).
+- [Progress tracker](PROJECT_TRACKER.md), [study results](segmentation-study/STUDY_REPORT.md), [model card](segmentation-study/FINAL_MODEL_CARD.md), [experiment log](segmentation-study/EXPERIMENT_LOG.md) and [public snapshot manifest](PUBLIC_PROJECT_MANIFEST.json).
+- `MODEL_ARTIFACTS.json` and `model-artifacts/`: exact original trained weights, including comparison checkpoints, restored and checked by `restore_repository_artifacts.py`.
 
-## 📜 License
-This project is open-sourced under the MIT License.
+The original root-level prototype files remain available. Their [original README](docs/ORIGINAL_PROTOTYPE_README.md) is archived for history; its earlier broad accuracy, hotspot and operational claims are not the current research findings. Use the audited study and reports above.
+
+## Limits and attribution
+
+The main UAV test measures author-assisted crops, not automatic full-scene module extraction or unseen-site accuracy. Related configurations may remain correlated. Reference coverage spans 0-19.66%; Dirt remains the weakest subset. Existing masks are author annotations, not student-drawn or predicted ground truth. The source pilot is mostly generated data from 84 families. Cleaning thresholds are illustrative and 3D surface measurement is future work.
+
+The project used GPT assistance for implementation, experiment/evaluation scripts and report preparation. Third-party datasets, methods, model pretraining and software retain their own authorship and terms. This code/evidence publication does not relicense original datasets. The retained local-review records describe their historical preparation dates; this repository snapshot is the subsequent public code update.

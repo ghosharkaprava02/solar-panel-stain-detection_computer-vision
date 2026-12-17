@@ -1,0 +1,39 @@
+\chapter{Verification and Reproducibility}
+Verification covers label coding, crop validity, split separation, native denominator arithmetic and metric weighting against independent test oracles. The deployed prediction code reproduces the frozen batched pixel counts exactly on all 628 target crops. Twelve live application test methods and twelve against a separately packaged copy pass, including optional geometry and saved-reference restoration. These checks establish software consistency in the tested environment, rather than new independent accuracy evidence. The portable-copy test reuses existing dependencies and is not a clean-machine installation certification.
+
+\begin{algorithm}[htbp]
+\caption{Frozen crop assessment after validation selection}
+\begin{algorithmic}[1]
+\REQUIRE RGB image, assessed geometry, frozen model, input size and threshold $t$
+\STATE Select the whole image, supplied crop or rectified four-corner region.
+\STATE Resize RGB to the recorded input grid and apply recorded normalisation.
+\STATE Compute foreground logits and apply the sigmoid.
+\STATE Resize probabilities to the assessed native grid.
+\STATE Threshold at $t$ to obtain a raw binary mask.
+\STATE Apply screening where used; count final foreground pixels.
+\STATE Return the mask, counts, percentage and reporting status.
+\IF{an existing reference is supplied}
+\STATE Compute area and overlap metrics on exactly the same assessed region.
+\ENDIF
+\end{algorithmic}
+\end{algorithm}
+
+\section{Data and numerical checks}
+The report reuses the retained scientific evidence rather than creating new model results. The pre-submission manuscript audit completed 47 checks. It read 2,315 included native binary masks from the UAV and SoilingNet cohorts, verified all 368 original SoilingNet image/label Git blobs, checked eight-class remapping and capture-date boundaries, and reconstructed the target validation choices from their histories. It checked the arithmetic in 18 recorded source, UAV and controlled-camera system/run results.
+
+Coverage percentages were independently recomputed from saved positive-pixel and denominator counts. Frame-weighted means were kept separate from equal-category/equal-group means. The added range and error-tail descriptions also come from the frozen per-image results. These checks can find arithmetic or cohort inconsistencies. They cannot prove that every reference boundary is correct or that the target images represent a new deployment site.
+
+\section{Reproduction stages}
+\begin{enumerate}
+\item Restore the attributed source files using the retained acquisition records and pinned revisions.
+\item Check source checksums and use the saved preparation rules and manifests. Do not silently replace frozen partitions.
+\item Use the recorded architecture, input size, objective and optimisation settings for a reproduction run.
+\item Complete validation-based checkpoint and threshold selection before evaluating the held-out test.
+\item Count native assessed pixels and apply the specified frame or category/group weighting.
+\item Check deployment counts against batch evaluation and preserve failed promotion guards in the interface.
+\end{enumerate}
+
+The retained checkpoints allow evaluation without repeating the short CPU training runs. A fresh training reproduction is a separate exercise and may vary across software and numerical environments. The current records establish the implemented run, rather than bitwise reproducibility on every machine. No clean-machine dependency-install certification or new site experiment was performed while writing this report.
+
+\section{Evidence availability}
+Data sources appear in References~\cite{duran,go,soilingnet,pvsdl}. De-Solar code is pinned to \texttt{96b6980f44d1875f65ff70d25c98e770e11b2148}, and SoilingNet to \texttt{87c4ed6b15db011f61a3b61f53236a4f973888fd}. The local artifact retains acquisition scripts, manifests, crop coordinates, protocols, all target histories and checkpoint choices, per-image metrics and deployment audits. The paper-generation script independently recalculates UAV scores from saved native counts and checks the frozen protocol hash. Full corpora require restoration from attributed author sources. Public download access is distinct from image/annotation redistribution permission, and no public deposit or external paper submission is claimed.

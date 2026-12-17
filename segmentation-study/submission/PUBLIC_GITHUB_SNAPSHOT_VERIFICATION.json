@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "date": "2026-12-18",
+  "checks": [
+    "Server and current web assets load from staged repository",
+    "628-crop frozen evidence and optional UAV profile available",
+    "Uploaded native crop exactly matches frozen UAV positive-pixel count; upload has no invented reference",
+    "Four-corner homography produces consistent mask, denominator and percentage",
+    "Earlier Balanced profile loads the restored U-Net and screening encoder/head",
+    "All 17 reconstructed artifacts match their original SHA-256"
+  ],
+  "source": "Exact staged public checkout; existing installed dependencies reused. Author example only passed as local test upload, not added to publication. No new accuracy experiment or clean-machine dependency installation is claimed."
+}

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-17",
+  "physicalPages": 40,
+  "heading": "Generative AI Assistance Statement",
+  "tool": "GPT",
+  "friends": [
+    "Viraj",
+    "Abhishek",
+    "Kashif",
+    "Puneet",
+    "Shivam",
+    "Venkata Prakash",
+    "Devashish"
+  ],
+  "frontMatterHeadingPositions": [
+    {
+      "page": 2,
+      "topText": 167.04
+    },
+    {
+      "page": 3,
+      "topText": 167.04
+    },
+    {
+      "page": 4,
+      "topText": 167.04
+    },
+    {
+      "page": 5,
+      "topText": 167.04
+    },
+    {
+      "page": 7,
+      "topText": 167.04
+    },
+    {
+      "page": 8,
+      "topText": 167.04
+    }
+  ],
+  "changedPagesFromPreviousReviewedReport": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    31
+  ],
+  "frontMatterVisuallyReviewed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "numberedChapterSourceUnchanged": true,
+  "spacingChange": "Removed 50 pt extra top skip and reduced 80 pt combined post-heading skip to 24 pt in front matter only. Original margins, Sonny rules and type retained.",
+  "allResearchChaptersAndFrozenResultsUnchanged": true
+}

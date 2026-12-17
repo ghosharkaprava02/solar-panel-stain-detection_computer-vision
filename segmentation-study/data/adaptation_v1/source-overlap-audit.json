@@ -1,0 +1,7 @@
+{
+  "fingerprintVerified": true,
+  "originalPreparedImagesChecked": 1064,
+  "newCohortImagesChecked": 278,
+  "exactDecodedMatches": [],
+  "labelScope": "Image labels only; clean training masks are weak negatives."
+}
