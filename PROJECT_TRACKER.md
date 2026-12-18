@@ -160,3 +160,7 @@ Prepared an additive public repository update covering code, experiment protocol
 ### Local website address removed from the report
 
 Removed only the sentence containing the local application address from Appendix B, at the user's request. The GitHub repository link and run instructions remain. The rebuilt report is 40 pages; only physical pages 39 and 40 reflowed, while the other 38 rendered pages are pixel-identical. Source comparison confirms the single-sentence deletion. PDF text and link annotations contain no localhost address. The final PDF and editable sources were updated together. See segmentation-study/report-2026-12-17/LOCAL_LINK_REMOVAL_VERIFICATION.json.
+
+### Honour Code wording revision
+
+Shortened the GPT-assistance sentence at the user's request, retaining the code, debugging and data/evaluation-script wording. The report remains 40 pages. Only physical page 3 changed; the other 39 pages are pixel-identical. All scientific chapter sources, results and the separate research paper are unchanged. Updated both the canonical report and its named dissertation copy, alongside the editable source package. See segmentation-study/report-2026-12-17/HONOUR_PHRASE_REMOVAL_VERIFICATION.json.

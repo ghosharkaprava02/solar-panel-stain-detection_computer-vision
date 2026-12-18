@@ -13,10 +13,11 @@
   "geometryAndProtocolTestsPassed": 9,
   "liveApplicationAndArtifactChecksPassed": 6,
   "pdfPages": 40,
-  "pdfSha256": "a792f30986833828756560535853432d9bff5cd5df13ff507031bf0a12dc5118",
+  "pdfSha256": "23e4f3796876e98ceb4d60e94dc62330be6fe1ce5d74e00b1b77b6ed8c8a61b7",
   "activePdfRepositoryLink": "https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision",
   "reportChanges": "Honour Code, reproducibility appendix and associated contents/list entries only; other 34 pages pixel-identical and all scientific chapter text hashes unchanged.",
   "newTrainingOrAccuracyStudy": false,
   "reportLocalWebsiteLinkRemoved": true,
-  "reportRevisionDate": "2026-12-18"
+  "reportRevisionDate": "2026-12-18",
+  "honourCodeWordingRevised": true
 }

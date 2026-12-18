@@ -169,7 +169,7 @@ write('Preamble/Acknowledge.tex',r'\chapter*{Acknowledgements}\addcontentsline{t
 
 \section*{Honour Code}
 \addcontentsline{toc}{section}{Honour Code}
-I certify that this dissertation presents my own project work, with third-party sources and generative AI assistance acknowledged. I defined the project objectives and practical requirements. \href{https://chatgpt.com/}{GPT} assisted with code development and debugging, data-preparation and evaluation scripts, and report structuring, drafting and editing. Public datasets, existing annotations and third-party software are credited in the report. I take responsibility for the submitted work and the interpretation of its results.
+I certify that this dissertation presents my own project work, with third-party sources and generative AI assistance acknowledged. I defined the project objectives and practical requirements. \href{https://chatgpt.com/}{GPT} assisted with code development and debugging, and with data-preparation and evaluation scripts. Public datasets, existing annotations and third-party software are credited in the report. I take responsibility for the submitted work and the interpretation of its results.
 ''')
 write('Preamble/Abbreviations.tex',r'''
 \chapter*{Abbreviations and Notation}
