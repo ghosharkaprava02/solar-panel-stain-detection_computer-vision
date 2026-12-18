@@ -255,7 +255,7 @@ This study treats visible soiling and obstruction coverage as a segmentation-bas
 The contribution combines public-mask auditing, explicit geometry, repeated-frame handling and matched area/overlap evaluation in a working tool. Author-assisted crops, residual dependence, reference quality and limited repetition bound the result. It supports a reproducible research prototype and identifies the independent-site and geometric validation needed before operational cleaning decisions.
 
 \section*{Reproducibility and Data Availability}
-Data sources appear in References~\cite{duran,go,soilingnet,pvsdl}. De-Solar code is pinned to \texttt{96b6980f44d1875f65ff70d25c98e770e11b2148}, and SoilingNet to \texttt{87c4ed6b15db011f61a3b61f53236a4f973888fd}. The local artifact retains acquisition scripts, manifests, crop coordinates, protocols, all target histories and checkpoint choices, per-image metrics and deployment audits. The paper-generation script independently recalculates UAV scores from saved native counts and checks the frozen protocol hash. Full corpora require restoration from attributed author sources. Public download access is distinct from image/annotation redistribution permission, and no public deposit or external paper submission is claimed.
+Data sources appear in References~\cite{duran,go,soilingnet,pvsdl}. De-Solar code is pinned to \texttt{96b6980f44d1875f65ff70d25c98e770e11b2148}, and SoilingNet to \texttt{87c4ed6b15db011f61a3b61f53236a4f973888fd}. The local artifact retains acquisition scripts, manifests, crop coordinates, protocols, all target histories and checkpoint choices, per-image metrics and deployment audits. The paper-generation script independently recalculates UAV scores from saved native counts and checks the frozen protocol hash. Full corpora require restoration from attributed author sources. Public download access is distinct from image/annotation redistribution permission, and no external paper submission is claimed.
 
 \begin{samepage}
 \section*{Acknowledgements}
@@ -276,4 +276,10 @@ I thank Professor \mbox{Raghunathan Rengaswamy}, my primary supervisor at the In
 \bibitem{upernet} Tete Xiao, Yingcheng Liu, Bolei Zhou, Yuning Jiang, and Jian Sun. 2018. Unified Perceptual Parsing for Scene Understanding. In \emph{European Conference on Computer Vision}. 418--434. \url{https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Tete_Xiao_Unified_Perceptual_Parsing_ECCV_2018_paper.php}.
 \bibitem{segformer} Enze Xie, Wenhai Wang, Zhiding Yu, Anima Anandkumar, Jose M. Alvarez, and Ping Luo. 2021. SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers. In \emph{Advances in Neural Information Processing Systems}, Vol.~34. 12077--12090. \url{https://arxiv.org/abs/2105.15203}.
 \end{thebibliography}
+\section*{Code Availability}
+The project code, trained model checkpoints, experimental records and reproduction instructions are available at:
+\begin{flushleft}\small
+\url{https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision}
+\end{flushleft}
+Original datasets remain with their respective authors and can be retrieved using the included acquisition scripts.
 \end{document}

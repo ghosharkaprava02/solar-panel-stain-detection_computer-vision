@@ -9,7 +9,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 PAPER = ROOT/'paper-2026-12-17'
 OUT = HERE/'source'
-article = (PAPER/'article.tex').read_text(encoding='utf-8')
+# Freeze the approved report text independently of later paper-only availability edits.
+PAPER_SOURCE = HERE/'paper-source-frozen.tex'
+article = PAPER_SOURCE.read_text(encoding='utf-8')
 
 def write(relative, text):
     p=OUT/relative
@@ -566,7 +568,7 @@ The scripts and retained checkpoints support reproduction of the recorded study.
 ap.write_text(worked+repro,encoding='utf-8')
 
 source_files={str(p.relative_to(OUT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in OUT.rglob('*') if p.is_file() and p.suffix in ['.tex','.bib','.png']}
-(HERE/'REPORT_SOURCE_MANIFEST.json').write_text(json.dumps({'pageLimit':40,'template':'Generic Report Template.zip','paperSourceSha256':hashlib.sha256((PAPER/'article.tex').read_bytes()).hexdigest(),'sourceFiles':source_files,'newTraining':False,'declarationIncluded':True},indent=2),encoding='utf-8')
+(HERE/'REPORT_SOURCE_MANIFEST.json').write_text(json.dumps({'pageLimit':40,'template':'Generic Report Template.zip','paperSourceSha256':hashlib.sha256(PAPER_SOURCE.read_bytes()).hexdigest(),'paperSourceSnapshot':PAPER_SOURCE.name,'sourceFiles':source_files,'newTraining':False,'declarationIncluded':True},indent=2),encoding='utf-8')
 print('Report source created:',len(source_files),'files; ten chapters, front matter, bibliography and appendices.')
 
 if __name__=='__main__':

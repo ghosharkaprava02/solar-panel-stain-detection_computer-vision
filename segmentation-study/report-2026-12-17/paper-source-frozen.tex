@@ -1,0 +1,279 @@
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\setlength{\emergencystretch}{3em}
+\input{numbers}
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\acmConference{}{}{}
+\acmDOI{}
+\acmISBN{}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\AtBeginDocument{\fancyhead{}\fancyfoot{}\fancyfoot[C]{\thepage}}
+\begin{document}
+\title{Soiling and Obstruction Coverage on Solar Panels:\texorpdfstring{\\}{ }An Evaluation of Segmentation Models}
+\author{Arkaprava Ghosh}
+\affiliation{\institution{Indian Institute of Technology Madras}\city{Chennai}\country{India}}
+\affiliation{\institution{University of Birmingham}\city{Birmingham}\country{United Kingdom}}
+\begin{abstract}
+Visual inspection of photovoltaic panels requires an estimate of affected area as well as a clean-or-dirty decision. This paper evaluates binary segmentation for visible soiling and obstruction coverage using existing public reference masks. An initial source-domain experiment compares U-Net, SegFormer and two UPerNet systems on 84 source families from a predominantly generated release. U-Net is selected by validation Dice. A second experiment audits 3,145 De-Solar UAV image--mask pairs, excludes 1,014 training frames linked to publisher-test images, and compares U-Net and SegFormer fine-tuning with and without an area-fraction penalty. Selection uses validation coverage error with an overlap constraint. On 628 held-out crops in 159 approximate similarity groups, the selected SegFormer system achieves category- and group-balanced coverage mean absolute error of \UAVMAE{} percentage points and Dice of \UAVDice{}. The earlier screening-assisted pipeline has error of \OldMAE{} percentage points when its masks are counted across the same cohort. Standard SegFormer scores slightly better on test, so the area penalty does not establish consistent improvement. A browser application exposes the predicted mask, denominator and optional planar rectification. Author-assisted crops, residual frame dependence and limited source diversity restrict the findings to a release-level benchmark rather than independent-site performance.
+\end{abstract}
+\ccsdesc[500]{Computing methodologies~Image segmentation}
+\ccsdesc[300]{Computing methodologies~Neural networks}
+\keywords{solar-panel inspection, semantic segmentation, soiling coverage, UAV imagery, domain adaptation, evaluation}
+\maketitle
+\thispagestyle{plain}
+
+\section{Introduction}
+Photographs can show deposits and obstructions on photovoltaic modules, but an image labelled dirty does not say how much of the visible surface is affected. An operator also needs to know where the affected regions are and what region the percentage describes. A small deposit on a close panel view and the same deposit in a wide array image have different image fractions. The denominator is therefore part of the measurement, rather than a detail to add after training.
+
+This project began with a U-Net prototype for stain segmentation and planar coverage calculation. The subsequent research asks whether its model choice survives a broader comparison and whether existing public masks can support area validation on real UAV photographs without new student annotation. Public releases offer image classes, bounding boxes, generated support masks and pixel masks. These cannot be treated as interchangeable evidence. A clean/dirty classifier cannot independently establish the error of a stain-percentage estimate.
+
+Two principal experiments address this problem. The first compares four segmentation systems under a fixed source-family and capture-date split. The second adapts two of those systems to the De-Solar obstruction release and tests an additional area-fraction loss. Both raw earlier segmenters and the complete screening-assisted pipeline remain in the comparison, because changes to screening affect the final mask. A separate SoilingNet study supplies controlled-camera evidence with a different assessment denominator.
+
+The research questions are: (i) which system does source-domain validation select; (ii) how much does the adapted pipeline improve coverage on matched UAV crops; and (iii) does penalising area error consistently help the two architectures? These questions concern the implemented systems and available data. They do not presume that a transformer must outperform a convolutional model or that an area penalty must improve an area metric.
+
+The contribution is an audited measurement workflow. It resolves dataset-specific label codes, records the assessed geometry, reduces detected repeated-frame overlap, and reports both spatial agreement and area error. The study preserves negative findings: a stronger test score does not replace a validation-selected model, the area objective is not uniformly beneficial, and improved target results do not remove earlier-domain failures. A working application makes the estimates inspectable. No new architecture or state-of-the-art performance claim is made.
+
+\section{Related Work}
+DeepSolarEye links panel photographs with power-loss information and studies weakly supervised soiling localisation~\cite{mehta}. Its controlled-deposition setting supports development while leaving transfer to other installations unresolved. Go et al.~\cite{go} address limited soiling-shape and panel diversity through generative augmentation. Their Translucent release provides supervision for the initial experiment. Its generated-pair count is much larger than its source-family count; treating every variant as independent would exaggerate the evidence.
+
+SoilingNet~\cite{soilingnet} supplies eight-class masks for 184 DeepSolarEye photographs. Its repository documents problems with an earlier augmentation-before-split evaluation. Here, originals and a date-based split replace those augmented partitions and reported accuracies. De-Solar, released with SolarFormer++~\cite{duran}, provides UAV photographs and obstruction masks. The present study uses that release for coverage evaluation. It does not reproduce SolarFormer++ or compare its published scores against a differently processed split.
+
+U-Net combines encoder--decoder features through skip connections~\cite{unet}; the baseline uses ResNet34. SegFormer combines hierarchical transformer features with a lightweight segmentation head~\cite{segformer}; B0 offers a compact alternative. UPerNet provides a multi-scale parsing head~\cite{upernet}, paired here with ConvNeXt V2-Atto~\cite{convnext} or MobileNetV4-Conv-Small~\cite{mobilenet}. These systems use Segmentation Models PyTorch~\cite{smp}. They are configured model-family variants, rather than exact reproductions of every original paper. Capacity and pretraining differ, so the comparison cannot isolate a decoder effect or establish a ranking independent of convergence and domain.
+
+The target is visible affected fraction. Deposit thickness, transparency, power loss and cleaning cost are separate quantities. A binary mask identifies visible support but cannot establish an economically optimal cleaning decision by itself.
+
+\section{Data and Assessment Regions}
+\subsection{Source-family segmentation pilot}
+The downloaded Translucent archive contains 42,840 image--mask pairs derived from 84 source families. Preparation assigns 49 families to training, 14 to validation and 21 to test on disjoint capture dates. Each training family contributes one source-photo candidate and two generated variants from each of ten panel-background prefixes: the first and middle entries after filename sorting. This gives $49\times21=1,029$ fitting pairs, rather than using every generated variant. Validation and test retain one source-photo candidate per family. Native masks are $127\times131$ pixels. Supplied JPEG masks are thresholded at 128 and saved as binary labels.
+
+Family separation prevents generated relatives from entering different partitions, but does not verify independent physical panels or sites. Source-photo status is inferred from filename and appearance within the release, without an original-camera crosswalk. The source paper's separate 100-image real test set was not verified in the archive and is not replaced by these 21 cases. The pilot also lacks independently verified clean source photographs, so clean-image specificity cannot be estimated from it.
+
+\subsection{De-Solar acquisition and label audit}
+The target experiment uses the author-linked \texttt{solarPV.zip} release~\cite{duran}. The archive is 766,573,515 bytes, has a recorded SHA-256 and passes a ZIP integrity check. Its type-specific folders contain 3,145 pairs: 501 Dirt, 493 Droppings, 992 Branch, 500 Leaves and 659 Paper. The combined folder repeats the collection and is not counted as extra originals. Exact image stems are paired with corresponding \texttt{\_Mask} files; geometry and allowed class values are checked.
+
+Label codes differ. Dirt, Droppings and Branch use 1 for panel and 2 for obstruction. Leaves and Paper use 0 for panel and 1 for obstruction. All use 255 for ignored pixels. A single high-intensity threshold would misread the labels. Preparation therefore applies folder-specific remapping into one positive class. Category names describe the source subsets; the network does not identify five material classes at each pixel. Dirt and droppings represent the narrower soiling task, while branches, leaves and paper extend it to visible maintenance obstructions.
+
+Ignored borders complicate the denominator. Using only the author's validity map, preparation finds the largest centred, approximately aspect-preserving rectangle containing no ignored pixel. Integral-image validity queries and a scale search determine this rectangle. This gives a complete binary reference for the crop. It is author-ROI-assisted framing, not an independently validated module detector or a global maximum-area rectangle search.
+
+Across all 3,145 pairs, the median retained source-photo area is 87.86\%, and the median retained fraction among source-positive masks is 98.03\%. These are preprocessing statistics, not model scores. Edge deposits can be omitted. One source-positive leaf test image loses its entire deposit in the crop and remains in test as a clean assessed subregion. In total, 24 of the 628 test crops have clean references. All crop coordinates and retained proportions are saved. A clean crop does not imply that the original module is clean.
+
+\subsection{Repeated frames and partitions}
+Exact decoded crops are connected, including across folders. Within each category, pairs also connect when their 63-bit perceptual-hash distance is at most eight and their normalised $32\times64$ binary-mask IoU is at least 0.85. Transitive connected components become approximate similarity groups. The existing masks support this split audit; no predicted pseudo-mask supplies test truth.
+
+Publisher test membership is preserved. Training frames connected to test components are excluded from fitting, rather than transferred into test. This removes 1,014 training frames. Remaining development groups are allocated whole to training or validation with seed 13026 and an approximately 20\% validation-image target per category. No included recorded component crosses partitions (Table~\ref{tab:split}).
+
+\begin{table*}[t]
+\caption{De-Solar cohorts after repeated-frame screening. Counts describe paired crops and approximate similarity groups, not independent installations. All 628 type-specific publisher-test frames remain in test.}
+\label{tab:split}\centering\small\input{tables/split}
+\end{table*}
+
+This rule reduces detected overlap but cannot establish that every repeated configuration is found. Author metadata contains sub-second frames. Numeric crop identifiers lack a verified original-session crosswalk, and separate archive fold names are not assumed to identify independent flights. Recorded component separation is consequently an audit property of this rule, rather than proof of independent-site testing.
+
+\subsection{Other supervision}
+SoilingNet provides 184 original $192\times192$ photographs and RGB masks with identical label channels. Classes 2--7 become stain; classes 1--7 separately define an author-panel region for a diagnostic denominator. The primary metric uses the full photograph. Capture-day assignments retain 121 training, 36 validation and 27 test originals, with three dates in test. All 368 original files are checked against source Git blob hashes. Augmented copies are excluded. The data share the DeepSolarEye setup with earlier source data and use controlled appearances, limiting independent natural-soiling claims.
+
+PVSDL~\cite{pvsdl} provides image-level clean/dirty labels. From 1,700 publisher images, automatic duplicate exclusions retain 1,186 training, 254 validation and 255 test images for the earlier screen. These labels cannot validate mask area. Earlier diagnostic exposure to part of the publisher test is recorded; only 45 test cases were previously unused. This is a qualified image-class transfer check rather than a fresh independent coverage benchmark.
+
+\section{Method}
+\subsection{Model configurations and comparison scope}
+The four source systems cover a conventional convolutional baseline, a hierarchical transformer and two compact backbones with a common parsing head. Table~\ref{tab:configuration} records their full configured parameter counts and selected source thresholds. U-Net is the largest system here; compact transformer does not mean larger than every convolutional alternative. These counts include the segmentation heads and are not just encoder sizes.
+
+\begin{table}[t]
+\caption{Configured source models. Parameter counts include encoder and segmentation head. Thresholds are selected on source validation and are not the later UAV thresholds.}
+\label{tab:configuration}\centering\small\input{tables/configuration}
+\end{table}
+
+Equal image size, data and epoch count give a controlled training schedule, but not equal computation or proof of convergence. Parameter count alone does not establish latency. The target experiment retains the source-validation winner, U-Net, and a compact transformer counterpart, SegFormer, for the two-objective comparison. It therefore tests adaptation in these two systems rather than all four source architectures. In particular, it does not rule out a stronger adapted UPerNet system.
+
+\subsection{Pixel prediction and coverage}
+Let $\Omega_i$ be the assessed region for image $i$, with $N_i$ pixels and reference $y_{ij}$. The network produces logits on a resized input grid. A sigmoid gives probabilities, which are bilinearly resized to the native crop before thresholding:
+\begin{equation}
+\hat y_{ij}=\mathbf{1}\{p_{ij}\geq t\},\qquad \hat C_i=\frac{100}{N_i}\sum_{j\in\Omega_i}\hat y_{ij}.
+\label{eq:coverage}
+\end{equation}
+Reference coverage $C_i$ uses $y_{ij}$ in the same expression. The denominator is identical for reference and prediction. Thresholds come from validation. Training labels use nearest-neighbour resizing to preserve class values. Enlarging a probability map does not recover absent optical detail. RGB inputs use the recorded ImageNet means and standard deviations.
+
+Earlier complete Balanced combines the dense U-Net with an image screen. Frozen MobileNetV4 features feed a trained logistic classifier that can suppress the dense mask. This reduces false positives but can create disputed zeros. The application withholds the percentage when screening suppresses a raw foreground fraction of at least 0.5\%. Historical forced-rule counts remain available for full-cohort comparisons, and must be distinguished from the reportable subset. The new target-specific profile uses dense segmentation without that inherited screen.
+
+\subsection{Objectives}
+The standard objective combines mean binary cross-entropy with a smoothed soft Dice loss:
+\begin{equation}
+L_{\rm std}=\tfrac12 L_{\rm BCE}+\tfrac12\left(1-\frac{2\sum_jp_jy_j+1}{\sum_jp_j+\sum_jy_j+1}\right).
+\end{equation}
+The area-aware variant adds a difference between soft predicted and reference fractions on the training grid:
+\begin{equation}
+L_{\rm area}=L_{\rm std}+\left|\frac1N\sum_jp_j-\frac1N\sum_jy_j\right|.
+\end{equation}
+Both objectives average over the batch. The area coefficient is fixed at 1.0 before target predictions. Equal total fractions can occur at different locations, so overlap remains a selection constraint. This is a simple loss ablation, not a claimed new segmentation architecture.
+
+\subsection{Source training and model selection}
+All four source systems use six epochs, $128\times128$ inputs, batch eight and seed 42. AdamW~\cite{adamw} uses learning rate $3\times10^{-4}$ and weight decay $10^{-4}$. Encoder and decoder are trainable throughout. Augmentation applies paired horizontal/vertical flips and brightness scaling from 0.85 to 1.15. Five shuffled training examples are dropped per epoch to keep complete batches, producing 128 updates per epoch.
+
+U-Net, SegFormer and MobileNetV4 use ImageNet-based encoder initialisation; ConvNeXt V2 uses its recorded masked-autoencoder/ImageNet provenance. SegFormer and UPerNet decoder widths are 128. The checkpoint with best validation Dice at threshold 0.5 is retained, then thresholds 0.1--0.9 are compared by validation Dice. Validation selects the system. The fourth, predeclared MobileNetV4 candidate runs separately under the same split and budget. Different deterministic shuffle histories, capacity and pretraining restrict causal architecture comparisons.
+
+\subsection{Target fine-tuning}
+The target experiment fine-tunes copies of the earlier U-Net and SegFormer checkpoints. Each receives standard and area-aware loss, giving four candidates. All use $192\times192$ input, batch eight, seed 42 and six epochs. AdamW uses learning rate $10^{-4}$, weight decay $10^{-4}$ and gradient-norm clipping at 1.0. The encoder is frozen, with encoder batch-normalisation in evaluation mode, for two epochs. The final four train all parameters. Joint flips, right-angle rotations and brightness scaling from 0.9 to 1.1 apply only to training.
+
+Each epoch samples one crop from every one of the 482 target training groups. Auxiliary fitting adds 121 SoilingNet training originals and 49 earlier source-training originals, producing 652 sampled examples per epoch from 1,350 eligible pairs. All 1,180 target training crops remain eligible, but six epochs need not visit every one. Earlier validation/test dates remain outside fitting. Generated source variants and weak all-zero targets inferred from image classes are not added to this fit.
+
+The separate SoilingNet study trains both architectures with seeds 42 and 2026 for twelve epochs at 192 pixels, batch eight and standard loss, starting from source checkpoints. Validation minimises full-photo area MAE under its recorded Dice non-degradation rule. Its overlap floor is weak because the raw source model transfers poorly. The selected Dice is therefore reported explicitly rather than treating low area error as sufficient quality evidence.
+
+\section{Evaluation Protocol}
+Per-image error $e_i=\hat C_i-C_i$ is in percentage points (pp): predicting 12\% against 10\% gives 2 pp error. Frame-weighted MAE averages $|e_i|$ over photographs. Foreground overlap is
+\begin{equation}
+D_i=\frac{2TP_i}{2TP_i+FP_i+FN_i},\qquad J_i=\frac{TP_i}{TP_i+FP_i+FN_i}.
+\end{equation}
+Both-empty masks receive Dice and IoU of 1. Overall pixel accuracy is unsuitable as the primary metric: a clean-only prediction can attain high accuracy while missing small deposits. Conversely, a misplaced mask can have the correct total area. Spatial and area metrics must be read together.
+
+The primary UAV measure weights the five categories equally, then groups equally within category, then frames equally within group:
+\begin{equation}
+{\rm MAE}_{CG}=\frac15\sum_c\frac1{G_c}\sum_g\frac1{n_{cg}}\sum_{i\in(c,g)}|e_i|.
+\end{equation}
+Dice$_{CG}$ applies the same averaging to $D_i$. Long sequences thus do not dominate the primary result. Ordinary frame-weighted scores remain separate. Signed bias, the 90th-percentile absolute frame error, and reference-positive/clean subsets diagnose errors hidden by a mean.
+
+Target selection minimises validation MAE$_{CG}$ subject to Dice$_{CG}\geq0.60$ and at least the earlier raw U-Net value minus 0.02; 0.60 is the active bound here. Thresholds are fixed at 0.2--0.7 in 0.1 steps. Ties prefer higher Dice and thresholds nearer 0.5. Every candidate completes its validation selection before test scoring. The test ranking never replaces the recorded winner.
+
+Global replacement requires at least 15\% lower target-validation MAE, the target overlap guard, source-validation Dice within 0.03, source-validation MAE within 0.5 pp, and publisher-validation balanced accuracy within 0.01 of earlier Balanced. For the new dense model, at least 0.5\% predicted foreground indicates a dirty image. This checks the consequence of removing screening, while preserving the distinction between image labels and area references.
+
+Two thousand bootstrap resamples draw approximate components within each category. The resulting range is descriptive and conditional on the recorded grouping. Residual dependence and one target training seed prevent independent-site or training-uncertainty interpretation. Further choices motivated by this now-inspected test set would require a fresh final evaluation set.
+
+Experiments use PyTorch 2.6.0+cpu, Segmentation Models PyTorch 0.5.0 and timm 1.0.22 on a Windows CPU environment with four intra-operation threads. Source revisions, crop coordinates, protocols, histories, model hashes and per-case scores are retained. Host interruptions inflate elapsed training times, so they are excluded from efficiency claims. Acquisition scripts restore omitted source imagery without changing frozen partitions.
+
+\section{Results}
+\subsection{Initial four-system comparison}
+Table~\ref{tab:source} compares the same 21 source-photo candidates. U-Net has the highest validation Dice, 0.735, and is selected. ConvNeXt V2 has the highest descriptive test Dice, 0.850, and lowest test MAE, 0.660 pp. U-Net scores 0.839 and 0.708 pp. The changed test ordering does not justify retrospective selection. SegFormer test Dice is 0.830, while the configured MobileNetV4 segmentation system reaches 0.770.
+
+\begin{table*}[t]
+\caption{Initial source-domain comparison, 14 validation and 21 test families. MAE describes the supplied crop fraction. An asterisk marks validation selection rather than the best descriptive test row.}
+\label{tab:source}\centering\small\input{tables/source}
+\end{table*}
+
+These differences remain conditional on one short training budget and a limited source release. They do not establish a decoder-only advantage or real-UAV accuracy. The large errors of the unadapted models on De-Solar make the transfer limitation concrete.
+
+\subsection{UAV selection and matched test}
+SegFormer with area loss has the lowest eligible validation MAE$_{CG}$, 0.504 pp, with Dice$_{CG}=0.816$, at epoch six and threshold 0.6 (Table~\ref{tab:selection}). U-Net with area loss selects epoch four. Figure~\ref{fig:validation} shows the validation trajectories.
+
+\begin{table}[t]
+\caption{Target-validation checkpoint choices. All candidates complete six training epochs before final test scoring. An asterisk marks the validation-selected system.}
+\label{tab:selection}\centering\footnotesize\input{tables/selection}
+\end{table}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{images/validation.png}
+\caption{Validation trajectories for the four target runs, with category/component weighting. Checkpoint and threshold choices use validation, not the target test scores.}
+\label{fig:validation}
+\Description{Two six-epoch plots show validation area error and Dice. Area error generally decreases but is not monotonic. SegFormer with area loss finishes with the lowest eligible validation error.}
+\end{figure*}
+
+On the same 628 native crops, the selected system achieves MAE$_{CG}=\UAVMAE{}$ pp and Dice$_{CG}=\UAVDice{}$ (Table~\ref{tab:uav}). Earlier complete Balanced has \OldMAE{} pp and Dice 0.167. Raw earlier U-Net and SegFormer errors are 22.639 and 29.203 pp. The adaptation recipe therefore gives a large gain within this assessed release.
+
+\begin{table*}[t]
+\caption{Matched De-Solar test: 628 crops, 159 approximate groups. CG weights categories and then groups equally; F weights frames equally. An asterisk marks validation selection. Rows use frozen thresholds and identical native reference regions. Earlier Balanced counts forced-rule masks across all cases, although the current interface would withhold 578 disputed percentages.}
+\label{tab:uav}\centering\small\input{tables/uav}
+\end{table*}
+
+The earlier Balanced row counts masks including suppressed zeros, rather than scoring a selected reportable subset. Screening and raw segmentation disagree substantially in 578 cases, so the current interface would withhold their percentages. The comparison does not establish selective prediction accuracy or cleaning benefit. Raw-model rows expose transfer failure independently of screening.
+
+Selected-model frame-weighted MAE is \FrameMAE{} pp and mean frame Dice is 0.832. Signed frame bias is \FrameBias{} pp, with 90th-percentile absolute error \FramePninety{} pp, indicating underestimation on average. All four adapted candidates predict zero foreground on the 24 reference-clean assessed crops. This small, category-concentrated subset is not a comprehensive clean-negative evaluation. On 604 reference-positive crops, the selected model has MAE 1.004 pp and mean Dice 0.825.
+
+The descriptive 95\% percentile component-bootstrap range for selected MAE$_{CG}$ is 0.614--0.897 pp. It describes resampling approximate components in this release, without covering seed variability or resolving missing session provenance.
+
+\subsection{Coverage range and individual errors}
+Reference coverage in the 628 assessed crops ranges from 0 to 19.66\%, with median 4.82\%. There are 147 crops with at least 10\% reference coverage, but none at 20\% or above. An interface that displays a 0--100\% percentage does not imply that this entire range has been validated. Large, near-total deposits remain outside the observed target-test range.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{images/scatter.png}
+\caption{Matched coverage estimates for earlier Balanced and the selected UAV system. Each panel uses the lexicographically first crop identifier from every test similarity group: 159 points, chosen independently of predictions. The dashed line is equality. Both axes retain the full percentage scale to show earlier overestimation. This descriptive subset is not the category/group-weighted metric and does not add independent observations.}
+\label{fig:scatter}
+\Description{Two scatter plots compare existing-mask coverage with predicted coverage. The selected system lies nearer equality; its Dirt examples tend below the line. Reference values occupy less than twenty percent of the horizontal scale.}
+\end{figure*}
+
+Figure~\ref{fig:scatter} reduces visual repetition by showing one fixed crop per group, while the reported metrics continue to use every crop under the stated weighting. Selected-model absolute error exceeds 1 pp on 117 of 628 frames and 5 pp on 34 frames. These are frame counts, not estimates of independent deployment failure probabilities. Together with the 3.929 pp frame-error 90th percentile, they show why the aggregate MAE is not an error bound for an upload. The 24 clean references comprise 23 Paper crops and one Leaves crop, giving no direct clean-crop evidence within Dirt, Droppings or Branch.
+
+\subsection{Area-loss ablation}
+The ablation is mixed. Standard SegFormer has test MAE$_{CG}=0.728$ pp and Dice$_{CG}=0.841$, slightly better than the validation-selected area variant. Standard U-Net has the strongest Dice$_{CG}$, 0.846, with MAE$_{CG}=0.734$ pp. Its area variant is worse at 1.562 pp and 0.801. Validation choices remain fixed. One seed and different selected epochs limit claims of an objective or architecture advantage.
+
+The area term averages soft probabilities during training, whereas evaluation counts thresholded native pixels. Improved soft-area agreement need not improve the final binary area. Loss weight, probability calibration, checkpoint selection and the source/target mixture are possible factors, but their causes are not isolated here. They were not retuned using the test outcomes. The result supports neither consistent benefit from area loss nor a statistically established transformer advantage.
+
+\subsection{Category behaviour}
+Dirt is the weakest selected-model subset (Table~\ref{tab:category}), with group-balanced MAE \DustMAE{} pp and Dice 0.731. Its frame-weighted MAE is 4.037 pp and pooled foreground recall is 0.661. Thus, the five-category mean is smaller than the error on the category most directly associated with diffuse dirt. Giving only Dirt and Droppings equal category weight yields 1.386 pp.
+
+\begin{table}[t]
+\caption{Selected-model category results. $n/G$ gives crops/groups. MAE is in pp and averages groups within the category.}
+\label{tab:category}\centering\small\input{tables/category}
+\end{table}
+
+Leaves and Paper have group Dice of 0.906 and 0.927. Branch and Droppings are near 0.804. These are results on source categories, not a deployed five-class material classifier. Droppings has only five test groups, limiting the scope of its low error.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=0.89\textwidth,height=3.55in,keepaspectratio]{images/qualitative.png}
+\caption{Fixed median-reference test case per category: photograph (top), existing reference (middle), selected-system overlay (bottom). Selection ignores prediction quality. De-Solar images/masks: SolarFormer++ authors~\cite{duran}; validity crops and overlays: this project.}
+\label{fig:qualitative}
+\Description{Five columns show Dirt, Droppings, Branch, Leaves and Paper with their reference masks and orange predicted overlays. The Dirt example contains visibly missed reference area.}
+\end{figure*}
+
+Figure~\ref{fig:qualitative} uses examples fixed by reference coverage. In the Dirt demonstration, reference coverage is 18.94\% and prediction is 14.84\%, an error of 4.10 pp. Earlier complete Balanced predicts 66.49\% on the same crop. This illustrates both improvement and remaining undercoverage. It does not imply that each upload falls within the aggregate mean error.
+
+\subsection{Controlled-camera study}
+SoilingNet validation selects SegFormer, seed 42, epoch 11 and threshold 0.7. On the 27-image full-photo test it achieves MAE \SoilMAE{} pp and Dice \SoilDice{}, against earlier complete Balanced at 35.322 pp (Table~\ref{tab:soil}). SegFormer seed 2026 has a stronger descriptive test result, but does not replace the validation choice.
+
+\begin{table}[t]
+\caption{Separate SoilingNet full-photo test, 27 images from three dates. It shares the DeepSolarEye setup with earlier data. The selected row is marked; scores are not pooled with UAV crop results.}
+\label{tab:soil}\centering\footnotesize\input{tables/soil}
+\end{table}
+
+The selected source-camera Dice is substantially below its UAV counterpart, despite area MAE below one pp. A small affected fraction can make the total area error look favourable while boundaries remain inaccurate. Differences between seeds reinforce the need to report more than a single selected score. This model also fails global promotion safeguards and remains supporting research evidence.
+
+\section{Inspection Tool and Verification}
+The browser interface accepts an upload or a fixed held-out example. It shows the assessed image, binary mask, overlay and numerical coverage, and saves counts and settings in downloadable JSON. An existing-reference percentage appears only when a supplied mask exists; ordinary uploads do not receive an invented reference value.
+
+Entire-image mode includes every uploaded pixel in the denominator, including background. Optional four-corner mode selects one flat rectangular panel and applies a homography before counting. This is framing assistance rather than stain annotation. For an ideal planar rectangle with correct corners, choosing a different output aspect ratio applies a constant affine stretch and does not change its area fraction. The implementation estimates output dimensions from image edges; it does not recover metric dimensions. Corner errors, non-planarity, lens distortion, resampling and the segmenter's response to image stretching can still affect coverage. These geometric effects are not measured by the native-crop benchmark.
+
+Identity, horizontal flip, vertical flip and 180-degree rotation provide a sensitivity check. Large percentage changes, unstable screening or moving masks trigger review. These are not calibrated confidence intervals. The fixed Dirt case spans 14.02--14.84\% under those orientations, yet its reference is 18.94\%. Consistency does not establish correctness.
+
+A configurable threshold can flag an image for cleaning review; 10\% is an illustrative policy. No experiment validates an electrical-loss or economic threshold. The new UAV profile is labelled research and the earlier default stays available. Target-area and overlap guards pass, but source-validation Dice falls from 0.735 to 0.695, beyond the 0.03 tolerance. Publisher-validation balanced accuracy falls from 0.853 to 0.482 when the dense decision replaces screening assistance. Source area error remains within tolerance. These failures explain why a good target score does not justify unrestricted default replacement.
+
+Verification covers label coding, crop validity, split separation, native denominator arithmetic and metric weighting against independent test oracles. The deployed prediction code reproduces the frozen batched pixel counts exactly on all 628 target crops. Twelve live application test methods and twelve against a separately packaged copy pass, including optional geometry and saved-reference restoration. These checks establish software consistency in the tested environment, rather than new independent accuracy evidence. The portable-copy test reuses existing dependencies and is not a clean-machine installation certification.
+
+\section{Discussion}
+The main finding is a large matched release-level improvement in area error and spatial overlap. Its interpretation has several constraints. The old and adapted pipelines differ in input resolution, auxiliary training, thresholds and screening, so the before/after result measures their combined change. It does not isolate adding target data as the sole cause. The within-target objective comparison is narrower, but still uses one seed and validation-selected checkpoints.
+
+The assessment region comes from author validity geometry. That gives an exact denominator for the derived crop, without establishing automatic module extraction. It can exclude edge deposits, including an entire test deposit. Agreement with a crop mask therefore does not establish whole-module coverage or physical square metres. The class and boundary accuracy of the author masks also remain uncertain; this study checks consistency rather than independently re-annotating them.
+
+Similarity groups reduce detected overlap but do not replace missing provenance. The 628 crops are not 628 independent installations. Leaves and Paper retain only 32 and 36 training crops, and Droppings has five test components. Equal-group weighting avoids giving long sequences excessive influence, but cannot create site or configuration diversity. Natural provenance of each deposited material is not independently verified.
+
+Source, UAV and SoilingNet errors have different meanings. The source pilot's 0.708 pp and target 0.753 pp involve different masks, sources, framing and weighting, so they cannot rank generalisation by magnitude alone. The meaningful before/after comparison uses identical target crops. Shared DeepSolarEye origin and three source-camera test dates prevent the SoilingNet result from becoming an independent field-site confirmation.
+
+Six-epoch CPU budgets leave convergence unresolved, while one target seed leaves training variability unmeasured. Higher resolution may preserve small deposits where original photographs contain detail, but cannot add detail to already small crops. Independent natural-soiling masks, verified session/panel grouping and repeated seeds would strengthen the evidence more than continued tuning against this observed test. A target-data ablation and fixed-checkpoint objective comparison would help identify which changes drive the gain. These are proposed experiments, not completed work.
+
+General 3D inspection needs additional geometry. A future workflow would register cameras to a reconstructed or supplied mesh, project predictions with visibility checks, and fuse repeated observations without double-counting faces. Stained triangle area divided by assessed surface area would replace image fraction. Unobserved faces would stay unknown and metric area would require scale. No 3D measurement is implemented or validated here.
+
+\section{Conclusion}
+This study treats visible soiling and obstruction coverage as a segmentation-based measurement task. U-Net wins initial source validation among four systems. A second experiment adapts U-Net and SegFormer to audited De-Solar crops and selects SegFormer with an area penalty. Its MAE$_{CG}$ of \UAVMAE{} pp and Dice$_{CG}$ of \UAVDice{} improve substantially over earlier complete Balanced on matched crops, while the standard-loss alternatives prevent a claim of consistent area-loss benefit.
+
+The contribution combines public-mask auditing, explicit geometry, repeated-frame handling and matched area/overlap evaluation in a working tool. Author-assisted crops, residual dependence, reference quality and limited repetition bound the result. It supports a reproducible research prototype and identifies the independent-site and geometric validation needed before operational cleaning decisions.
+
+\section*{Reproducibility and Data Availability}
+Data sources appear in References~\cite{duran,go,soilingnet,pvsdl}. De-Solar code is pinned to \texttt{96b6980f44d1875f65ff70d25c98e770e11b2148}, and SoilingNet to \texttt{87c4ed6b15db011f61a3b61f53236a4f973888fd}. The local artifact retains acquisition scripts, manifests, crop coordinates, protocols, all target histories and checkpoint choices, per-image metrics and deployment audits. The paper-generation script independently recalculates UAV scores from saved native counts and checks the frozen protocol hash. Full corpora require restoration from attributed author sources. Public download access is distinct from image/annotation redistribution permission, and no public deposit or external paper submission is claimed.
+
+\begin{samepage}
+\section*{Acknowledgements}
+I thank Professor \mbox{Raghunathan Rengaswamy}, my primary supervisor at the Indian Institute of Technology Madras, and Dr~Jian~Liu, my secondary supervisor at the University of Birmingham, for supervising this project. This research forms part of my work at the Walmart Center for Tech Excellence. I also acknowledge the researchers who made the cited datasets and annotations available.\par
+\end{samepage}
+
+\begin{thebibliography}{12}
+\bibitem{pvsdl} asdmd. n.d. \emph{PVSDL\_DATASET}. Hugging Face dataset. Retrieved December 17, 2026 from \url{https://huggingface.co/datasets/asdmd/PVSDL_DATASET}.
+\bibitem{duran} Esteban Duran, Minh Tran, Malachi Massey, Adrian Gracia, Taisei Hanyu, Anh Tran, Roy McCann, Haitao Liao, Jackson Cothren, Meredith Adkins, Chase Rainwater, Ying Huang, Alan Mantooth, and Ngan Le. 2025. SolarFormer++: Multi-scale Transformer for Solar PV Profiling and Obstruction Localization for Degradation Mitigation. \emph{IEEE Transactions on Industry Applications} 61, 6 (2025), 9575--9591. \url{https://doi.org/10.1109/TIA.2025.3574675}. Data: \url{https://github.com/UARK-AICV/SolarFormerPlusPlus}.
+\bibitem{go} Seung-Eun Go, Jeong-Hun Kim, Tserenpurev Chuluunsaikhan, Woo-Seok Choi, Sang-Hyun Choi, and Aziz Nasridinov. 2024. Unified Generative Data Augmentation for Efficient Solar Panel Soiling Localization. \emph{Electronics} 13, 24, Article 4859. \url{https://doi.org/10.3390/electronics13244859}.
+\bibitem{smp} Pavel Iakubovskii. 2019. \emph{Segmentation Models PyTorch}. Software, version 0.5.0 used. \url{https://github.com/qubvel-org/segmentation_models.pytorch}.
+\bibitem{adamw} Ilya Loshchilov and Frank Hutter. 2019. Decoupled Weight Decay Regularization. In \emph{International Conference on Learning Representations}. \url{https://doi.org/10.48550/arXiv.1711.05101}.
+\bibitem{mehta} Sachin Mehta, Amar P. Azad, Saneem A. Chemmengath, Vikas Raykar, and Shivkumar Kalyanaraman. 2018. DeepSolarEye: Power Loss Prediction and Weakly Supervised Soiling Localization via Fully Convolutional Networks for Solar Panels. In \emph{IEEE Winter Conference on Applications of Computer Vision}. 333--342. \url{https://deep-solar-eye.github.io/}.
+\bibitem{mobilenet} Danfeng Qin, Chas Leichner, Manolis Delakis, Marco Fornoni, Shixin Luo, Fan Yang, Weijun Wang, Colby Banbury, Chengxi Ye, Berkin Akin, Vaibhav Aggarwal, Tenghui Zhu, Daniele Moro, and Andrew Howard. 2024. MobileNetV4 -- Universal Models for the Mobile Ecosystem. In \emph{Computer Vision -- ECCV 2024}. Springer, 78--96. \url{https://doi.org/10.1007/978-3-031-73661-2_5}.
+\bibitem{unet} Olaf Ronneberger, Philipp Fischer, and Thomas Brox. 2015. U-Net: Convolutional Networks for Biomedical Image Segmentation. In \emph{Medical Image Computing and Computer-Assisted Intervention -- MICCAI 2015}. Springer, 234--241. \url{https://doi.org/10.1007/978-3-319-24574-4_28}.
+\bibitem{soilingnet} ThomasGust. n.d. \emph{SoilingNet}. Code and original segmentation annotations. Retrieved December 17, 2026 from \url{https://github.com/ThomasGust/SoilingNet}.
+\bibitem{convnext} Sanghyun Woo, Shoubhik Debnath, Ronghang Hu, Xinlei Chen, Zhuang Liu, In So Kweon, and Saining Xie. 2023. ConvNeXt V2: Co-designing and Scaling ConvNets with Masked Autoencoders. In \emph{IEEE/CVF Conference on Computer Vision and Pattern Recognition}. 16133--16142. \url{https://openaccess.thecvf.com/content/CVPR2023/html/Woo_ConvNeXt_V2_Co-Designing_and_Scaling_ConvNets_With_Masked_Autoencoders_CVPR_2023_paper.html}.
+\bibitem{upernet} Tete Xiao, Yingcheng Liu, Bolei Zhou, Yuning Jiang, and Jian Sun. 2018. Unified Perceptual Parsing for Scene Understanding. In \emph{European Conference on Computer Vision}. 418--434. \url{https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Tete_Xiao_Unified_Perceptual_Parsing_ECCV_2018_paper.php}.
+\bibitem{segformer} Enze Xie, Wenhai Wang, Zhiding Yu, Anima Anandkumar, Jose M. Alvarez, and Ping Luo. 2021. SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers. In \emph{Advances in Neural Information Processing Systems}, Vol.~34. 12077--12090. \url{https://arxiv.org/abs/2105.15203}.
+\end{thebibliography}
+\end{document}

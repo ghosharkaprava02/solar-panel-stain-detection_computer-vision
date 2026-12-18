@@ -47,5 +47,6 @@
   "newTraining": false,
   "declarationIncluded": true,
   "finalPhysicalPages": 40,
-  "finalVerification": "REPORT_VERIFICATION.json"
+  "finalVerification": "REPORT_VERIFICATION.json",
+  "paperSourceSnapshot": "paper-source-frozen.tex"
 }

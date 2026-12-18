@@ -32,7 +32,7 @@ UAV frame-weighted MAE is 0.966 pp, a different weighting from the primary 0.753
 - [Current segmentation study](segmentation-study/): application, model implementations, data preparation, training, tests, frozen protocols, histories and per-image results.
 - [JavaScript/ONNX prototype](stain-coverage-js/): four-corner inspection, geometry tests and exported U-Net inference.
 - [Earlier real-image/detection experiments](solar-real-data/): acquisition, detection comparison and preliminary annotation/proposal experiments, retained as history rather than the final segmentation method.
-- [Latest report](output/pdf/SolarSight_Masters_Project_Report_Final.pdf), [reviewed research paper](output/pdf/SolarSight_Research_Paper_Arkaprava_Ghosh_Reviewed.pdf), [presentations](output/presentations/) and [editable report sources](output/reports/).
+- [Latest report](output/pdf/Ghosh-axg1200.pdf), [reviewed research paper](output/pdf/Research_Paper_Arkaprava_Ghosh_3103993.pdf), [presentations](output/presentations/) and [editable report sources](output/reports/).
 - [Progress tracker](PROJECT_TRACKER.md), [study results](segmentation-study/STUDY_REPORT.md), [model card](segmentation-study/FINAL_MODEL_CARD.md), [experiment log](segmentation-study/EXPERIMENT_LOG.md) and [public snapshot manifest](PUBLIC_PROJECT_MANIFEST.json).
 - `MODEL_ARTIFACTS.json` and `model-artifacts/`: exact original trained weights, including comparison checkpoints, restored and checked by `restore_repository_artifacts.py`.
 

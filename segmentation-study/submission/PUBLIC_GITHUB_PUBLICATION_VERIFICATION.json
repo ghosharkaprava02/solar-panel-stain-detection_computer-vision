@@ -19,5 +19,12 @@
   "newTrainingOrAccuracyStudy": false,
   "reportLocalWebsiteLinkRemoved": true,
   "reportRevisionDate": "2026-12-18",
-  "honourCodeWordingRevised": true
+  "honourCodeWordingRevised": true,
+  "submissionFiles": {
+    "dissertation": "output/pdf/Ghosh-axg1200.pdf",
+    "researchPaper": "output/pdf/Research_Paper_Arkaprava_Ghosh_3103993.pdf"
+  },
+  "researchPaperSha256": "4e38dc201148ac8b4a04f2b71145b1748072279f2ae5f58a3d778bcff440e926",
+  "researchPaperPages": 9,
+  "researchPaperCodeAvailabilityAdded": true
 }

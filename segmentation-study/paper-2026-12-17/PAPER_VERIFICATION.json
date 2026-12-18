@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "passed",
   "pdf": "C:\\Users\\ghosh\\OneDrive\\Documents\\ChatGPT\\WCTE_Computer Vision\\output\\pdf\\SolarSight_Research_Paper_Arkaprava_Ghosh_Reviewed.pdf",
-  "sha256": "cc1934e8ef2ebc22081faec08aa6993d5e4d4719d8c3119c4945dd2ca879dbcf",
-  "bytes": 1372606,
+  "sha256": "4e38dc201148ac8b4a04f2b71145b1748072279f2ae5f58a3d778bcff440e926",
+  "bytes": 1373040,
   "pageCount": 9,
-  "pdfExtractedWhitespaceTokens": 2623,
+  "pdfExtractedWhitespaceTokens": 2630,
   "tokenCountNote": "PDF text extraction can merge words; this is a diagnostic token count, not a manuscript word-count claim.",
   "format": "ACM acmart sigconf, nonacm; nine pages including references; no fabricated publication metadata",
   "tables": 7,
@@ -81,7 +81,7 @@
     },
     {
       "page": 9,
-      "extractedWords": 109,
+      "extractedWords": 116,
       "visualReview": "passed",
       "reviewImage": "tmp/pdfs/research-paper/render/page-9.png"
     }
@@ -100,6 +100,9 @@
   },
   "frozenEvidenceHashesUnchanged": true,
   "newTrainingOrApplicationChanges": false,
+  "codeAvailabilityRepository": "https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision",
+  "codeAvailabilityAfterReferences": true,
+  "githubLinkActive": true,
   "supervisorNames": [
     "Professor Raghunathan Rengaswamy (primary, IIT Madras)",
     "Dr Jian Liu (secondary, University of Birmingham)"

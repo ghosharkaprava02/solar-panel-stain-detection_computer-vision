@@ -22,3 +22,7 @@ The first Tectonic run needs network access for its TeX bundle and ACM resources
 `audit_manuscript.py` and `TECHNICAL_REVIEW.json` provide the extended 47-check review. The review reads 2,315 included native binary masks, verifies all 368 SoilingNet original Git blobs, reconstructs target validation selection, checks 18 recorded model results, and verifies the added descriptive counts. See [review notes](REVIEW_NOTES.md) for scope and unresolved academic requirements.
 
 Before submitting, the author should read and understand the paper and discuss it with the supervisors, including whether additional experiments are required, as the course brief requests. No university upload, public data deposit or external paper submission was performed.
+
+## Public code availability update - 18 December 2026
+
+Added a short Code Availability section after the references with the public project repository: https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision . Removed the earlier "no public deposit" wording to distinguish the now-public code/models from the original image and annotation corpora, which remain with their authors. No scientific text, numerical results or reference entries changed. The paper remains nine pages; rendered pages 1-8 are pixel-identical, and the revised final page was visually checked. See GITHUB_AVAILABILITY_VERIFICATION.json. The named research-paper PDF is output/pdf/Research_Paper_Arkaprava_Ghosh_3103993.pdf under the workspace root.

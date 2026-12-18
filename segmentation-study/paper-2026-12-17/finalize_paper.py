@@ -17,6 +17,10 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 source = (HERE / 'article.tex').read_text(encoding='utf-8')
+repository = 'https://github.com/ghosharkaprava02/solar-panel-stain-detection_computer-vision'
+assert source.index('\\section*{Code Availability}') > source.index('\\end{thebibliography}')
+assert repository in source
+assert 'no public deposit or external paper submission is claimed' not in source
 log = (WORK / 'tmp/pdfs/research-paper/main.log').read_text(encoding='utf-8', errors='replace')
 assert 'Overfull \\hbox' not in log
 assert 'undefined references' not in log.lower()
@@ -43,6 +47,8 @@ with pdfplumber.open(PDF) as doc:
 
 fonts = {}
 reader = PdfReader(PDF)
+links = [str(a.get_object().get('/A', {}).get('/URI', '')) for p in reader.pages for a in p.get('/Annots', [])]
+assert repository in links
 for p in reader.pages:
     for font in p['/Resources'].get('/Font', {}).get_object().values():
         f = font.get_object()
@@ -66,7 +72,7 @@ OUT.parent.mkdir(parents=True, exist_ok=True)
 shutil.copyfile(PDF, OUT)
 assert sha(PDF) == sha(OUT)
 report = {
-    'date': '2026-12-17',
+    'date': '2026-12-18',
     'status': 'passed',
     'pdf': str(OUT),
     'sha256': sha(OUT),
@@ -90,6 +96,9 @@ report = {
     'assessmentBriefCompliance': {'PDF':True,'ACMStyle':True,'pageLimit':'No fixed module limit supplied; nine pages, not shorter than previous eight-page paper.','venueApproval':'Unconfirmed; course brief asks for supervisor consultation.','supervisorFeedbackMeeting':'Not independently verified.','moduleSpecificAIPermission':'Not supplied; disclosure alone does not establish permission.'},
     'frozenEvidenceHashesUnchanged': True,
     'newTrainingOrApplicationChanges': False,
+    'codeAvailabilityRepository': repository,
+    'codeAvailabilityAfterReferences': True,
+    'githubLinkActive': True,
     'supervisorNames': ['Professor Raghunathan Rengaswamy (primary, IIT Madras)', 'Dr Jian Liu (secondary, University of Birmingham)'],
     'rollNumber': 'Omitted: not required by supplied research-paper instructions',
     'aiAssistanceAcknowledged': False,

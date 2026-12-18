@@ -164,3 +164,7 @@ Removed only the sentence containing the local application address from Appendix
 ### Honour Code wording revision
 
 Shortened the GPT-assistance sentence at the user's request, retaining the code, debugging and data/evaluation-script wording. The report remains 40 pages. Only physical page 3 changed; the other 39 pages are pixel-identical. All scientific chapter sources, results and the separate research paper are unchanged. Updated both the canonical report and its named dissertation copy, alongside the editable source package. See segmentation-study/report-2026-12-17/HONOUR_PHRASE_REMOVAL_VERIFICATION.json.
+
+### Submission filename and paper code-availability statement
+
+Named the dissertation Ghosh-axg1200.pdf at the user's request, preserving its exact 40-page contents. Added Code Availability after the research paper's references with the public GitHub URL, and removed the earlier conflicting no-public-deposit clause. The paper remains nine pages, with pages 1-8 pixel-identical and all scientific text, numerical results and reference entries unchanged. Updated the named research-paper copy. The report generator now uses an exact frozen snapshot of its approved paper source so subsequent paper-only wording edits cannot change the dissertation. See segmentation-study/paper-2026-12-17/GITHUB_AVAILABILITY_VERIFICATION.json.

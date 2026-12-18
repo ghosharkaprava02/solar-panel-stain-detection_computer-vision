@@ -33,13 +33,13 @@
     },
     {
       "path": "PROJECT_TRACKER.md",
-      "bytes": 27786,
-      "sha256": "1c158ee7918c6ba6a8932d2f1ae1b3c11cc54ea6d2748fabbb41d17e07701e93"
+      "bytes": 28519,
+      "sha256": "5b829a626b8a815259889d1ef7bb8e9b3de39fe7a13d996f285827243bf72dd7"
     },
     {
       "path": "README.md",
-      "bytes": 5301,
-      "sha256": "92ac993b22b034005be5b8bb1e0e4aee65916905eff035849fac735bfcb96b18"
+      "bytes": 5263,
+      "sha256": "3208d562220765d2584f9c2664c5e4cbe83a7e4038e29f96ce9153f5ebe9c070"
     },
     {
       "path": "docs/ORIGINAL_PROTOTYPE_README.md",
@@ -952,9 +952,14 @@
       "sha256": "449bfcddc498f57cb97a59c43d4e3d35116958e2de8e7126868724bd493a68dc"
     },
     {
-      "path": "output/pdf/Dissertation_Arkaprava_Ghosh_3103993.pdf",
+      "path": "output/pdf/Ghosh-axg1200.pdf",
       "bytes": 1464634,
       "sha256": "23e4f3796876e98ceb4d60e94dc62330be6fe1ce5d74e00b1b77b6ed8c8a61b7"
+    },
+    {
+      "path": "output/pdf/Research_Paper_Arkaprava_Ghosh_3103993.pdf",
+      "bytes": 1373040,
+      "sha256": "4e38dc201148ac8b4a04f2b71145b1748072279f2ae5f58a3d778bcff440e926"
     },
     {
       "path": "output/pdf/SolarSight_Coverage_Validation_Addendum.pdf",
@@ -988,8 +993,8 @@
     },
     {
       "path": "output/pdf/SolarSight_Research_Paper_Arkaprava_Ghosh_Reviewed.pdf",
-      "bytes": 1372606,
-      "sha256": "cc1934e8ef2ebc22081faec08aa6993d5e4d4719d8c3119c4945dd2ca879dbcf"
+      "bytes": 1373040,
+      "sha256": "4e38dc201148ac8b4a04f2b71145b1748072279f2ae5f58a3d778bcff440e926"
     },
     {
       "path": "output/pdf/SolarSight_Technical_Report.pdf",
@@ -1527,14 +1532,19 @@
       "sha256": "a26519067e22909eae264fab76238eb1470429ddbcc05cc5b84a1ce1cc1ae62b"
     },
     {
+      "path": "segmentation-study/paper-2026-12-17/GITHUB_AVAILABILITY_VERIFICATION.json",
+      "bytes": 445,
+      "sha256": "d7cdac9fe2d5f45bcc8fad5bc230ec4fcd5e9f88ff4da0a56608799ba534a42d"
+    },
+    {
       "path": "segmentation-study/paper-2026-12-17/PAPER_VERIFICATION.json",
-      "bytes": 4442,
-      "sha256": "0c48cfd86220676f731e86851510d7d3c7ec4d32ffe10fde707bac940b0d4880"
+      "bytes": 4631,
+      "sha256": "2d507d7e658ba69a3298edb264128a5ff9c56d7953c6d112190d11b45e24466f"
     },
     {
       "path": "segmentation-study/paper-2026-12-17/README.md",
-      "bytes": 3246,
-      "sha256": "85e6b1937bbc96f30362c4bfbf967275eaa82bea4fc53ae38b32d317a35d25d5"
+      "bytes": 3994,
+      "sha256": "b73a9bbc44c54c8eb6383684e77a1f982a63ac0877ee7341e6efb262b82175d4"
     },
     {
       "path": "segmentation-study/paper-2026-12-17/REVIEW_NOTES.md",
@@ -1548,8 +1558,8 @@
     },
     {
       "path": "segmentation-study/paper-2026-12-17/article.tex",
-      "bytes": 43382,
-      "sha256": "ed0850f588dcb071ffdefd287d5b3e56e16c195189ebbfb979bf734975c02f20"
+      "bytes": 43755,
+      "sha256": "e39c317b9f0df0990e00960081571f067d58884b565155c1cb0e55c3fd70d7c4"
     },
     {
       "path": "segmentation-study/paper-2026-12-17/audit_manuscript.py",
@@ -1568,8 +1578,8 @@
     },
     {
       "path": "segmentation-study/paper-2026-12-17/finalize_paper.py",
-      "bytes": 5305,
-      "sha256": "5cb8e2a23f0c45e358097605a56c106a8de430b67536da6aa38d240c6351bed6"
+      "bytes": 5863,
+      "sha256": "fa11f1e1393363915049c2c0610d1961bb0a552870a722b55fa388878500dd6e"
     },
     {
       "path": "segmentation-study/paper-2026-12-17/images/qualitative.png",
@@ -1763,8 +1773,8 @@
     },
     {
       "path": "segmentation-study/report-2026-12-17/REPORT_SOURCE_MANIFEST.json",
-      "bytes": 4255,
-      "sha256": "dd971aac3f55e98f16391f086956c18e5c867d71765614afb5c57fc8f3d36a1f"
+      "bytes": 4308,
+      "sha256": "d009b2fb1e33a15798ada2c88976877ef1c1a9998c59e91925ba89d2ef289a10"
     },
     {
       "path": "segmentation-study/report-2026-12-17/REPORT_VERIFICATION.json",
@@ -1778,8 +1788,8 @@
     },
     {
       "path": "segmentation-study/report-2026-12-17/build_report.py",
-      "bytes": 43248,
-      "sha256": "d36ae71bc7881feafc51c6433934e0227c64720826b37ca5d9c2a2c35f591bda"
+      "bytes": 43404,
+      "sha256": "55a0d8badef0bc43043d86cf5d3ca1f6a43eb79afffe153f765fb0f2e9a801d7"
     },
     {
       "path": "segmentation-study/report-2026-12-17/changed-pages.json",
@@ -1805,6 +1815,11 @@
       "path": "segmentation-study/report-2026-12-17/make_report_figures.py",
       "bytes": 4751,
       "sha256": "caa0dc9c5251c14cb54c3fb3e19bb74fef56ced34bea48d9243f4b88592ba383"
+    },
+    {
+      "path": "segmentation-study/report-2026-12-17/paper-source-frozen.tex",
+      "bytes": 43382,
+      "sha256": "ed0850f588dcb071ffdefd287d5b3e56e16c195189ebbfb979bf734975c02f20"
     },
     {
       "path": "segmentation-study/report-2026-12-17/reference-assets/IITM_Logo.png",
@@ -2548,8 +2563,8 @@
     },
     {
       "path": "segmentation-study/submission/PUBLIC_GITHUB_PUBLICATION_VERIFICATION.json",
-      "bytes": 1146,
-      "sha256": "aefef108d23e6f188b403c21bce0cdf8aba2a385b0e00dcc5baed19ff41e624b"
+      "bytes": 1476,
+      "sha256": "3989cbc2ea8073642fe12ce0be0af1efb55f0110ae26aded61e9665f3e959a0b"
     },
     {
       "path": "segmentation-study/submission/PUBLIC_GITHUB_SNAPSHOT_VERIFICATION.json",
